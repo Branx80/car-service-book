@@ -372,7 +372,7 @@ function settings() {
       <input type="file" id="imp" accept=".json,application/json" style="display:none" onchange="importData(this.files[0])">
     </div></div>
   <div class="card"><h2>Verzija</h2><div class="row"><span>Besplatna verzija · do ${MAX_FREE_CARS} vozila</span><span class="badge-pro">PRO uskoro</span></div>
-    <p class="muted">Car Service Book 1.3</p></div>`;
+    <p class="muted">Car Service Book 1.3.1</p></div>`;
 }
 function setOpt(k, v) { S[k] = v; save(); render(); }
 
@@ -830,14 +830,17 @@ async function carCutout(file) {
   cx.putImageData(sd, 0, 0);
   const [out, ox] = cv2d(OW, OH);
   if (cut) {
-    // senka koja prati oblik auta: spljošteni, zamućeni obris ispod točkova
-    const [sh, shx] = cv2d(OW, OH); shx.drawImage(car, 0, 0);
-    shx.globalCompositeOperation = 'source-in'; shx.fillStyle = '#000'; shx.fillRect(0, 0, OW, OH);
-    const base = dy + dh;
-    ox.save(); ox.globalAlpha = 0.28; ox.filter = 'blur(18px)';
-    ox.drawImage(sh, 0, dy, OW, dh, dw * 0.03, base - dh * 0.09, OW - dw * 0.06, dh * 0.14); ox.restore();
-    ox.save(); ox.globalAlpha = 0.45; ox.filter = 'blur(5px)';
-    ox.drawImage(sh, 0, base - dh * 0.25, OW, dh * 0.25, 0, base - dh * 0.035, OW, dh * 0.05); ox.restore();
+    // senka tačno ispod točkova i dna auta (prati obris auta, pa auto "stoji" na podlozi)
+    const cd = cx.getImageData(0, 0, OW, OH).data, [ct, ctx2] = cv2d(OW, OH), sh = Math.max(6, dh * 0.035);
+    for (let x = 0; x < OW; x++) { let yb = -1;
+      for (let y = OH - 1; y >= 0; y--) if (cd[(y * OW + x) * 4 + 3] > 110) { yb = y; break; }
+      if (yb < 0) continue;
+      const g = ctx2.createLinearGradient(0, yb - 2, 0, yb + sh); g.addColorStop(0, 'rgba(0,0,0,.55)'); g.addColorStop(1, 'rgba(0,0,0,0)');
+      ctx2.fillStyle = g; ctx2.fillRect(x, yb - 2, 1, sh + 2); }
+    const [sl, slx] = cv2d(OW, OH); slx.drawImage(car, 0, 0);
+    slx.globalCompositeOperation = 'source-in'; slx.fillStyle = '#000'; slx.fillRect(0, 0, OW, OH);
+    ox.save(); ox.globalAlpha = 0.18; ox.filter = 'blur(14px)'; ox.drawImage(sl, 0, dh * 0.03); ox.restore();
+    ox.save(); ox.filter = 'blur(3px)'; ox.drawImage(ct, 0, 0); ox.restore();
   }
   ox.drawImage(car, 0, 0);
   const webp = out.toDataURL('image/webp', 0.9);
