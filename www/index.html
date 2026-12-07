@@ -337,7 +337,7 @@ function settings() {
       <input type="file" id="imp" accept=".json,application/json" style="display:none" onchange="importData(this.files[0])">
     </div></div>
   <div class="card"><h2>Verzija</h2><div class="row"><span>Besplatna verzija · do ${MAX_FREE_CARS} vozila</span><span class="badge-pro">PRO uskoro</span></div>
-    <p class="muted">Car Service Book 1.1</p></div>`;
+    <p class="muted">Car Service Book 1.2</p></div>`;
 }
 function setOpt(k, v) { S[k] = v; save(); render(); }
 
@@ -693,76 +693,119 @@ function shrink(file) {
     img.onerror = rej; img.src = url;
   });
 }
-/* Slika auta: uklanjanje pozadine (U²-Net model na telefonu), izoštravanje, auto ceo i u sredini */
-let U2 = null;
-async function u2net() {
-  if (U2) return U2;
+/* Slika auta: uklanjanje pozadine, blago izoštravanje, auto ceo i u sredini.
+   Na Androidu: Google ML Kit (na telefonu). Inače: IS-Net model (onnxruntime-web). */
+let SEG = null;
+async function isnet() {
+  if (SEG) return SEG;
   if (!window.ort) throw new Error('no ort');
   ort.env.wasm.wasmPaths = new URL('ort/', location.href).href; ort.env.wasm.numThreads = 1;
-  U2 = await ort.InferenceSession.create('models/u2netp.onnx', { executionProviders: ['wasm'] });
-  return U2;
+  SEG = await ort.InferenceSession.create('models/isnet.onnx', { executionProviders: ['wasm'] });
+  return SEG;
 }
-function loadImg(file) {
-  return new Promise((res, rej) => { const img = new Image(), url = URL.createObjectURL(file);
-    img.onload = () => { URL.revokeObjectURL(url); res(img); }; img.onerror = rej; img.src = url; });
+function loadImg(src) {
+  return new Promise((res, rej) => { const img = new Image(), url = typeof src === 'string' ? src : URL.createObjectURL(src);
+    img.onload = () => { if (typeof src !== 'string') URL.revokeObjectURL(url); res(img); }; img.onerror = rej; img.src = url; });
 }
-async function carMask(img, W, H) {
-  const S = 320, sess = await u2net();
-  const c = document.createElement('canvas'); c.width = c.height = S;
-  const x = c.getContext('2d', { willReadFrequently: true }); x.drawImage(img, 0, 0, S, S);
+function cv2d(W, H) { const c = document.createElement('canvas'); c.width = W; c.height = H; return [c, c.getContext('2d', { willReadFrequently: true })]; }
+async function nativeMask(cv, W, H) {
+  const P = Plug('CarCutout'); if (!P) return null;
+  const r = await P.mask({ image: cv.toDataURL('image/jpeg', 0.92) });
+  const m = await loadImg(r.mask), [, x] = cv2d(W, H);
+  x.imageSmoothingQuality = 'high'; x.drawImage(m, 0, 0, W, H);
+  const d = x.getImageData(0, 0, W, H).data, a = new Uint8ClampedArray(W * H);
+  for (let i = 0; i < W * H; i++) a[i] = d[i * 4 + 3];
+  return a;
+}
+async function isnetMask(cv, W, H) {
+  const S = 1024, sess = await isnet(), [, x] = cv2d(S, S);
+  x.imageSmoothingQuality = 'high'; x.drawImage(cv, 0, 0, S, S);
   const d = x.getImageData(0, 0, S, S).data, inp = new Float32Array(3 * S * S);
-  const mean = [0.485, 0.456, 0.406], std = [0.229, 0.224, 0.225];
-  for (let i = 0; i < S * S; i++) for (let ch = 0; ch < 3; ch++) inp[ch * S * S + i] = (d[i * 4 + ch] / 255 - mean[ch]) / std[ch];
+  for (let i = 0; i < S * S; i++) for (let ch = 0; ch < 3; ch++) inp[ch * S * S + i] = d[i * 4 + ch] / 255 - 0.5;
   const out = await sess.run({ [sess.inputNames[0]]: new ort.Tensor('float32', inp, [1, 3, S, S]) });
   const m = out[sess.outputNames[0]].data;
   let mn = Infinity, mx = -Infinity; for (const v of m) { if (v < mn) mn = v; if (v > mx) mx = v; }
-  const mc = document.createElement('canvas'); mc.width = mc.height = S; const mx2 = mc.getContext('2d');
-  const md = mx2.createImageData(S, S);
-  for (let i = 0; i < S * S; i++) { const v = (m[i] - mn) / (mx - mn || 1); const a = Math.max(0, Math.min(1, (v - 0.25) / 0.5)); md.data[i * 4 + 3] = a * 255; }
+  const [mc, mx2] = cv2d(S, S), md = mx2.createImageData(S, S);
+  for (let i = 0; i < S * S; i++) md.data[i * 4 + 3] = (m[i] - mn) / (mx - mn || 1) * 255;
   mx2.putImageData(md, 0, 0);
-  const big = document.createElement('canvas'); big.width = W; big.height = H;
-  const bx = big.getContext('2d', { willReadFrequently: true }); bx.imageSmoothingQuality = 'high'; bx.drawImage(mc, 0, 0, W, H);
-  return bx.getImageData(0, 0, W, H).data;
+  const [, bx] = cv2d(W, H); bx.imageSmoothingQuality = 'high'; bx.drawImage(mc, 0, 0, W, H);
+  const bd = bx.getImageData(0, 0, W, H).data, a = new Uint8ClampedArray(W * H);
+  for (let i = 0; i < W * H; i++) a[i] = bd[i * 4 + 3];
+  return a;
 }
-function sharpen(ctx, W, H, amount = 0.4) {
-  const src = ctx.getImageData(0, 0, W, H), s = src.data, out = ctx.createImageData(W, H), o = out.data;
-  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
-    const i = (y * W + x) * 4;
-    for (let ch = 0; ch < 3; ch++) {
-      if (x === 0 || y === 0 || x === W - 1 || y === H - 1) { o[i + ch] = s[i + ch]; continue; }
-      const lap = 4 * s[i + ch] - s[i - 4 + ch] - s[i + 4 + ch] - s[i - W * 4 + ch] - s[i + W * 4 + ch];
-      o[i + ch] = Math.max(0, Math.min(255, s[i + ch] + amount * lap));
-    }
-    o[i + 3] = s[i + 3];
+/* zadrži samo najveći predmet (auto), skloni sitne mrlje i ljude pored; vrati okvir auta */
+function keepMain(a, W, H) {
+  const g = Math.max(1, Math.ceil(Math.max(W, H) / 320)), GW = Math.ceil(W / g), GH = Math.ceil(H / g);
+  const on = new Uint8Array(GW * GH), lab = new Int32Array(GW * GH);
+  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) if (a[y * W + x] > 128) on[((y / g) | 0) * GW + ((x / g) | 0)] = 1;
+  let best = 0, bestN = 0, n = 0; const st = [];
+  for (let i = 0; i < GW * GH; i++) {
+    if (!on[i] || lab[i]) continue;
+    n++; let cnt = 0; lab[i] = n; st.push(i);
+    while (st.length) { const j = st.pop(); cnt++; const jx = j % GW, jy = (j / GW) | 0;
+      for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) { const nx = jx + dx, ny = jy + dy;
+        if (nx < 0 || ny < 0 || nx >= GW || ny >= GH) continue; const k = ny * GW + nx;
+        if (on[k] && !lab[k]) { lab[k] = n; st.push(k); } } }
+    if (cnt > bestN) { bestN = cnt; best = n; }
   }
-  ctx.putImageData(out, 0, 0);
+  if (!best) return null;
+  // dozvoljena zona = glavni predmet proširen za 2 ćelije (da ostanu meke ivice)
+  const keep = new Uint8Array(GW * GH), R = 2;
+  for (let i = 0; i < GW * GH; i++) if (lab[i] === best) { const ix = i % GW, iy = (i / GW) | 0;
+    for (let dy = -R; dy <= R; dy++) for (let dx = -R; dx <= R; dx++) { const nx = ix + dx, ny = iy + dy;
+      if (nx >= 0 && ny >= 0 && nx < GW && ny < GH) keep[ny * GW + nx] = 1; } }
+  let x0 = W, y0 = H, x1 = 0, y1 = 0;
+  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
+    const i = y * W + x;
+    if (!keep[((y / g) | 0) * GW + ((x / g) | 0)] || a[i] < 20) { a[i] = 0; continue; }
+    a[i] = Math.min(255, Math.max(0, (a[i] - 20) * 255 / 215));
+    if (a[i] > 100) { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
+  }
+  return x1 > x0 ? { x0, y0, x1: x1 + 1, y1: y1 + 1 } : null;
 }
 async function carCutout(file) {
   const img = await loadImg(file);
-  const max = 1400, k = Math.min(1, max / Math.max(img.width, img.height));
+  const k = Math.min(1, 1600 / Math.max(img.width, img.height));
   const W = Math.round(img.width * k), H = Math.round(img.height * k);
-  const cv = document.createElement('canvas'); cv.width = W; cv.height = H;
-  const x = cv.getContext('2d', { willReadFrequently: true }); x.drawImage(img, 0, 0, W, H);
-  let box = { x0: 0, y0: 0, x1: W, y1: H }, cut = false;
+  const [cv, x] = cv2d(W, H); x.imageSmoothingQuality = 'high'; x.drawImage(img, 0, 0, W, H);
+  let box = null;
   try {
-    const alpha = await carMask(img, W, H), id = x.getImageData(0, 0, W, H);
-    let x0 = W, y0 = H, x1 = 0, y1 = 0;
-    for (let y = 0; y < H; y++) for (let xx = 0; xx < W; xx++) {
-      const i = (y * W + xx) * 4, a = alpha[i + 3]; id.data[i + 3] = a;
-      if (a > 128) { if (xx < x0) x0 = xx; if (xx > x1) x1 = xx; if (y < y0) y0 = y; if (y > y1) y1 = y; }
+    let a = null;
+    try { a = await nativeMask(cv, W, H); } catch (e) { console.warn('ML Kit nije uspeo, koristim IS-Net:', e); }
+    if (!a) a = await isnetMask(cv, W, H);
+    const b = keepMain(a, W, H);
+    if (b && b.x1 - b.x0 > W * 0.12 && b.y1 - b.y0 > H * 0.08) {
+      const id = x.getImageData(0, 0, W, H);
+      for (let i = 0; i < W * H; i++) id.data[i * 4 + 3] = a[i];
+      x.putImageData(id, 0, 0); box = b;
     }
-    if (x1 - x0 > W * 0.15 && y1 - y0 > H * 0.1) { x.putImageData(id, 0, 0); box = { x0, y0, x1, y1 }; cut = true; }
   } catch (e) { console.warn('Uklanjanje pozadine nije uspelo:', e); }
-  sharpen(x, W, H);
-  // auto ceo i u sredini, okvir 16:9 sa malo prostora oko auta
-  const OW = 960, OH = 540, pad = 0.08, bw = box.x1 - box.x0, bh = box.y1 - box.y0;
-  const sc = Math.min(OW * (1 - 2 * pad) / bw, OH * (1 - 2 * pad) / bh);
-  const out = document.createElement('canvas'); out.width = OW; out.height = OH; const ox = out.getContext('2d');
-  ox.imageSmoothingQuality = 'high';
-  const dw = bw * sc, dh = bh * sc, dx = (OW - dw) / 2, dy = (OH - dh) / 2;
-  if (cut) { ox.fillStyle = 'rgba(0,0,0,.13)'; ox.beginPath(); ox.ellipse(OW / 2, dy + dh * 0.98, dw * 0.46, dh * 0.05, 0, 0, Math.PI * 2); ox.fill(); }
-  ox.drawImage(cv, box.x0, box.y0, bw, bh, dx, dy, dw, dh);
-  const webp = out.toDataURL('image/webp', 0.88);
+  const cut = !!box; if (!box) box = { x0: 0, y0: 0, x1: W, y1: H };
+  // okvir 16:9, auto ceo i u sredini, malo prostora oko njega
+  const OW = 1280, OH = 720, pad = cut ? 0.07 : 0, bw = box.x1 - box.x0, bh = box.y1 - box.y0;
+  const sc = cut ? Math.min(OW * (1 - 2 * pad) / bw, OH * (1 - 2 * pad - 0.04) / bh) : Math.max(OW / bw, OH / bh);
+  const dw = bw * sc, dh = bh * sc, dx = (OW - dw) / 2, dy = cut ? (OH - dh) / 2 - OH * 0.01 : (OH - dh) / 2;
+  // auto u svom sloju + blago izoštravanje (unsharp mask, bez "prepečenog" izgleda)
+  const [car, cx] = cv2d(OW, OH); cx.imageSmoothingQuality = 'high';
+  cx.drawImage(cv, box.x0, box.y0, bw, bh, dx, dy, dw, dh);
+  const [bl, blx] = cv2d(OW, OH); blx.filter = 'blur(1.2px)'; blx.drawImage(car, 0, 0);
+  const sd = cx.getImageData(0, 0, OW, OH), bd = blx.getImageData(0, 0, OW, OH).data, s = sd.data;
+  for (let i = 0; i < s.length; i += 4) { if (!s[i + 3]) continue; const ab = bd[i + 3] || 1;
+    for (let ch = 0; ch < 3; ch++) { const blur = bd[i + ch] * 255 / ab; s[i + ch] = s[i + ch] + 0.45 * (s[i + ch] - Math.min(255, blur)); } }
+  cx.putImageData(sd, 0, 0);
+  const [out, ox] = cv2d(OW, OH);
+  if (cut) {
+    // senka koja prati oblik auta: spljošteni, zamućeni obris ispod točkova
+    const [sh, shx] = cv2d(OW, OH); shx.drawImage(car, 0, 0);
+    shx.globalCompositeOperation = 'source-in'; shx.fillStyle = '#000'; shx.fillRect(0, 0, OW, OH);
+    const base = dy + dh;
+    ox.save(); ox.globalAlpha = 0.28; ox.filter = 'blur(18px)';
+    ox.drawImage(sh, 0, dy, OW, dh, dw * 0.03, base - dh * 0.09, OW - dw * 0.06, dh * 0.14); ox.restore();
+    ox.save(); ox.globalAlpha = 0.45; ox.filter = 'blur(5px)';
+    ox.drawImage(sh, 0, base - dh * 0.25, OW, dh * 0.25, 0, base - dh * 0.035, OW, dh * 0.05); ox.restore();
+  }
+  ox.drawImage(car, 0, 0);
+  const webp = out.toDataURL('image/webp', 0.9);
   return webp.startsWith('data:image/webp') ? webp : out.toDataURL('image/png');
 }
 function docForm() {
