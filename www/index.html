@@ -88,6 +88,7 @@
   .badge-pro { background: linear-gradient(90deg,#f2b705,#e87422); color: #fff; padding: 2px 8px; border-radius: 99px; font-size: 11px; font-weight: 700; }
   .seg { display: flex; gap: 6px; flex-wrap: wrap; }
   .seg button { background: var(--bg); color: var(--text); }
+  select.pick { width: 100%; font-size: 16px; padding: 10px; }
   .seg button.on { background: var(--accent); color: #fff; }
   .chips { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
   .chips button { background: var(--bg); color: var(--text); padding: 6px 10px; font-size: 13px; }
@@ -159,14 +160,15 @@ const car = () => S.cars.find(c => c.id === S.currentCar);
 
 /* ================== Jezici ================== */
 // Aplikacija je napisana na srpskom; I18N[jezik][srpski tekst] = prevod. Dinamički tekstovi idu kroz I18N_RX.
-const I18N = (window.I18N_DATA && I18N_DATA.dict) || { en: {}, de: {} };
+const I18N = (window.I18N_DATA && I18N_DATA.dict) || {};
+const LANGS = (window.I18N_LANGS || [['sr', 'Srpski', 'sr-Latn-RS']]);
 const I18N_RX = {};
-for (const L of ['en', 'de']) I18N_RX[L] = ((window.I18N_DATA && I18N_DATA.rx[L]) || []).map(([p, r]) => [new RegExp(p), r]);
+for (const L of Object.keys(I18N)) I18N_RX[L] = ((window.I18N_DATA && I18N_DATA.rx[L]) || []).map(([p, r]) => [new RegExp(p), r]);
 const MISSING = new Set();
 function tKey(key, L) {
   const d = I18N[L] || {};
   if (d[key] != null) return d[key];
-  for (const [re, rp] of I18N_RX[L]) if (re.test(key)) return key.replace(re, rp);
+  for (const [re, rp] of I18N_RX[L] || []) if (re.test(key)) return key.replace(re, rp);
   for (const [re, fn] of window.I18N_FN || []) { const m = key.match(re); if (m) { const r = fn(...m, L, x => tKey(x, L) ?? x); if (r) return r; } }
   if (key.includes(' · ')) { const parts = key.split(' · ').map(x => tKey(x, L) ?? x); if (parts.join(' · ') !== key) return parts.join(' · '); }
   return null;
@@ -197,7 +199,7 @@ function translateDom(root) {
 }
 const _alert = window.alert.bind(window), _confirm = window.confirm.bind(window);
 window.alert = m => _alert(t(m)); window.confirm = m => _confirm(t(m));
-const LOCALE = () => ({ sr: 'sr-Latn-RS', en: 'en-GB', de: 'de-DE' })[S.lang || 'sr'];
+const LOCALE = () => (LANGS.find(l => l[0] === (S.lang || 'sr')) || LANGS[0])[2];
 
 /* ================== Pomoćne funkcije ================== */
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -320,12 +322,11 @@ function proDialog() {
 }
 
 /* ================== Podešavanja ================== */
-const LANGS = [['sr', 'Srpski'], ['en', 'English'], ['de', 'Deutsch']];
-const CURRENCIES = ['RSD', 'EUR', 'BAM', 'MKD', 'CHF', 'USD'];
+const CURRENCIES = ['EUR', 'RSD', 'BAM', 'MKD', 'ALL', 'CHF', 'GBP', 'PLN', 'CZK', 'HUF', 'RON', 'BGN', 'SEK', 'NOK', 'DKK', 'ISK', 'TRY', 'UAH', 'MDL', 'GEL', 'USD'];
 function settings() {
   return `<h2 style="margin:4px 2px 12px">⚙️ Podešavanja</h2>
-  <div class="card"><h2>Jezik</h2><div class="seg">${LANGS.map(([k, n]) => `<button class="${(S.lang || 'sr') === k ? 'on' : ''}" onclick="setOpt('lang','${k}')">${n}</button>`).join('')}</div></div>
-  <div class="card"><h2>Valuta</h2><div class="seg">${CURRENCIES.map(k => `<button class="${(S.currency || 'RSD') === k ? 'on' : ''}" onclick="setOpt('currency','${k}')">${k}</button>`).join('')}</div></div>
+  <div class="card"><h2>Jezik</h2><select class="pick" onchange="setOpt('lang',this.value)">${LANGS.map(([k, n]) => `<option value="${k}" ${(S.lang || 'sr') === k ? 'selected' : ''}>${n}</option>`).join('')}</select></div>
+  <div class="card"><h2>Valuta</h2><select class="pick" onchange="setOpt('currency',this.value)">${CURRENCIES.map(k => `<option value="${k}" ${(S.currency || 'RSD') === k ? 'selected' : ''}>${k}</option>`).join('')}</select></div>
   <div class="card"><h2>Obaveštenja</h2>
     <label style="display:flex;gap:10px;align-items:center;color:var(--text);font-size:15px;margin:0"><input type="checkbox" style="width:auto" ${S.notif === false ? '' : 'checked'} onchange="setOpt('notif', this.checked)"> Podsetnici na telefonu (registracija, osiguranje, servis)</label>
     <p class="muted">Obaveštenja stižu mesec dana, 7 dana i dan pre isteka, i na sam dan, u 9 sati.</p></div>
@@ -968,7 +969,16 @@ function kmCheckNotice(c) {
 
 /* ================== Start ================== */
 (async () => {
-  try { const st = await dbGet('state'); if (st) S = st; } catch (e) { console.warn(e); }
+  let st = null; try { st = await dbGet('state'); if (st) S = st; } catch (e) { console.warn(e); }
+  if (!st && !S.lang) { // prvo pokretanje: jezik i valuta po jeziku telefona
+    const alias = { no: 'nb', nn: 'nb', sh: 'sr', cnr: 'sr' }, have = LANGS.map(l => l[0]);
+    for (const tag of navigator.languages || [navigator.language || '']) {
+      const c = String(tag).toLowerCase().split('-')[0], L = alias[c] || c; if (have.includes(L)) { S.lang = L; break; } }
+    S.lang = S.lang || 'en';
+    const cur = { sr: 'RSD', bs: 'BAM', mk: 'MKD', sq: 'ALL', pl: 'PLN', cs: 'CZK', hu: 'HUF', ro: 'RON', sv: 'SEK', da: 'DKK', nb: 'NOK', is: 'ISK', tr: 'TRY', uk: 'UAH',
+      en: /GB/i.test(navigator.language || '') ? 'GBP' : 'EUR', de: /CH/i.test(navigator.language || '') ? 'CHF' : 'EUR' };
+    S.currency = cur[S.lang] || 'EUR';
+  }
   S.cars.forEach(c => ['services', 'reminders', 'fuel', 'expenses', 'docs', 'tires'].forEach(k => c[k] = c[k] || []));
   render();
   scheduleNotifications(); S.cars.forEach(kmCheckNotice);
