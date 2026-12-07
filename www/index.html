@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#1e3a5f">
-<title>MyCarDiary</title>
+<title>Car Service Book</title>
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <script src="three.min.js"></script>
@@ -101,7 +101,7 @@
 </head>
 <body>
 <header>
-  <h1>🚗 MyCarDiary</h1>
+  <h1>🚗 Car Service Book</h1>
   <select id="carSelect" aria-label="Izaberi vozilo"></select>
 </header>
 <main id="view"></main>
@@ -237,7 +237,7 @@ function render() {
 /* ================== Ekrani ================== */
 function welcome() {
   return `<div class="card empty"><div style="font-size:48px">🚗</div>
-    <h2>Dobrodošao u MyCarDiary</h2>
+    <h2>Dobrodošao u Car Service Book</h2>
     <p>Ovde čuvaš sve o svom autu: servise, kilometražu, troškove, registraciju, osiguranje i dokumenta.
     Podaci ostaju samo na ovom uređaju.</p>
     <button onclick="carForm()">Dodaj svoje vozilo</button></div>`;
@@ -629,7 +629,7 @@ function printReport(o) {
   const money = n => n ? fmtMoney(n) : '';
   const byDate = (a, b) => a.date.localeCompare(b.date);
   let h = `<div style="display:flex;justify-content:space-between;align-items:flex-end;border-bottom:3px solid #1e3a5f;padding-bottom:8px">
-    <div><div style="color:#1e3a5f;font-weight:700;letter-spacing:1px">MyCarDiary · SERVISNA KNJIŽICA</div><h1>${esc(c.make)} ${esc(c.model)}</h1></div>
+    <div><div style="color:#1e3a5f;font-weight:700;letter-spacing:1px">CAR SERVICE BOOK · SERVISNA KNJIŽICA</div><h1>${esc(c.make)} ${esc(c.model)}</h1></div>
     <div style="text-align:right">Izveštaj od ${fmtDate(today())}${y ? '<br>Period: ' + y + '.' : ''}</div></div>
     <h2>Podaci o vozilu</h2>${tbl([['Podatak'], ['Vrednost']], [['Marka i model', esc(c.make + ' ' + c.model)], ['Godište', esc(c.year)], ['Gorivo', esc(c.fuelType)],
       ['Registarska oznaka', esc(c.plate)], ['Broj šasije (VIN)', esc(c.vin)], ['Motor', esc(c.engine)], ['Boja', esc(c.color)],
@@ -666,7 +666,7 @@ function printReport(o) {
   document.getElementById('print').innerHTML = h;
   if (NATIVE && Plug('Printer')) {
     const doc = `<!DOCTYPE html><html><head><meta charset="utf-8">${document.querySelector('style').outerHTML}</head><body><div id="print">${h}</div></body></html>`;
-    Plug('Printer').printHtml({ html: doc, name: `MyCarDiary - ${c.make} ${c.model}` }).catch(e => alert('Štampa nije uspela: ' + (e.message || e)));
+    Plug('Printer').printHtml({ html: doc, name: `Car Service Book - ${c.make} ${c.model}` }).catch(e => alert('Štampa nije uspela: ' + (e.message || e)));
   } else setTimeout(() => window.print(), 300);
 }
 
@@ -806,17 +806,17 @@ function buildCar(body, paintHex) {
 
 /* ================== Rezervna kopija ================== */
 async function exportData() {
-  const name = `mycardiary-${today()}.json`;
+  const name = `car-service-book-${today()}.json`;
   if (NATIVE && Plug('Filesystem') && Plug('Share')) {
     try {
       const r = await Plug('Filesystem').writeFile({ path: name, data: JSON.stringify(S), directory: 'CACHE', encoding: 'utf8' });
-      await Plug('Share').share({ title: 'MyCarDiary - kopija', files: [r.uri], dialogTitle: 'Sačuvaj kopiju (npr. na Google Drive ili pošalji sebi)' });
+      await Plug('Share').share({ title: 'Car Service Book - kopija', files: [r.uri], dialogTitle: 'Sačuvaj kopiju (npr. na Google Drive ili pošalji sebi)' });
     } catch (e) { if (!/cancel/i.test(e.message || '')) alert('Kopija nije sačuvana: ' + (e.message || e)); }
     return;
   }
   const blob = new Blob([JSON.stringify(S)], { type: 'application/json' });
   const a = document.createElement('a'); a.href = URL.createObjectURL(blob);
-  a.download = `mycardiary-${today()}.json`; a.click();
+  a.download = `car-service-book-${today()}.json`; a.click();
 }
 async function importData(file) {
   if (!file) return;

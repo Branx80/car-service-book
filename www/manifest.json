@@ -1,6 +1,6 @@
 {
-  "name": "MyCarDiary",
-  "short_name": "MyCarDiary",
+  "name": "Car Service Book",
+  "short_name": "Car Service Book",
   "description": "Digitalna servisna knjižica za tvoj auto",
   "start_url": "./index.html",
   "display": "standalone",

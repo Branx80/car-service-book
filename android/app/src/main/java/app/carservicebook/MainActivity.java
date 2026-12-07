@@ -1,4 +1,4 @@
-package app.mycardiary;
+package app.carservicebook;
 
 import android.os.Bundle;
 import androidx.activity.EdgeToEdge;

@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">MyCarDiary</string>
-    <string name="title_activity_main">MyCarDiary</string>
-    <string name="package_name">app.mycardiary</string>
-    <string name="custom_url_scheme">app.mycardiary</string>
+    <string name="app_name">Car Service Book</string>
+    <string name="title_activity_main">Car Service Book</string>
+    <string name="package_name">app.carservicebook</string>
+    <string name="custom_url_scheme">app.carservicebook</string>
 </resources>
