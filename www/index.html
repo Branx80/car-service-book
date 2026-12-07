@@ -8,6 +8,7 @@
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <script src="three.min.js"></script>
+<script src="i18n.js"></script>
 <style>
   :root {
     --bg: #f3f5f8; --card: #fff; --text: #1b2430; --muted: #6b7686;
@@ -78,6 +79,19 @@
   table.yr { width: 100%; border-collapse: collapse; font-size: 14px; }
   table.yr td, table.yr th { padding: 6px 4px; border-bottom: 1px solid var(--line); text-align: right; }
   table.yr td:first-child, table.yr th:first-child { text-align: left; }
+  .hbtn { background: rgba(255,255,255,.15); padding: 6px 10px; font-size: 18px; }
+  .garage { display: grid; grid-template-columns: 1fr; gap: 12px; }
+  @media (min-width: 640px) { .garage { grid-template-columns: 1fr 1fr; } }
+  .gcar { background: var(--card); border-radius: 14px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,.08); cursor: pointer; }
+  .gcar .v3d { height: 170px; background: linear-gradient(#e9eef5, #f7f9fb); position: relative; }
+  .gcar .v3d canvas { display: block; width: 100% !important; height: 100% !important; }
+  .gcar .info { padding: 10px 14px 12px; }
+  .gadd { border: 2px dashed #c5cfdc; border-radius: 14px; min-height: 120px; display: flex; flex-direction: column; align-items: center;
+          justify-content: center; color: var(--muted); cursor: pointer; background: transparent; }
+  .badge-pro { background: linear-gradient(90deg,#f2b705,#e87422); color: #fff; padding: 2px 8px; border-radius: 99px; font-size: 11px; font-weight: 700; }
+  .seg { display: flex; gap: 6px; flex-wrap: wrap; }
+  .seg button { background: var(--bg); color: var(--text); }
+  .seg button.on { background: var(--accent); color: #fff; }
   .chips { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
   .chips button { background: var(--bg); color: var(--text); padding: 6px 10px; font-size: 13px; }
   .chips button.on { background: var(--accent); color: #fff; }
@@ -101,13 +115,14 @@
 </head>
 <body>
 <header>
-  <h1>🚗 Car Service Book</h1>
+  <div class="row"><h1 id="hTitle" onclick="goGarage()" style="cursor:pointer">🚗 Car Service Book</h1>
+    <button class="hbtn" onclick="tab='podesavanja';render()" title="Podešavanja">⚙️</button></div>
   <select id="carSelect" aria-label="Izaberi vozilo"></select>
 </header>
 <main id="view"></main>
 <button class="fab" id="fab" title="Dodaj">+</button>
 <nav id="nav">
-  <button data-tab="pocetna" class="active"><span>🏠</span>Početna</button>
+  <button data-tab="garaza" class="active"><span>🏠</span>Garaža</button>
   <button data-tab="servisi"><span>🔧</span>Servisi</button>
   <button data-tab="podsetnici"><span>⏰</span>Podsetnici</button>
   <button data-tab="gume"><span>🛞</span>Gume</button>
@@ -145,11 +160,53 @@ const save = () => { const r = dbSet('state', S); scheduleNotifications(); retur
 const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
 const car = () => S.cars.find(c => c.id === S.currentCar);
 
+/* ================== Jezici ================== */
+// Aplikacija je napisana na srpskom; I18N[jezik][srpski tekst] = prevod. Dinamički tekstovi idu kroz I18N_RX.
+const I18N = (window.I18N_DATA && I18N_DATA.dict) || { en: {}, de: {} };
+const I18N_RX = {};
+for (const L of ['en', 'de']) I18N_RX[L] = ((window.I18N_DATA && I18N_DATA.rx[L]) || []).map(([p, r]) => [new RegExp(p), r]);
+const MISSING = new Set();
+function tKey(key, L) {
+  const d = I18N[L] || {};
+  if (d[key] != null) return d[key];
+  for (const [re, rp] of I18N_RX[L]) if (re.test(key)) return key.replace(re, rp);
+  for (const [re, fn] of window.I18N_FN || []) { const m = key.match(re); if (m) { const r = fn(...m, L, x => tKey(x, L) ?? x); if (r) return r; } }
+  if (key.includes(' · ')) { const parts = key.split(' · ').map(x => tKey(x, L) ?? x); if (parts.join(' · ') !== key) return parts.join(' · '); }
+  return null;
+}
+function t(str) {
+  const L = S.lang || 'sr'; if (L === 'sr' || str == null) return str;
+  const raw = String(str), key = raw.trim().replace(/\s+/g, ' '); if (!key) return str;
+  const r = tKey(key, L);
+  if (r == null) { if (/[a-zčćžšđ]{3}/i.test(key)) MISSING.add(key); return str; }
+  const lead = raw.match(/^\s*/)[0], trail = raw.match(/\s*$/)[0];
+  return lead + r + trail;
+}
+const ORIG = new WeakMap();
+function translateDom(root) {
+  if (!root) return;
+  const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+  const nodes = []; while (w.nextNode()) nodes.push(w.currentNode);
+  nodes.forEach(n => {
+    if (!n.parentNode || ['SCRIPT', 'STYLE'].includes(n.parentNode.nodeName)) return;
+    if (!ORIG.has(n)) ORIG.set(n, n.nodeValue);
+    const v = t(ORIG.get(n)); if (v !== n.nodeValue) n.nodeValue = v;
+  });
+  root.querySelectorAll && root.querySelectorAll('[placeholder],[title]').forEach(el => {
+    for (const at of ['placeholder', 'title']) { if (!el.hasAttribute(at)) continue;
+      const k = 'i18n' + at; if (el.dataset[k] == null) el.dataset[k] = el.getAttribute(at);
+      el.setAttribute(at, t(el.dataset[k])); }
+  });
+}
+const _alert = window.alert.bind(window), _confirm = window.confirm.bind(window);
+window.alert = m => _alert(t(m)); window.confirm = m => _confirm(t(m));
+const LOCALE = () => ({ sr: 'sr-Latn-RS', en: 'en-GB', de: 'de-DE' })[S.lang || 'sr'];
+
 /* ================== Pomoćne funkcije ================== */
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const today = () => new Date().toISOString().slice(0, 10);
-const fmtDate = d => d ? new Date(d + 'T00:00').toLocaleDateString('sr-Latn-RS') : '';
-const fmtNum = n => (n == null || n === '' || isNaN(n)) ? '' : Number(n).toLocaleString('sr-Latn-RS');
+const fmtDate = d => d ? new Date(d + 'T00:00').toLocaleDateString(LOCALE()) : '';
+const fmtNum = n => (n == null || n === '' || isNaN(n)) ? '' : Number(n).toLocaleString(LOCALE());
 const fmtMoney = n => fmtNum(Math.round(n || 0)) + ' ' + (S.currency || 'RSD');
 const daysUntil = d => Math.round((new Date(d + 'T00:00') - new Date(today() + 'T00:00')) / 86400000);
 function status(days) {
@@ -201,13 +258,30 @@ const CAR_MAKES = {
   'Volvo': ['S60', 'V40', 'V60', 'V70', 'XC40', 'XC60', 'XC90'],
   'Zastava': ['Yugo', 'Florida', '101', '128', '10'],
 };
+const MODEL_BODY = {
+  'SUV / džip': /tiguan|touareg|t-roc|q[2-8]|x[1-7]\b|gl[abce]|stelvio|captiva|duster|kuga|puma|cr-v|hr-v|ix35|kona|santa|tucson|niro|sorento|sportage|stonic|xceed|niva|cx-|asx|outlander|pajero|juke|qashqai|x-trail|mokka|grandland|crossland|2008|3008|5008|captur|kadjar|arkana|arona|ateca|kamiq|karoq|kodiaq|yeti|enyaq|vitara|s-cross|jimny|model y|model x|rav4|c-hr|land cruiser|xc[469]0|e-tron|i3/i,
+  'Karavan': /karavan|variant|combi|touring|kombi\b|avant|sportswagon|estate|v40|v60|v70|jogger|lodgy/i,
+  'Limuzina': /passat|jetta|serija [357]|\ba[4568]\b|c klasa|e klasa|s klasa|cla|insignia|vectra|mondeo|avensis|accord|superb|octavia|toledo|laguna|407|508|c5|c-elysée|logan|159|156|giulia\b|model 3|model s|s60|lancer|6\b|florida|128|cruze|lacetti|accent|corolla|tipo|rapid|vesta|granta/i,
+  'Monovolumen': /touran|zafira|meriva|scenic|c-max|s-max|xsara picasso|altea|500l|b klasa|\b5\b|note/i,
+  'Kombi': /transporter|caddy|berlingo|kangoo|doblo|partner|vito|sprinter|transit/i,
+  'Pikap': /hilux|navara|l200|amarok|ranger/i,
+  'Kupe': /tt\b|mx-5|\ba5\b|serija 2|brz/i,
+};
+function guessBody(make, model) {
+  const m = (model || '').trim(); if (!m) return null;
+  for (const [b, re] of Object.entries(MODEL_BODY)) if (re.test(m)) return b;
+  return 'Hečbek';
+}
 const BODY_TYPES = ['Hečbek', 'Limuzina', 'Karavan', 'SUV / džip', 'Monovolumen', 'Kupe', 'Kombi', 'Pikap'];
 const CAR_COLORS = [['Bela', '#f2f3f5'], ['Srebrna', '#b9bec6'], ['Siva', '#6c727a'], ['Crna', '#1d1f22'], ['Plava', '#1f4fa3'],
   ['Svetlo plava', '#5aa6e0'], ['Crvena', '#c0262d'], ['Bordo', '#6e1a26'], ['Zelena', '#2e6b3f'], ['Žuta', '#f2c230'], ['Narandžasta', '#e87422'], ['Braon', '#6b4a32']];
 const FUELS = ['Benzin', 'Dizel', 'TNG (plin)', 'Metan (CNG)', 'Hibrid', 'Električni'];
 
 /* ================== Navigacija ================== */
-let tab = 'pocetna';
+let tab = 'garaza';
+const MAX_FREE_CARS = 3;
+function goGarage() { tab = 'garaza'; render(); }
+function openCar(id) { S.currentCar = id; tab = 'pocetna'; save(); render(); }
 document.getElementById('nav').addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
   tab = b.dataset.tab; render();
@@ -218,6 +292,8 @@ document.getElementById('carSelect').addEventListener('change', e => {
 });
 document.getElementById('fab').addEventListener('click', () => {
   if (!car()) return carForm();
+  if (tab === 'garaza') return carForm();
+  if (tab === 'podesavanja') return;
   ({ pocetna: quickAdd, servisi: () => serviceForm(), podsetnici: () => reminderForm(),
      gorivo: () => fuelForm(), gume: () => tireForm(), vise: quickAdd })[tab]();
 });
@@ -226,12 +302,19 @@ function render() {
   const sel = document.getElementById('carSelect');
   sel.innerHTML = S.cars.map(c => `<option value="${c.id}" ${c.id === S.currentCar ? 'selected' : ''}>${esc(c.make)} ${esc(c.model)}${c.plate ? ' · ' + esc(c.plate) : ''}</option>`).join('')
     + '<option value="__new">+ Dodaj novo vozilo</option>';
-  sel.style.display = S.cars.length ? '' : 'none';
-  document.querySelectorAll('#nav button').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
+  sel.style.display = S.cars.length && !['garaza', 'podesavanja'].includes(tab) ? '' : 'none';
+  document.querySelectorAll('#nav button').forEach(b => b.classList.toggle('active', b.dataset.tab === tab || (tab === 'pocetna' && b.dataset.tab === 'garaza')));
+  document.getElementById('fab').style.display = tab === 'podesavanja' ? 'none' : '';
+  document.documentElement.lang = S.lang || 'sr';
   const v = document.getElementById('view');
-  if (!car()) { v.innerHTML = welcome(); return; }
-  v.innerHTML = ({ pocetna: home, servisi: services, podsetnici: reminders, gorivo: fuel, gume: tires, vise: more })[tab]();
-  if (tab === 'pocetna') mount3D(car());
+  if (tab === 'podesavanja') v.innerHTML = settings();
+  else if (!S.cars.length) v.innerHTML = welcome();
+  else if (tab === 'garaza' || !car()) { tab = 'garaza'; v.innerHTML = garage(); S.cars.filter(c => !c.photo).forEach(c => mount3D(c, 'v3d-' + c.id, true)); }
+  else {
+    v.innerHTML = ({ pocetna: home, servisi: services, podsetnici: reminders, gorivo: fuel, gume: tires, vise: more })[tab]();
+    if (tab === 'pocetna') mount3D(car(), 'car3d');
+  }
+  translateDom(document.body);
 }
 
 /* ================== Ekrani ================== */
@@ -242,6 +325,53 @@ function welcome() {
     Podaci ostaju samo na ovom uređaju.</p>
     <button onclick="carForm()">Dodaj svoje vozilo</button></div>`;
 }
+
+function garage() {
+  const alerts = [];
+  S.cars.forEach(c => {
+    const n = nextService(c); if (n && n.cls !== 'ok') alerts.push([c, '🔧 ' + 'Servis', n.label, n.cls]);
+    c.reminders.forEach(r => { const d = daysUntil(r.date); if (d <= 30) { const [cls, txt] = status(d); alerts.push([c, r.type, txt, cls]); } });
+  });
+  const full = S.cars.length >= MAX_FREE_CARS;
+  return `<h2 style="margin:4px 2px 12px">Moja garaža</h2>
+  ${alerts.length ? `<div class="card"><h2>Pažnja</h2>${alerts.map(([c, what, txt, cls]) => `<div class="item row" onclick="openCar('${c.id}')" style="cursor:pointer"><div><b>${esc(what)}</b><div class="muted">${esc(c.make)} ${esc(c.model)}</div></div><span class="pill ${cls}">${txt}</span></div>`).join('')}</div>` : ''}
+  <div class="garage">
+    ${S.cars.map(c => `<div class="gcar" onclick="openCar('${c.id}')">
+      ${c.photo ? `<div class="v3d" style="background:#fff"><img src="${c.photo}" alt="" style="width:100%;height:100%;object-fit:cover;display:block"></div>` : `<div class="v3d" id="v3d-${c.id}"></div>`}
+      <div class="info"><div class="row"><b style="font-size:17px">${esc(c.make)} ${esc(c.model)}</b><span class="muted">${esc(c.plate || '')}</span></div>
+        <div class="muted">${fmtNum(currentKm(c))} km${c.year ? ' · ' + esc(c.year) : ''}</div></div></div>`).join('')}
+    <div class="gadd" onclick="carForm()">${full ? '<div style="font-size:26px">🔒</div><div>Dodaj još vozila</div><span class="badge-pro">PRO</span>' : '<div style="font-size:30px">＋</div><div>Dodaj vozilo</div>'}
+      <div class="muted" style="font-size:12px;margin-top:4px">${S.cars.length} / ${MAX_FREE_CARS}</div></div>
+  </div>`;
+}
+function proDialog() {
+  dlgForm.innerHTML = `<h3>Car Service Book <span class="badge-pro">PRO</span></h3>
+    <p>Besplatna verzija čuva do ${MAX_FREE_CARS} vozila. Pro verzija (uskoro) donosi neograničen broj vozila za porodicu ili firmu.</p>
+    <div class="actions"><button type="button" onclick="dlg.close()">U redu</button></div>`;
+  dlgForm.onsubmit = e => e.preventDefault(); translateDom(dlgForm); dlg.showModal();
+}
+
+/* ================== Podešavanja ================== */
+const LANGS = [['sr', 'Srpski'], ['en', 'English'], ['de', 'Deutsch']];
+const CURRENCIES = ['RSD', 'EUR', 'BAM', 'MKD', 'CHF', 'USD'];
+function settings() {
+  return `<h2 style="margin:4px 2px 12px">⚙️ Podešavanja</h2>
+  <div class="card"><h2>Jezik</h2><div class="seg">${LANGS.map(([k, n]) => `<button class="${(S.lang || 'sr') === k ? 'on' : ''}" onclick="setOpt('lang','${k}')">${n}</button>`).join('')}</div></div>
+  <div class="card"><h2>Valuta</h2><div class="seg">${CURRENCIES.map(k => `<button class="${(S.currency || 'RSD') === k ? 'on' : ''}" onclick="setOpt('currency','${k}')">${k}</button>`).join('')}</div></div>
+  <div class="card"><h2>Obaveštenja</h2>
+    <label style="display:flex;gap:10px;align-items:center;color:var(--text);font-size:15px;margin:0"><input type="checkbox" style="width:auto" ${S.notif === false ? '' : 'checked'} onchange="setOpt('notif', this.checked)"> Podsetnici na telefonu (registracija, osiguranje, servis)</label>
+    <p class="muted">Obaveštenja stižu mesec dana, 7 dana i dan pre isteka, i na sam dan, u 9 sati.</p></div>
+  <div class="card"><h2>Rezervna kopija</h2>
+    <p class="muted">Podaci su samo na ovom uređaju. Povremeno sačuvaj kopiju da ih ne izgubiš ili da ih preneseš na drugi telefon.</p>
+    <div class="actions" style="justify-content:flex-start">
+      <button onclick="exportData()">Sačuvaj kopiju</button>
+      <button class="sec" onclick="document.getElementById('imp').click()">Učitaj kopiju</button>
+      <input type="file" id="imp" accept=".json,application/json" style="display:none" onchange="importData(this.files[0])">
+    </div></div>
+  <div class="card"><h2>Verzija</h2><div class="row"><span>Besplatna verzija · do ${MAX_FREE_CARS} vozila</span><span class="badge-pro">PRO uskoro</span></div>
+    <p class="muted">Car Service Book 1.1</p></div>`;
+}
+function setOpt(k, v) { S[k] = v; save(); render(); }
 
 function nextService(c) {
   const last = [...c.services].sort((a, b) => b.date.localeCompare(a.date) || b.km - a.km)[0];
@@ -270,6 +400,7 @@ function home() {
   return `
   <div class="card">
     <div id="car3d"></div>
+    ${c.photo ? `<img src="${c.photo}" alt="" style="width:100%;max-height:200px;object-fit:cover;border-radius:10px;margin-bottom:10px">` : `<div class="muted" style="text-align:center;margin-bottom:8px"><a href="#" onclick="carForm('${c.id}');return false">📷 Dodaj sliku svog auta, postaće crtež u garaži</a></div>`}
     <div class="row"><div><div class="big">${esc(c.make)} ${esc(c.model)}</div>
       <div class="muted">${[c.year, c.fuelType, c.plate].filter(Boolean).map(esc).join(' · ')}</div></div>
       <button class="sec small" onclick="carForm('${c.id}')">Izmeni</button></div>
@@ -428,28 +559,25 @@ function more() {
   <div class="card"><h2>🖨️ Štampa / PDF</h2>
     <p class="muted">Napravi lepo složen izveštaj sa svim podacima o autu: servisi, gume, gorivo, podsetnici, troškovi i računi. Možeš ga odštampati ili sačuvati kao PDF.</p>
     <div class="actions" style="justify-content:flex-start"><button onclick="printForm()">Štampaj / sačuvaj PDF</button></div></div>
-  <div class="card"><h2>Rezervna kopija</h2>
-    <p class="muted">Podaci su samo na ovom uređaju. Povremeno sačuvaj kopiju da ih ne izgubiš ili da ih preneseš na drugi telefon.</p>
-    <div class="actions" style="justify-content:flex-start">
-      <button onclick="exportData()">Sačuvaj kopiju</button>
-      <button class="sec" onclick="document.getElementById('imp').click()">Učitaj kopiju</button>
-      <input type="file" id="imp" accept=".json,application/json" style="display:none" onchange="importData(this.files[0])">
-    </div></div>`;
+  <div class="card"><div class="row"><h2>Podešavanja</h2><button class="sec small" onclick="tab='podesavanja';render()">⚙️ Otvori</button></div>
+    <p class="muted">Jezik, valuta, obaveštenja i rezervna kopija.</p></div>`;
 }
 
 /* ================== Forme ================== */
 const dlg = document.getElementById('dlg'), dlgForm = document.getElementById('dlgForm');
+const _showModal = dlg.showModal.bind(dlg); dlg.showModal = () => { translateDom(dlgForm); _showModal(); };
 function openForm(title, fields, onSave, onDelete) {
   dlgForm.innerHTML = `<h3>${title}</h3>` + fields.map(f => {
     const v = f.value ?? '';
     let input;
-    if (f.options) input = `<select name="${f.name}">${f.options.map(o => `<option ${o === v ? 'selected' : ''}>${esc(o)}</option>`).join('')}</select>`;
+    if (f.options) input = `<select name="${f.name}">${f.options.map(o => `<option value="${esc(o)}" ${o === v ? 'selected' : ''}>${esc(o)}</option>`).join('')}</select>`;
     else if (f.type === 'swatch') input = `<div class="swatches">${CAR_COLORS.map(([n, h]) => `<label title="${n}"><input type="radio" name="${f.name}" value="${h}" ${h === v ? 'checked' : ''}><span style="background:${h}"></span></label>`).join('')}</div>`;
     else if (f.type === 'receipt') input = `${v ? `<img src="${v}" style="max-width:100%;max-height:220px;border-radius:8px;display:block;margin-bottom:6px">
         <label style="display:flex;gap:6px;align-items:center;margin:0 0 6px"><input type="checkbox" name="${f.name}__del" style="width:auto"> Ukloni ovaj račun</label>` : ''}
         <input name="${f.name}" type="file" accept="image/*">`;
     else if (f.type === 'textarea') input = `<textarea name="${f.name}">${esc(v)}</textarea>`;
     else input = `<input name="${f.name}" type="${f.type || 'text'}" value="${esc(v)}" ${f.required ? 'required' : ''} ${f.type === 'number' ? 'step="any" inputmode="decimal"' : ''} ${f.attrs || ''}>`;
+    if (f.cartoon) input = input.replace('Ukloni ovaj račun', 'Ukloni sliku');
     return `<label>${f.label}${f.required ? ' *' : ''}</label>${input}${f.hint ? `<div class="muted">${f.hint}</div>` : ''}`;
   }).join('') + `<div class="actions">${onDelete ? '<button type="button" class="danger" id="delBtn">Obriši</button>' : ''}
     <button type="button" class="sec" id="cancelBtn">Otkaži</button><button type="submit" value="ok">Sačuvaj</button></div>`;
@@ -460,7 +588,7 @@ function openForm(title, fields, onSave, onDelete) {
       if (f.type === 'number' && data[f.name] !== '') data[f.name] = +data[f.name];
       if (f.type === 'receipt') {
         const file = data[f.name], del = data[f.name + '__del']; delete data[f.name + '__del'];
-        if (file && file.size) data[f.name] = await shrink(file);
+        if (file && file.size) data[f.name] = f.cartoon ? await cartoonize(file) : await shrink(file);
         else if (del) data[f.name] = '';
         else delete data[f.name];
       }
@@ -474,20 +602,25 @@ function openForm(title, fields, onSave, onDelete) {
     dlgForm.insertAdjacentHTML('beforeend', `<datalist id="makesList">${Object.keys(CAR_MAKES).map(m => `<option value="${m}">`).join('')}</datalist><datalist id="modelsList"></datalist>`);
     const fill = () => document.getElementById('modelsList').innerHTML = (CAR_MAKES[mk.value] || []).map(m => `<option value="${esc(m)}">`).join('');
     mk.addEventListener('input', fill); fill();
+    const md = dlgForm.querySelector('[name=model]'), bd = dlgForm.querySelector('[name=body]');
+    md.addEventListener('input', () => { const b = guessBody(mk.value, md.value); if (b && bd) bd.value = b; });
   }
   if (onDelete) document.getElementById('delBtn').onclick = () => {
     if (confirm('Da li sigurno želiš da obrišeš?')) { onDelete(); dlg.close(); save(); render(); }
   };
+  translateDom(dlgForm);
   dlg.showModal();
 }
 
 function carForm(id) {
+  if (!id && S.cars.length >= MAX_FREE_CARS) return proDialog();
   const c = S.cars.find(x => x.id === id) || {};
   openForm(id ? 'Izmeni vozilo' : 'Novo vozilo', [
     { name: 'make', label: 'Marka', value: c.make, required: true, attrs: 'list="makesList" autocomplete="off" placeholder="Izaberi ili upiši marku"' },
     { name: 'model', label: 'Model', value: c.model, required: true, attrs: 'list="modelsList" autocomplete="off" placeholder="Izaberi ili upiši model"' },
     { name: 'body', label: 'Oblik auta (za 3D prikaz)', value: c.body || 'Hečbek', options: BODY_TYPES },
     { name: 'paint', label: 'Boja auta', value: c.paint || '#b9bec6', type: 'swatch' },
+    { name: 'photo', label: 'Slika tvog auta (postaje crtež)', value: c.photo, type: 'receipt', cartoon: true, hint: 'Slikaj auto sa strane ili spreda, na svetlu. Telefon je pretvori u crtež za garažu.' },
     { name: 'year', label: 'Godište', value: c.year, type: 'number' },
     { name: 'fuelType', label: 'Gorivo', value: c.fuelType, options: FUELS },
     { name: 'plate', label: 'Registarska oznaka', value: c.plate, attrs: 'placeholder="BG-123-AB"' },
@@ -499,8 +632,9 @@ function carForm(id) {
   ], d => {
     if (id) Object.assign(c, d);
     else { const n = { id: uid(), services: [], reminders: [], fuel: [], expenses: [], docs: [], tires: [], ...d };
-           S.cars.push(n); S.currentCar = n.id; tab = 'pocetna'; }
-  }, id ? () => { S.cars = S.cars.filter(x => x.id !== id); S.currentCar = S.cars[0]?.id || null; } : null);
+           if (!d.body || d.body === 'Hečbek') d.body = n.body = guessBody(d.make, d.model) || 'Hečbek';
+           S.cars.push(n); S.currentCar = n.id; tab = 'garaza'; }
+  }, id ? () => { S.cars = S.cars.filter(x => x.id !== id); S.currentCar = S.cars[0]?.id || null; tab = 'garaza'; } : null);
 }
 
 function crud(listName, id, title, fields, defaults = {}) {
@@ -591,6 +725,42 @@ function shrink(file) {
     img.onerror = rej; img.src = url;
   });
 }
+/* Slika auta -> crtež (sve se radi na telefonu, bez interneta) */
+function cartoonize(file) {
+  return new Promise((res, rej) => {
+    const img = new Image(), url = URL.createObjectURL(file);
+    img.onload = () => {
+      const max = 900, k = Math.min(1, max / Math.max(img.width, img.height));
+      const W = Math.round(img.width * k), H = Math.round(img.height * k);
+      const cv = document.createElement('canvas'); cv.width = W; cv.height = H;
+      const x = cv.getContext('2d', { willReadFrequently: true });
+      // 1) zamućenje (glatke površine)
+      x.filter = 'blur(2px) saturate(1.35) contrast(1.1)'; x.drawImage(img, 0, 0, W, H); x.filter = 'none';
+      const col = x.getImageData(0, 0, W, H), cd = col.data;
+      // 2) ivice iz originala (Sobel)
+      const g = document.createElement('canvas'); g.width = W; g.height = H;
+      const gx = g.getContext('2d', { willReadFrequently: true }); gx.filter = 'blur(1px) grayscale(1)'; gx.drawImage(img, 0, 0, W, H);
+      const gd = gx.getImageData(0, 0, W, H).data, edge = new Uint8Array(W * H);
+      const L = i => gd[i * 4];
+      for (let yy = 1; yy < H - 1; yy++) for (let xx = 1; xx < W - 1; xx++) {
+        const i = yy * W + xx;
+        const sx = -L(i - W - 1) - 2 * L(i - 1) - L(i + W - 1) + L(i - W + 1) + 2 * L(i + 1) + L(i + W + 1);
+        const sy = -L(i - W - 1) - 2 * L(i - W) - L(i - W + 1) + L(i + W - 1) + 2 * L(i + W) + L(i + W + 1);
+        edge[i] = Math.hypot(sx, sy) > 110 ? 1 : 0;
+      }
+      // 3) manje boja (posterizacija) + crne linije
+      const q = v => Math.min(255, Math.round(v / 42) * 42 + 10);
+      for (let i = 0; i < W * H; i++) {
+        const o = i * 4;
+        if (edge[i]) { cd[o] = cd[o + 1] = cd[o + 2] = 25; }
+        else { cd[o] = q(cd[o]); cd[o + 1] = q(cd[o + 1]); cd[o + 2] = q(cd[o + 2]); }
+      }
+      x.putImageData(col, 0, 0); URL.revokeObjectURL(url);
+      res(cv.toDataURL('image/jpeg', 0.85));
+    };
+    img.onerror = rej; img.src = url;
+  });
+}
 function docForm() {
   openForm('Novi dokument / slika', [
     { name: 'type', label: 'Vrsta', options: DOC_TYPES },
@@ -663,7 +833,8 @@ function printReport(o) {
       r.map(([x, t]) => `<div class="rc"><b>${esc(t)}</b> · ${fmtDate(x.date)}<br><img src="${x.receipt}"></div>`).join('') +
       docs.map(d => `<div class="rc"><b>${esc(d.title || d.type)}</b> · ${esc(d.type)}<br><img src="${d.img}"></div>`).join('');
   }
-  document.getElementById('print').innerHTML = h;
+  document.getElementById('print').innerHTML = h; translateDom(document.getElementById('print'));
+  h = document.getElementById('print').innerHTML;
   if (NATIVE && Plug('Printer')) {
     const doc = `<!DOCTYPE html><html><head><meta charset="utf-8">${document.querySelector('style').outerHTML}</head><body><div id="print">${h}</div></body></html>`;
     Plug('Printer').printHtml({ html: doc, name: `Car Service Book - ${c.make} ${c.model}` }).catch(e => alert('Štampa nije uspela: ' + (e.message || e)));
@@ -682,13 +853,15 @@ const PROFILES = {
   'Kombi':       { L: 2.45, belt: 1.15, roof: 2.10, hood: 2.05, ws: 1.55, re: -2.30, rw: -2.40, r: 0.36, trunk: 0 },
   'Pikap':       { L: 2.55, belt: 1.15, roof: 1.80, hood: 1.30, ws: 0.65, re: -0.55, rw: -0.75, r: 0.39, trunk: 2 },
 };
-let R3 = null;
-function mount3D(c) {
-  const box = document.getElementById('car3d');
+const VIEWS = {};
+function mount3D(c, boxId, small) {
+  const box = document.getElementById(boxId);
   if (!box) return;
-  if (!window.THREE) { box.innerHTML = '<div class="empty" style="font-size:64px;padding-top:50px">🚗</div>'; return; }
+  const fallback = () => box.innerHTML = '<div class="empty" style="font-size:64px;padding-top:40px">🚗</div>';
+  if (!window.THREE) return fallback();
   try {
-    if (!R3) {
+    let V = VIEWS[boxId];
+    if (!V) {
       const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
       renderer.setPixelRatio(Math.min(2, devicePixelRatio));
       const scene = new THREE.Scene(), cam = new THREE.PerspectiveCamera(30, 2, 0.1, 100);
@@ -697,32 +870,35 @@ function mount3D(c) {
       const back = new THREE.DirectionalLight(0xffffff, 0.8); back.position.set(-5, 3, -4); scene.add(back);
       const shadow = new THREE.Mesh(new THREE.CircleGeometry(1, 48), new THREE.MeshBasicMaterial({ color: 0x000000, transparent: true, opacity: 0.18 }));
       shadow.rotation.x = -Math.PI / 2; shadow.position.y = 0.005; shadow.scale.set(2.9, 1.35, 1); scene.add(shadow);
-      R3 = { renderer, scene, cam, group: null, key: '', angle: -0.55, drag: null, last: 0 };
+      V = VIEWS[boxId] = { renderer, scene, cam, group: null, key: '', angle: -0.55, drag: null, last: 0, moved: 0 };
       const el = renderer.domElement;
-      el.addEventListener('pointerdown', e => { R3.drag = e.clientX; el.setPointerCapture(e.pointerId); });
-      el.addEventListener('pointermove', e => { if (R3.drag != null) { R3.angle += (e.clientX - R3.drag) * 0.01; R3.drag = e.clientX; R3.last = performance.now(); } });
-      el.addEventListener('pointerup', () => { R3.drag = null; R3.last = performance.now(); });
+      if (!small) {
+        el.addEventListener('pointerdown', e => { V.drag = e.clientX; el.setPointerCapture(e.pointerId); });
+        el.addEventListener('pointermove', e => { if (V.drag != null) { V.angle += (e.clientX - V.drag) * 0.01; V.drag = e.clientX; V.last = performance.now(); } });
+        el.addEventListener('pointerup', () => { V.drag = null; V.last = performance.now(); });
+      }
       const loop = () => {
+        if (!V.renderer.domElement.isConnected && V.mounted) { V.renderer.dispose(); V.renderer.forceContextLoss(); delete VIEWS[boxId]; return; }
         requestAnimationFrame(loop);
-        if (!R3.renderer.domElement.isConnected) return;
-        if (R3.drag == null && performance.now() - R3.last > 2500) R3.angle += 0.006;
-        R3.group.rotation.y = R3.angle;
-        R3.renderer.render(R3.scene, R3.cam);
+        if (!V.renderer.domElement.isConnected) return;
+        if (V.drag == null && performance.now() - V.last > 2500) V.angle += small ? 0.004 : 0.006;
+        V.group.rotation.y = V.angle;
+        V.renderer.render(V.scene, V.cam);
       };
       requestAnimationFrame(loop);
     }
-    const key = (c.body || 'Hečbek') + (c.paint || '');
-    if (R3.key !== key) {
-      if (R3.group) R3.scene.remove(R3.group);
-      R3.group = buildCar(c.body || 'Hečbek', c.paint || '#b9bec6'); R3.scene.add(R3.group); R3.key = key;
-      const L = PROFILES[c.body || 'Hečbek'].L;
-      R3.cam.position.set(0, 2.4, 6.2 + (L - 2) * 2); R3.cam.lookAt(0, 0.75, 0);
+    const body = c.body || 'Hečbek', key = body + (c.paint || '');
+    if (V.key !== key) {
+      if (V.group) V.scene.remove(V.group);
+      V.group = buildCar(body, c.paint || '#b9bec6'); V.scene.add(V.group); V.key = key;
+      const L = PROFILES[body].L;
+      V.cam.position.set(0, 2.4, (small ? 6.6 : 6.2) + (L - 2) * 2); V.cam.lookAt(0, 0.75, 0);
     }
-    box.innerHTML = ''; box.appendChild(R3.renderer.domElement);
-    box.insertAdjacentHTML('beforeend', '<div class="hint">prevuci da okreneš</div>');
-    const w = box.clientWidth || 360, h = box.clientHeight || 220;
-    R3.renderer.setSize(w, h, false); R3.cam.aspect = w / h; R3.cam.updateProjectionMatrix();
-  } catch (e) { console.warn(e); box.innerHTML = '<div class="empty" style="font-size:64px;padding-top:50px">🚗</div>'; }
+    box.innerHTML = ''; box.appendChild(V.renderer.domElement); V.mounted = true;
+    if (!small) box.insertAdjacentHTML('beforeend', '<div class="hint">prevuci da okreneš</div>');
+    const w = box.clientWidth || 360, h = box.clientHeight || 200;
+    V.renderer.setSize(w, h, false); V.cam.aspect = w / h; V.cam.updateProjectionMatrix();
+  } catch (e) { console.warn(e); fallback(); }
 }
 function buildCar(body, paintHex) {
   const P = PROFILES[body] || PROFILES['Hečbek'], T = THREE, g = new T.Group();
@@ -810,7 +986,7 @@ async function exportData() {
   if (NATIVE && Plug('Filesystem') && Plug('Share')) {
     try {
       const r = await Plug('Filesystem').writeFile({ path: name, data: JSON.stringify(S), directory: 'CACHE', encoding: 'utf8' });
-      await Plug('Share').share({ title: 'Car Service Book - kopija', files: [r.uri], dialogTitle: 'Sačuvaj kopiju (npr. na Google Drive ili pošalji sebi)' });
+      await Plug('Share').share({ title: t('Car Service Book - kopija'), files: [r.uri], dialogTitle: t('Sačuvaj kopiju (npr. na Google Drive ili pošalji sebi)') });
     } catch (e) { if (!/cancel/i.test(e.message || '')) alert('Kopija nije sačuvana: ' + (e.message || e)); }
     return;
   }
@@ -834,6 +1010,7 @@ let notifTimer = null;
 function scheduleNotifications() {
   const LN = Plug('LocalNotifications'); if (!LN) return;
   clearTimeout(notifTimer);
+  if (S.notif === false) { LN.getPending().then(p => p.notifications.length && LN.cancel({ notifications: p.notifications.map(n => ({ id: n.id })) })).catch(() => {}); return; }
   notifTimer = setTimeout(async () => {
     try {
       let perm = await LN.checkPermissions();
@@ -845,7 +1022,7 @@ function scheduleNotifications() {
       const add = (key, date, title, body) => {
         for (const [before, when] of [[30, 'za mesec dana'], [7, 'za 7 dana'], [1, 'sutra'], [0, 'danas']]) {
           const at = new Date(date + 'T09:00'); at.setDate(at.getDate() - before);
-          if (at.getTime() > now + 60000) list.push({ id: hashId(key + before), title: title.replace('{kad}', when), body: body.replace('{kad}', when), schedule: { at, allowWhileIdle: true } });
+          if (at.getTime() > now + 60000) list.push({ id: hashId(key + before), title: t(title.replace('{kad}', when)), body: t(body.replace('{kad}', when)), schedule: { at, allowWhileIdle: true } });
         }
       };
       for (const c of S.cars) {
@@ -861,7 +1038,7 @@ function scheduleNotifications() {
 }
 function kmCheckNotice(c) {
   const LN = Plug('LocalNotifications'), n = nextService(c);
-  if (!LN || !n || n.cls === 'ok') return;
+  if (!LN || !n || n.cls === 'ok' || S.notif === false) return;
   const key = 'kmNotice-' + c.id + '-' + n.label;
   if (sessionStorage.getItem(key)) return; sessionStorage.setItem(key, 1);
   LN.schedule({ notifications: [{ id: hashId(key), title: '🔧 Servis ' + (n.cls === 'bad' ? 'kasni' : 'je uskoro'), body: `${c.make} ${c.model}: ${n.text}`, schedule: { at: new Date(Date.now() + 3000) } }] }).catch(() => {});
