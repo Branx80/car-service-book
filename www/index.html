@@ -8,6 +8,7 @@
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <script src="i18n.js"></script>
+<script src="ort/ort.wasm.min.js"></script>
 <style>
   :root {
     --bg: #f3f5f8; --card: #fff; --text: #1b2430; --muted: #6b7686;
@@ -225,37 +226,9 @@ const EXPENSE_TYPES = ['Parking', 'Pranje', 'Putarina', 'Kazna', 'Oprema', 'Osta
 const DOC_TYPES = ['Saobraćajna dozvola', 'Polisa osiguranja', 'Račun', 'Zapisnik tehničkog', 'Fotografija auta', 'Ostalo'];
 const TIRE_ACTIONS = ['Kupovina novih guma', 'Montaža zimskih', 'Montaža letnjih', 'Rotacija guma', 'Popravka / krpljenje', 'Balansiranje', 'Ostalo'];
 const TIRE_SEASONS = ['Zimske', 'Letnje', 'Celogodišnje'];
-const CAR_MAKES = {
-  'Alfa Romeo': ['147', '156', '159', 'Giulietta', 'Giulia', 'MiTo', 'Stelvio'],
-  'Audi': ['A1', 'A3', 'A4', 'A5', 'A6', 'A8', 'Q2', 'Q3', 'Q5', 'Q7', 'TT', 'e-tron'],
-  'BMW': ['Serija 1', 'Serija 2', 'Serija 3', 'Serija 5', 'Serija 7', 'X1', 'X3', 'X5', 'X6', 'i3'],
-  'Chevrolet': ['Aveo', 'Captiva', 'Cruze', 'Lacetti', 'Spark'],
-  'Citroën': ['Berlingo', 'C1', 'C3', 'C4', 'C5', 'C-Elysée', 'Xsara Picasso'],
-  'Dacia': ['Duster', 'Logan', 'Sandero', 'Jogger', 'Spring', 'Lodgy'],
-  'Fiat': ['500', 'Bravo', 'Doblo', 'Grande Punto', 'Panda', 'Punto', 'Stilo', 'Tipo', '500L', '500X'],
-  'Ford': ['C-Max', 'Fiesta', 'Focus', 'Fusion', 'Kuga', 'Mondeo', 'Puma', 'S-Max', 'Transit'],
-  'Honda': ['Accord', 'Civic', 'CR-V', 'HR-V', 'Jazz'],
-  'Hyundai': ['Accent', 'Getz', 'i10', 'i20', 'i30', 'ix35', 'Kona', 'Santa Fe', 'Tucson'],
-  'Kia': ['Ceed', 'Niro', 'Picanto', 'Rio', 'Sorento', 'Sportage', 'Stonic', 'XCeed'],
-  'Lada': ['Niva', 'Granta', 'Vesta', 'Samara'],
-  'Mazda': ['2', '3', '5', '6', 'CX-3', 'CX-30', 'CX-5', 'MX-5'],
-  'Mercedes-Benz': ['A klasa', 'B klasa', 'C klasa', 'E klasa', 'S klasa', 'CLA', 'GLA', 'GLC', 'GLE', 'Vito', 'Sprinter'],
-  'Mitsubishi': ['ASX', 'Colt', 'Lancer', 'Outlander', 'Pajero', 'L200'],
-  'Nissan': ['Juke', 'Micra', 'Note', 'Navara', 'Qashqai', 'X-Trail', 'Leaf'],
-  'Opel': ['Astra', 'Corsa', 'Insignia', 'Meriva', 'Mokka', 'Vectra', 'Zafira', 'Grandland', 'Crossland'],
-  'Peugeot': ['107', '206', '207', '208', '307', '308', '407', '508', '2008', '3008', '5008', 'Partner'],
-  'Renault': ['Captur', 'Clio', 'Kadjar', 'Kangoo', 'Laguna', 'Megane', 'Scenic', 'Twingo', 'Arkana'],
-  'Seat': ['Arona', 'Ateca', 'Ibiza', 'Leon', 'Toledo', 'Altea'],
-  'Škoda': ['Fabia', 'Octavia', 'Superb', 'Rapid', 'Scala', 'Kamiq', 'Karoq', 'Kodiaq', 'Yeti', 'Enyaq'],
-  'Suzuki': ['Swift', 'Vitara', 'SX4', 'S-Cross', 'Ignis', 'Jimny'],
-  'Tesla': ['Model 3', 'Model Y', 'Model S', 'Model X'],
-  'Toyota': ['Auris', 'Avensis', 'Aygo', 'C-HR', 'Corolla', 'RAV4', 'Yaris', 'Land Cruiser', 'Hilux'],
-  'Volkswagen': ['Caddy', 'Golf', 'Jetta', 'Passat', 'Polo', 'Tiguan', 'Touareg', 'Touran', 'T-Roc', 'Up!', 'ID.3', 'Transporter'],
-  'Volvo': ['S60', 'V40', 'V60', 'V70', 'XC40', 'XC60', 'XC90'],
-  'Zastava': ['Yugo', 'Florida', '101', '128', '10'],
-};
+const CAR_MAKES = {"Abarth":["500","595","695","124 Spider","Punto Evo","500e"],"Aiways":["U5","U6"],"Alfa Romeo":["33","75","145","146","147","155","156","159","164","166","Brera","Giulia","Giulietta","GT","GTV","Junior","MiTo","Spider","Stelvio","Tonale"],"Alpine":["A110","A290"],"Aston Martin":["DB9","DB11","DB12","DBX","Rapide","Vantage"],"Audi":["80","90","100","A1","A2","A3","A4","A4 Allroad","A5","A6","A6 Allroad","A7","A8","e-tron","e-tron GT","Q2","Q3","Q4 e-tron","Q5","Q6 e-tron","Q7","Q8","R8","RS3","RS4","RS6","S3","S4","TT"],"Bentley":["Bentayga","Continental GT","Flying Spur"],"BMW":["Serija 1","Serija 2","Serija 2 Active Tourer","Serija 3","Serija 4","Serija 5","Serija 6","Serija 7","Serija 8","i3","i4","i5","i7","iX","iX1","iX3","M2","M3","M4","M5","X1","X2","X3","X4","X5","X6","X7","Z3","Z4"],"BYD":["Atto 3","Dolphin","Han","Seal","Seal U","Tang"],"Cadillac":["Escalade","CT6","XT5"],"Chevrolet":["Aveo","Camaro","Captiva","Cruze","Epica","Kalos","Lacetti","Matiz","Nubira","Orlando","Spark","Trax","Volt"],"Chrysler":["300C","Grand Voyager","PT Cruiser","Voyager"],"Citroën":["AX","Berlingo","BX","C1","C2","C3","C3 Aircross","C3 Picasso","C4","C4 Cactus","C4 Picasso","C4 X","C5","C5 Aircross","C5 X","C8","C-Crosser","C-Elysée","DS3","DS4","DS5","Jumper","Jumpy","Nemo","Saxo","Spacetourer","Xantia","Xsara","Xsara Picasso","ZX","ë-C4"],"Cupra":["Born","Formentor","Leon","Ateca","Tavascan","Terramar"],"Dacia":["1300","1310","Bigster","Dokker","Duster","Jogger","Lodgy","Logan","Logan MCV","Sandero","Sandero Stepway","Spring"],"Daewoo":["Espero","Kalos","Lanos","Leganza","Matiz","Nexia","Nubira","Tacuma"],"Daihatsu":["Charade","Cuore","Materia","Sirion","Terios"],"Dodge":["Caliber","Challenger","Charger","Durango","Journey","Nitro","RAM"],"DS":["DS 3","DS 4","DS 5","DS 7","DS 9"],"Ferrari":["296","458","488","812","California","F8","Portofino","Purosangue","Roma","SF90"],"Fiat":["126","500","500L","500X","500e","600","Barchetta","Brava","Bravo","Croma","Doblo","Ducato","Fiorino","Freemont","Grande Punto","Idea","Linea","Marea","Multipla","Palio","Panda","Punto","Punto Evo","Qubo","Scudo","Sedici","Seicento","Stilo","Tempra","Tipo","Ulysse","Uno"],"Fisker":["Ocean"],"Ford":["B-Max","Bronco","C-Max","EcoSport","Edge","Escort","Explorer","Fiesta","Focus","Fusion","Galaxy","Ka","Ka+","Kuga","Mondeo","Mustang","Mustang Mach-E","Puma","Ranger","S-Max","Sierra","Tourneo Connect","Tourneo Courier","Tourneo Custom","Transit","Transit Connect","Transit Custom"],"Genesis":["G70","G80","GV60","GV70","GV80"],"Honda":["Accord","City","Civic","CR-V","CR-Z","e","FR-V","HR-V","Insight","Jazz","Legend","Prelude","ZR-V"],"Hyundai":["Accent","Atos","Bayon","Coupe","Elantra","Galloper","Genesis","Getz","H-1","i10","i20","i30","i40","Ioniq","Ioniq 5","Ioniq 6","ix20","ix35","Kona","Matrix","Santa Fe","Sonata","Terracan","Trajet","Tucson"],"Infiniti":["FX","Q30","Q50","QX70"],"Isuzu":["D-Max"],"Iveco":["Daily"],"Jaguar":["E-Pace","F-Pace","F-Type","I-Pace","S-Type","XE","XF","XJ","X-Type"],"Jeep":["Avenger","Cherokee","Commander","Compass","Grand Cherokee","Renegade","Wrangler"],"Kia":["Carens","Carnival","Ceed","Cerato","EV3","EV6","EV9","Magentis","Niro","Opirus","Optima","Picanto","ProCeed","Rio","Sorento","Soul","Sportage","Stinger","Stonic","Venga","XCeed"],"Lada":["110","111","112","2101","2105","2107","Granta","Kalina","Largus","Niva","Priora","Samara","Vesta","XRAY"],"Lamborghini":["Huracán","Revuelto","Urus"],"Lancia":["Delta","Kappa","Lybra","Musa","Phedra","Thema","Thesis","Ypsilon"],"Land Rover":["Defender","Discovery","Discovery Sport","Freelander","Range Rover","Range Rover Evoque","Range Rover Sport","Range Rover Velar"],"Lexus":["CT","ES","IS","LBX","NX","RX","UX"],"Lynk & Co":["01","02"],"Maserati":["Ghibli","Grecale","Levante","Quattroporte"],"Mazda":["2","3","5","6","121","323","626","CX-3","CX-30","CX-5","CX-60","CX-7","CX-80","MX-30","MX-5","Premacy","RX-8"],"Mercedes-Benz":["A klasa","B klasa","C klasa","CL","CLA","CLK","CLS","E klasa","EQA","EQB","EQC","EQE","EQS","G klasa","GL","GLA","GLB","GLC","GLE","GLK","GLS","M klasa","R klasa","S klasa","SL","SLK","Sprinter","V klasa","Vaneo","Viano","Vito","X klasa","190","W124"],"MG":["3","4","5","HS","Marvel R","MG4","MG5","ZS","Cyberster"],"Mini":["Cabrio","Clubman","Cooper","Countryman","Coupe","One","Paceman","Aceman"],"Mitsubishi":["ASX","Carisma","Colt","Eclipse Cross","Galant","Grandis","L200","Lancer","Outlander","Pajero","Pajero Pinin","Space Star","Space Wagon"],"Moskvič":["2140","412","Aleko"],"Nissan":["Almera","Almera Tino","Ariya","Juke","Leaf","Micra","Murano","Navara","Note","NV200","Pathfinder","Patrol","Primera","Pulsar","Qashqai","Qashqai+2","Sunny","Terrano","Townstar","X-Trail"],"Opel":["Adam","Agila","Ampera","Antara","Ascona","Astra","Calibra","Cascada","Combo","Corsa","Crossland","Frontera","Grandland","Insignia","Kadett","Karl","Meriva","Mokka","Movano","Omega","Rocks-e","Signum","Tigra","Vectra","Vivaro","Zafira"],"Peugeot":["106","107","108","205","206","206+","207","208","301","306","307","308","309","405","406","407","408","508","605","607","807","1007","2008","3008","4007","5008","Bipper","Boxer","Expert","iOn","Partner","Rifter","RCZ","Traveller"],"Polestar":["2","3","4"],"Porsche":["911","718 Boxster","718 Cayman","Cayenne","Macan","Panamera","Taycan"],"Renault":["4","5","Arkana","Austral","Captur","Clio","Espace","Express","Fluence","Grand Scenic","Kadjar","Kangoo","Koleos","Laguna","Latitude","Master","Megane","Megane E-Tech","Modus","Rafale","R19","Safrane","Scenic","Symbol","Talisman","Thalia","Trafic","Twingo","Twizy","Vel Satis","Zoe"],"Rolls-Royce":["Cullinan","Ghost","Phantom"],"Rover":["25","45","75","200","400"],"Saab":["9-3","9-5","900"],"Seat":["Alhambra","Altea","Arona","Arosa","Ateca","Cordoba","Exeo","Ibiza","Leon","Marbella","Mii","Tarraco","Toledo"],"Škoda":["105","120","Citigo","Elroq","Enyaq","Fabia","Favorit","Felicia","Kamiq","Karoq","Kodiaq","Octavia","Rapid","Roomster","Scala","Superb","Yeti"],"Smart":["ForFour","ForTwo","Roadster","#1","#3"],"SsangYong":["Actyon","Korando","Kyron","Musso","Rexton","Rodius","Tivoli","Torres","XLV"],"Subaru":["BRZ","Forester","Impreza","Justy","Legacy","Levorg","Outback","Solterra","XV"],"Suzuki":["Alto","Baleno","Celerio","Grand Vitara","Ignis","Jimny","Liana","S-Cross","Splash","Swace","Swift","SX4","Across","Vitara","Wagon R+"],"Tesla":["Model 3","Model S","Model X","Model Y","Cybertruck"],"Toyota":["Auris","Avensis","Aygo","Aygo X","bZ4X","Camry","Carina","Celica","C-HR","Corolla","Corolla Cross","Corolla Verso","GR86","GR Yaris","Highlander","Hilux","iQ","Land Cruiser","Mirai","Prius","Proace","Proace City","RAV4","Starlet","Supra","Urban Cruiser","Verso","Yaris","Yaris Cross"],"Trabant":["601"],"Volkswagen":["Amarok","Arteon","Beetle","Bora","Buba","Caddy","California","Caravelle","Corrado","Crafter","Eos","Fox","Golf","Golf Plus","Golf Sportsvan","Golf Variant","ID.3","ID.4","ID.5","ID.7","ID. Buzz","Jetta","Lupo","Multivan","Passat","Passat Variant","Passat CC","Phaeton","Polo","Scirocco","Sharan","Taigo","T-Cross","Tiguan","Tiguan Allspace","Touareg","Touran","Transporter","T-Roc","Up!","Vento"],"Volvo":["240","440","740","850","940","C30","C40","EX30","EX90","S40","S60","S70","S80","S90","V40","V50","V60","V70","V90","XC40","XC60","XC70","XC90"],"Wartburg":["353"],"Zastava":["10","101","128","750 (Fića)","Florida","Koral","Skala","Yugo"]};
 const MODEL_BODY = {
-  'SUV / džip': /tiguan|touareg|t-roc|q[2-8]|x[1-7]\b|gl[abce]|stelvio|captiva|duster|kuga|puma|cr-v|hr-v|ix35|kona|santa|tucson|niro|sorento|sportage|stonic|xceed|niva|cx-|asx|outlander|pajero|juke|qashqai|x-trail|mokka|grandland|crossland|2008|3008|5008|captur|kadjar|arkana|arona|ateca|kamiq|karoq|kodiaq|yeti|enyaq|vitara|s-cross|jimny|model y|model x|rav4|c-hr|land cruiser|xc[469]0|e-tron|i3/i,
+  'SUV / džip': /bigster|formentor|tavascan|terramar|atto|tang|seal u|escalade|xt5|durango|journey|nitro|ds 7|purosangue|bronco|edge|ecosport|explorer|gv[678]0|zr-v|bayon|galloper|terracan|ioniq 5|qx70|d-max|[efi]-pace|avenger|cherokee|commander|compass|renegade|wrangler|ev[39]|xray|urus|defender|discovery|freelander|range rover|lbx|\bnx\b|\brx\b|\bux\b|levante|grecale|cx-[678]0|cx-7|mx-30|eq[abc]|g klasa|gl[bks]?\b|m klasa|\bhs\b|\bzs\b|marvel|countryman|aceman|eclipse cross|ariya|murano|pathfinder|patrol|terrano|antara|frontera|4007|rifter|austral|koleos|rafale|cullinan|tarraco|elroq|#[13]|actyon|korando|kyron|musso|rexton|tivoli|torres|xlv|forester|outback|solterra|\bxv\b|across|grand vitara|ex30|ex90|xc70|bz4x|corolla cross|highlander|urban cruiser|yaris cross|taigo|t-cross|id\.[45]|cybertruck|macan|cayenne|bentayga|dbx|ocean|u[56]\b|tiguan|touareg|t-roc|q[2-8]|x[1-7]\b|gl[abce]|stelvio|captiva|duster|kuga|puma|cr-v|hr-v|ix35|kona|santa|tucson|niro|sorento|sportage|stonic|xceed|niva|cx-|asx|outlander|pajero|juke|qashqai|x-trail|mokka|grandland|crossland|2008|3008|5008|captur|kadjar|arkana|arona|ateca|kamiq|karoq|kodiaq|yeti|enyaq|vitara|s-cross|jimny|model y|model x|rav4|c-hr|land cruiser|xc[469]0|e-tron|i3/i,
   'Karavan': /karavan|variant|combi|touring|kombi\b|avant|sportswagon|estate|v40|v60|v70|jogger|lodgy/i,
   'Limuzina': /passat|jetta|serija [357]|\ba[4568]\b|c klasa|e klasa|s klasa|cla|insignia|vectra|mondeo|avensis|accord|superb|octavia|toledo|laguna|407|508|c5|c-elysée|logan|159|156|giulia\b|model 3|model s|s60|lancer|6\b|florida|128|cruze|lacetti|accent|corolla|tipo|rapid|vesta|granta/i,
   'Monovolumen': /touran|zafira|meriva|scenic|c-max|s-max|xsara picasso|altea|500l|b klasa|\b5\b|note/i,
@@ -395,7 +368,7 @@ function home() {
   return `
   <div class="card">
     <div style="height:200px;margin:-14px -14px 10px;border-radius:12px 12px 0 0;overflow:hidden;background:linear-gradient(#e9eef5,#f7f9fb)">${carPic(c)}</div>
-    ${c.photo ? '' : `<div class="muted" style="text-align:center;margin-bottom:8px"><a href="#" onclick="carForm('${c.id}');return false">📷 Dodaj sliku svog auta, postaće crtež u garaži</a></div>`}
+    ${c.photo ? '' : `<div class="muted" style="text-align:center;margin-bottom:8px"><a href="#" onclick="carForm('${c.id}');return false">📷 Dodaj sliku svog auta</a></div>`}
     <div class="row"><div><div class="big">${esc(c.make)} ${esc(c.model)}</div>
       <div class="muted">${[c.year, c.fuelType, c.plate].filter(Boolean).map(esc).join(' · ')}</div></div>
       <button class="sec small" onclick="carForm('${c.id}')">Izmeni</button></div>
@@ -578,17 +551,19 @@ function openForm(title, fields, onSave, onDelete) {
     <button type="button" class="sec" id="cancelBtn">Otkaži</button><button type="submit" value="ok">Sačuvaj</button></div>`;
   dlgForm.onsubmit = async e => {
     e.preventDefault();
+    const sb = dlgForm.querySelector('button[type=submit]'); if (sb) { sb.disabled = true; sb.textContent = t('Obrađujem…'); }
     const data = Object.fromEntries(new FormData(dlgForm));
     for (const f of fields) {
       if (f.type === 'number' && data[f.name] !== '') data[f.name] = +data[f.name];
       if (f.type === 'receipt') {
         const file = data[f.name], del = data[f.name + '__del']; delete data[f.name + '__del'];
-        if (file && file.size) data[f.name] = f.cartoon ? await cartoonize(file) : await shrink(file);
+        if (file && file.size) data[f.name] = f.cartoon ? await carCutout(file) : await shrink(file);
         else if (del) data[f.name] = '';
         else delete data[f.name];
       }
     }
     const ok = await onSave(data);
+    if (ok === false && sb) { sb.disabled = false; sb.textContent = t('Sačuvaj'); }
     if (ok !== false) { dlg.close(); save(); render(); }
   };
   document.getElementById('cancelBtn').onclick = () => dlg.close();
@@ -613,7 +588,7 @@ function carForm(id) {
     { name: 'make', label: 'Marka', value: c.make, required: true, attrs: 'list="makesList" autocomplete="off" placeholder="Izaberi ili upiši marku"' },
     { name: 'model', label: 'Model', value: c.model, required: true, attrs: 'list="modelsList" autocomplete="off" placeholder="Izaberi ili upiši model"' },
     { name: 'paint', label: 'Boja auta', value: c.paint || '#b9bec6', type: 'swatch' },
-    { name: 'photo', label: 'Slika tvog auta (postaje crtež)', value: c.photo, type: 'receipt', cartoon: true, hint: 'Slikaj auto sa strane ili spreda, na svetlu. Telefon je pretvori u crtež za garažu.' },
+    { name: 'photo', label: 'Slika tvog auta', value: c.photo, type: 'receipt', cartoon: true, hint: 'Slikaj ceo auto sa strane ili ukoso. Aplikacija sama ukloni pozadinu, izoštri sliku i postavi auto u sredinu.' },
     { name: 'year', label: 'Godište', value: c.year, type: 'number' },
     { name: 'fuelType', label: 'Gorivo', value: c.fuelType, options: FUELS },
     { name: 'plate', label: 'Registarska oznaka', value: c.plate, attrs: 'placeholder="BG-123-AB"' },
@@ -718,41 +693,77 @@ function shrink(file) {
     img.onerror = rej; img.src = url;
   });
 }
-/* Slika auta -> crtež (sve se radi na telefonu, bez interneta) */
-function cartoonize(file) {
-  return new Promise((res, rej) => {
-    const img = new Image(), url = URL.createObjectURL(file);
-    img.onload = () => {
-      const max = 900, k = Math.min(1, max / Math.max(img.width, img.height));
-      const W = Math.round(img.width * k), H = Math.round(img.height * k);
-      const cv = document.createElement('canvas'); cv.width = W; cv.height = H;
-      const x = cv.getContext('2d', { willReadFrequently: true });
-      // 1) zamućenje (glatke površine)
-      x.filter = 'blur(2px) saturate(1.35) contrast(1.1)'; x.drawImage(img, 0, 0, W, H); x.filter = 'none';
-      const col = x.getImageData(0, 0, W, H), cd = col.data;
-      // 2) ivice iz originala (Sobel)
-      const g = document.createElement('canvas'); g.width = W; g.height = H;
-      const gx = g.getContext('2d', { willReadFrequently: true }); gx.filter = 'blur(1px) grayscale(1)'; gx.drawImage(img, 0, 0, W, H);
-      const gd = gx.getImageData(0, 0, W, H).data, edge = new Uint8Array(W * H);
-      const L = i => gd[i * 4];
-      for (let yy = 1; yy < H - 1; yy++) for (let xx = 1; xx < W - 1; xx++) {
-        const i = yy * W + xx;
-        const sx = -L(i - W - 1) - 2 * L(i - 1) - L(i + W - 1) + L(i - W + 1) + 2 * L(i + 1) + L(i + W + 1);
-        const sy = -L(i - W - 1) - 2 * L(i - W) - L(i - W + 1) + L(i + W - 1) + 2 * L(i + W) + L(i + W + 1);
-        edge[i] = Math.hypot(sx, sy) > 110 ? 1 : 0;
-      }
-      // 3) manje boja (posterizacija) + crne linije
-      const q = v => Math.min(255, Math.round(v / 42) * 42 + 10);
-      for (let i = 0; i < W * H; i++) {
-        const o = i * 4;
-        if (edge[i]) { cd[o] = cd[o + 1] = cd[o + 2] = 25; }
-        else { cd[o] = q(cd[o]); cd[o + 1] = q(cd[o + 1]); cd[o + 2] = q(cd[o + 2]); }
-      }
-      x.putImageData(col, 0, 0); URL.revokeObjectURL(url);
-      res(cv.toDataURL('image/jpeg', 0.85));
-    };
-    img.onerror = rej; img.src = url;
-  });
+/* Slika auta: uklanjanje pozadine (U²-Net model na telefonu), izoštravanje, auto ceo i u sredini */
+let U2 = null;
+async function u2net() {
+  if (U2) return U2;
+  if (!window.ort) throw new Error('no ort');
+  ort.env.wasm.wasmPaths = new URL('ort/', location.href).href; ort.env.wasm.numThreads = 1;
+  U2 = await ort.InferenceSession.create('models/u2netp.onnx', { executionProviders: ['wasm'] });
+  return U2;
+}
+function loadImg(file) {
+  return new Promise((res, rej) => { const img = new Image(), url = URL.createObjectURL(file);
+    img.onload = () => { URL.revokeObjectURL(url); res(img); }; img.onerror = rej; img.src = url; });
+}
+async function carMask(img, W, H) {
+  const S = 320, sess = await u2net();
+  const c = document.createElement('canvas'); c.width = c.height = S;
+  const x = c.getContext('2d', { willReadFrequently: true }); x.drawImage(img, 0, 0, S, S);
+  const d = x.getImageData(0, 0, S, S).data, inp = new Float32Array(3 * S * S);
+  const mean = [0.485, 0.456, 0.406], std = [0.229, 0.224, 0.225];
+  for (let i = 0; i < S * S; i++) for (let ch = 0; ch < 3; ch++) inp[ch * S * S + i] = (d[i * 4 + ch] / 255 - mean[ch]) / std[ch];
+  const out = await sess.run({ [sess.inputNames[0]]: new ort.Tensor('float32', inp, [1, 3, S, S]) });
+  const m = out[sess.outputNames[0]].data;
+  let mn = Infinity, mx = -Infinity; for (const v of m) { if (v < mn) mn = v; if (v > mx) mx = v; }
+  const mc = document.createElement('canvas'); mc.width = mc.height = S; const mx2 = mc.getContext('2d');
+  const md = mx2.createImageData(S, S);
+  for (let i = 0; i < S * S; i++) { const v = (m[i] - mn) / (mx - mn || 1); const a = Math.max(0, Math.min(1, (v - 0.25) / 0.5)); md.data[i * 4 + 3] = a * 255; }
+  mx2.putImageData(md, 0, 0);
+  const big = document.createElement('canvas'); big.width = W; big.height = H;
+  const bx = big.getContext('2d', { willReadFrequently: true }); bx.imageSmoothingQuality = 'high'; bx.drawImage(mc, 0, 0, W, H);
+  return bx.getImageData(0, 0, W, H).data;
+}
+function sharpen(ctx, W, H, amount = 0.4) {
+  const src = ctx.getImageData(0, 0, W, H), s = src.data, out = ctx.createImageData(W, H), o = out.data;
+  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
+    const i = (y * W + x) * 4;
+    for (let ch = 0; ch < 3; ch++) {
+      if (x === 0 || y === 0 || x === W - 1 || y === H - 1) { o[i + ch] = s[i + ch]; continue; }
+      const lap = 4 * s[i + ch] - s[i - 4 + ch] - s[i + 4 + ch] - s[i - W * 4 + ch] - s[i + W * 4 + ch];
+      o[i + ch] = Math.max(0, Math.min(255, s[i + ch] + amount * lap));
+    }
+    o[i + 3] = s[i + 3];
+  }
+  ctx.putImageData(out, 0, 0);
+}
+async function carCutout(file) {
+  const img = await loadImg(file);
+  const max = 1400, k = Math.min(1, max / Math.max(img.width, img.height));
+  const W = Math.round(img.width * k), H = Math.round(img.height * k);
+  const cv = document.createElement('canvas'); cv.width = W; cv.height = H;
+  const x = cv.getContext('2d', { willReadFrequently: true }); x.drawImage(img, 0, 0, W, H);
+  let box = { x0: 0, y0: 0, x1: W, y1: H }, cut = false;
+  try {
+    const alpha = await carMask(img, W, H), id = x.getImageData(0, 0, W, H);
+    let x0 = W, y0 = H, x1 = 0, y1 = 0;
+    for (let y = 0; y < H; y++) for (let xx = 0; xx < W; xx++) {
+      const i = (y * W + xx) * 4, a = alpha[i + 3]; id.data[i + 3] = a;
+      if (a > 128) { if (xx < x0) x0 = xx; if (xx > x1) x1 = xx; if (y < y0) y0 = y; if (y > y1) y1 = y; }
+    }
+    if (x1 - x0 > W * 0.15 && y1 - y0 > H * 0.1) { x.putImageData(id, 0, 0); box = { x0, y0, x1, y1 }; cut = true; }
+  } catch (e) { console.warn('Uklanjanje pozadine nije uspelo:', e); }
+  sharpen(x, W, H);
+  // auto ceo i u sredini, okvir 16:9 sa malo prostora oko auta
+  const OW = 960, OH = 540, pad = 0.08, bw = box.x1 - box.x0, bh = box.y1 - box.y0;
+  const sc = Math.min(OW * (1 - 2 * pad) / bw, OH * (1 - 2 * pad) / bh);
+  const out = document.createElement('canvas'); out.width = OW; out.height = OH; const ox = out.getContext('2d');
+  ox.imageSmoothingQuality = 'high';
+  const dw = bw * sc, dh = bh * sc, dx = (OW - dw) / 2, dy = (OH - dh) / 2;
+  if (cut) { ox.fillStyle = 'rgba(0,0,0,.13)'; ox.beginPath(); ox.ellipse(OW / 2, dy + dh * 0.98, dw * 0.46, dh * 0.05, 0, 0, Math.PI * 2); ox.fill(); }
+  ox.drawImage(cv, box.x0, box.y0, bw, bh, dx, dy, dw, dh);
+  const webp = out.toDataURL('image/webp', 0.88);
+  return webp.startsWith('data:image/webp') ? webp : out.toDataURL('image/png');
 }
 function docForm() {
   openForm('Novi dokument / slika', [
@@ -837,7 +848,7 @@ function printReport(o) {
 /* ================== Slika auta u garaži ================== */
 // Tvoja slika (crtež) ili jednostavan crtež auta u tvojoj boji
 function carPic(c) {
-  if (c.photo) return `<img src="${c.photo}" alt="" style="width:100%;height:100%;object-fit:cover;display:block">`;
+  if (c.photo) return `<img src="${c.photo}" alt="" style="width:100%;height:100%;object-fit:contain;display:block">`;
   const col = c.paint || '#b9bec6', suv = /SUV|Kombi|Pikap|Monovolumen/.test(c.body || '');
   const roof = suv ? 'M70 70 L95 32 Q100 26 110 26 L215 26 Q228 26 236 34 L262 70 Z' : 'M75 70 L105 38 Q112 32 122 32 L200 32 Q214 32 224 40 L258 70 Z';
   return `<svg viewBox="0 0 340 150" style="width:100%;height:100%;display:block"><ellipse cx="170" cy="128" rx="150" ry="10" fill="rgba(0,0,0,.12)"/>
