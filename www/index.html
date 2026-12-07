@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1e3a5f">
+<title>Servisna knjižica</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<script src="three.min.js"></script>
+<style>
+  :root {
+    --bg: #f3f5f8; --card: #fff; --text: #1b2430; --muted: #6b7686;
+    --primary: #1e3a5f; --accent: #2f80ed; --line: #e2e7ee;
+    --ok: #1f9d55; --warn: #e0a100; --bad: #d64545;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+         background: var(--bg); color: var(--text); padding-bottom: 76px; }
+  header { background: var(--primary); color: #fff; padding: 14px 16px 12px;
+           position: sticky; top: 0; z-index: 5; }
+  header h1 { margin: 0; font-size: 18px; font-weight: 600; }
+  header select { margin-top: 8px; width: 100%; padding: 8px; border-radius: 8px; border: 0;
+                  font-size: 15px; background: rgba(255,255,255,.15); color: #fff; }
+  header select option { color: #000; }
+  main { padding: 12px; max-width: 720px; margin: 0 auto; }
+  .card { background: var(--card); border-radius: 12px; padding: 14px; margin-bottom: 12px;
+          box-shadow: 0 1px 2px rgba(0,0,0,.06); }
+  .card h2 { font-size: 16px; margin: 0 0 10px; }
+  .row { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  .muted { color: var(--muted); font-size: 13px; }
+  .big { font-size: 22px; font-weight: 700; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .stat { background: var(--bg); border-radius: 10px; padding: 10px; }
+  .item { border-top: 1px solid var(--line); padding: 10px 0; }
+  .item:first-of-type { border-top: 0; }
+  .pill { display: inline-block; padding: 3px 9px; border-radius: 99px; font-size: 12px;
+          font-weight: 600; color: #fff; white-space: nowrap; }
+  .ok { background: var(--ok); } .warn { background: var(--warn); } .bad { background: var(--bad); }
+  .gray { background: #9aa4b2; }
+  button, .btn { font: inherit; border: 0; border-radius: 10px; padding: 10px 14px; cursor: pointer;
+                 background: var(--accent); color: #fff; font-weight: 600; }
+  button.sec { background: var(--bg); color: var(--text); }
+  button.danger { background: var(--bad); }
+  button.small { padding: 6px 10px; font-size: 13px; }
+  .fab { position: fixed; right: 18px; bottom: 88px; width: 56px; height: 56px; border-radius: 50%;
+         font-size: 28px; padding: 0; box-shadow: 0 4px 12px rgba(0,0,0,.25); z-index: 6; }
+  nav { position: fixed; bottom: 0; left: 0; right: 0; background: #fff; border-top: 1px solid var(--line);
+        display: flex; z-index: 6; padding-bottom: env(safe-area-inset-bottom); }
+  nav button { flex: 1; background: none; color: var(--muted); border-radius: 0; padding: 8px 2px;
+               font-size: 11px; font-weight: 500; display: flex; flex-direction: column; align-items: center; gap: 2px; }
+  nav button span { font-size: 20px; }
+  nav button.active { color: var(--accent); }
+  label { display: block; font-size: 13px; color: var(--muted); margin: 10px 0 4px; }
+  input, select, textarea { width: 100%; padding: 10px; border: 1px solid var(--line); border-radius: 8px;
+                            font: inherit; background: #fff; }
+  textarea { min-height: 70px; }
+  dialog { border: 0; border-radius: 14px; padding: 0; width: min(560px, 94vw); max-height: 90vh; }
+  dialog::backdrop { background: rgba(0,0,0,.45); }
+  dialog form { padding: 16px; }
+  dialog h3 { margin: 0 0 4px; }
+  .actions { display: flex; gap: 8px; justify-content: flex-end; margin-top: 16px; flex-wrap: wrap; }
+  .empty { text-align: center; color: var(--muted); padding: 24px 8px; }
+  .thumbs { display: grid; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 8px; }
+  .thumbs figure { margin: 0; background: var(--bg); border-radius: 8px; overflow: hidden; cursor: pointer; }
+  .thumbs img { width: 100%; height: 90px; object-fit: cover; display: block; }
+  .thumbs figcaption { font-size: 12px; padding: 4px 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .bar { height: 8px; background: var(--bg); border-radius: 4px; overflow: hidden; margin-top: 4px; }
+  .bar div { height: 100%; background: var(--accent); }
+  #car3d { height: 220px; margin: -4px -14px 4px; position: relative; touch-action: pan-y; cursor: grab; }
+  #car3d canvas { display: block; width: 100% !important; height: 100% !important; }
+  #car3d .hint { position: absolute; bottom: 4px; right: 12px; font-size: 11px; color: var(--muted); }
+  .swatches { display: flex; gap: 8px; flex-wrap: wrap; }
+  .swatches label { margin: 0; cursor: pointer; }
+  .swatches input { display: none; }
+  .swatches span { display: block; width: 34px; height: 34px; border-radius: 50%; border: 3px solid #fff; box-shadow: 0 0 0 1px var(--line); }
+  .swatches input:checked + span { box-shadow: 0 0 0 3px var(--accent); }
+  table.yr { width: 100%; border-collapse: collapse; font-size: 14px; }
+  table.yr td, table.yr th { padding: 6px 4px; border-bottom: 1px solid var(--line); text-align: right; }
+  table.yr td:first-child, table.yr th:first-child { text-align: left; }
+  .chips { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
+  .chips button { background: var(--bg); color: var(--text); padding: 6px 10px; font-size: 13px; }
+  .chips button.on { background: var(--accent); color: #fff; }
+  #print { display: none; }
+  @media print {
+    body { background: #fff; padding: 0; }
+    body > *:not(#print) { display: none !important; }
+    #print { display: block; color: #000; font-size: 12px; }
+    #print h1 { font-size: 22px; margin: 0 0 2px; }
+    #print h2 { font-size: 15px; border-bottom: 2px solid #1e3a5f; padding-bottom: 3px; margin: 18px 0 6px; color: #1e3a5f; }
+    #print table { width: 100%; border-collapse: collapse; }
+    #print th, #print td { border-bottom: 1px solid #ccc; padding: 4px 5px; text-align: left; vertical-align: top; }
+    #print th { background: #eef2f7; }
+    #print td.n, #print th.n { text-align: right; white-space: nowrap; }
+    #print .rc { page-break-inside: avoid; margin: 8px 0; }
+    #print .rc img { max-width: 100%; max-height: 120mm; }
+    #print .sec { page-break-inside: auto; }
+    @page { margin: 14mm; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>🚗 Servisna knjižica</h1>
+  <select id="carSelect" aria-label="Izaberi vozilo"></select>
+</header>
+<main id="view"></main>
+<button class="fab" id="fab" title="Dodaj">+</button>
+<nav id="nav">
+  <button data-tab="pocetna" class="active"><span>🏠</span>Početna</button>
+  <button data-tab="servisi"><span>🔧</span>Servisi</button>
+  <button data-tab="podsetnici"><span>⏰</span>Podsetnici</button>
+  <button data-tab="gume"><span>🛞</span>Gume</button>
+  <button data-tab="gorivo"><span>⛽</span>Gorivo</button>
+  <button data-tab="vise"><span>☰</span>Više</button>
+</nav>
+<div id="print"></div>
+<dialog id="dlg"><form id="dlgForm" method="dialog"></form></dialog>
+
+<script>
+/* ================== Skladište (IndexedDB, sve ostaje na uređaju) ================== */
+const DB_NAME = 'servisna-knjizica', STORE = 'kv';
+function idb() {
+  return new Promise((res, rej) => {
+    const r = indexedDB.open(DB_NAME, 1);
+    r.onupgradeneeded = () => r.result.createObjectStore(STORE);
+    r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error);
+  });
+}
+async function dbGet(key) {
+  const db = await idb();
+  return new Promise((res, rej) => { const t = db.transaction(STORE).objectStore(STORE).get(key);
+    t.onsuccess = () => res(t.result); t.onerror = () => rej(t.error); });
+}
+async function dbSet(key, val) {
+  const db = await idb();
+  return new Promise((res, rej) => { const tx = db.transaction(STORE, 'readwrite');
+    tx.objectStore(STORE).put(val, key); tx.oncomplete = res; tx.onerror = () => rej(tx.error); });
+}
+
+let S = { cars: [], currentCar: null };
+const NATIVE = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
+const Plug = n => NATIVE && window.Capacitor.Plugins ? window.Capacitor.Plugins[n] : null;
+const save = () => { const r = dbSet('state', S); scheduleNotifications(); return r; };
+const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+const car = () => S.cars.find(c => c.id === S.currentCar);
+
+/* ================== Pomoćne funkcije ================== */
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const today = () => new Date().toISOString().slice(0, 10);
+const fmtDate = d => d ? new Date(d + 'T00:00').toLocaleDateString('sr-Latn-RS') : '';
+const fmtNum = n => (n == null || n === '' || isNaN(n)) ? '' : Number(n).toLocaleString('sr-Latn-RS');
+const fmtMoney = n => fmtNum(Math.round(n || 0)) + ' ' + (S.currency || 'RSD');
+const daysUntil = d => Math.round((new Date(d + 'T00:00') - new Date(today() + 'T00:00')) / 86400000);
+function status(days) {
+  if (days == null) return ['gray', '—'];
+  if (days < 0) return ['bad', `isteklo pre ${-days} d`];
+  if (days === 0) return ['bad', 'ističe danas'];
+  if (days <= 30) return ['warn', `za ${days} d`];
+  return ['ok', `za ${days} d`];
+}
+function currentKm(c) {
+  const all = [c.km || 0, ...c.services.map(s => +s.km || 0), ...c.fuel.map(f => +f.km || 0)];
+  return Math.max(...all);
+}
+
+const SERVICE_TYPES = ['Mali servis (ulje i filteri)', 'Veliki servis (zupčasti kaiš)', 'Kočnice', 'Gume', 'Akumulator',
+  'Klima', 'Trap / vešanje', 'Kvačilo', 'Elektrika', 'Limarija / farbanje', 'Ostalo'];
+const REMINDER_TYPES = ['Registracija', 'Obavezno osiguranje', 'Kasko osiguranje', 'Tehnički pregled',
+  'Servis', 'Zamena guma (zimske/letnje)', 'Protivpožarni aparat', 'Prva pomoć (kutija)', 'Vinjeta / putarina', 'Ostalo'];
+const EXPENSE_TYPES = ['Parking', 'Pranje', 'Putarina', 'Kazna', 'Oprema', 'Ostalo'];
+const DOC_TYPES = ['Saobraćajna dozvola', 'Polisa osiguranja', 'Račun', 'Zapisnik tehničkog', 'Fotografija auta', 'Ostalo'];
+const TIRE_ACTIONS = ['Kupovina novih guma', 'Montaža zimskih', 'Montaža letnjih', 'Rotacija guma', 'Popravka / krpljenje', 'Balansiranje', 'Ostalo'];
+const TIRE_SEASONS = ['Zimske', 'Letnje', 'Celogodišnje'];
+const CAR_MAKES = {
+  'Alfa Romeo': ['147', '156', '159', 'Giulietta', 'Giulia', 'MiTo', 'Stelvio'],
+  'Audi': ['A1', 'A3', 'A4', 'A5', 'A6', 'A8', 'Q2', 'Q3', 'Q5', 'Q7', 'TT', 'e-tron'],
+  'BMW': ['Serija 1', 'Serija 2', 'Serija 3', 'Serija 5', 'Serija 7', 'X1', 'X3', 'X5', 'X6', 'i3'],
+  'Chevrolet': ['Aveo', 'Captiva', 'Cruze', 'Lacetti', 'Spark'],
+  'Citroën': ['Berlingo', 'C1', 'C3', 'C4', 'C5', 'C-Elysée', 'Xsara Picasso'],
+  'Dacia': ['Duster', 'Logan', 'Sandero', 'Jogger', 'Spring', 'Lodgy'],
+  'Fiat': ['500', 'Bravo', 'Doblo', 'Grande Punto', 'Panda', 'Punto', 'Stilo', 'Tipo', '500L', '500X'],
+  'Ford': ['C-Max', 'Fiesta', 'Focus', 'Fusion', 'Kuga', 'Mondeo', 'Puma', 'S-Max', 'Transit'],
+  'Honda': ['Accord', 'Civic', 'CR-V', 'HR-V', 'Jazz'],
+  'Hyundai': ['Accent', 'Getz', 'i10', 'i20', 'i30', 'ix35', 'Kona', 'Santa Fe', 'Tucson'],
+  'Kia': ['Ceed', 'Niro', 'Picanto', 'Rio', 'Sorento', 'Sportage', 'Stonic', 'XCeed'],
+  'Lada': ['Niva', 'Granta', 'Vesta', 'Samara'],
+  'Mazda': ['2', '3', '5', '6', 'CX-3', 'CX-30', 'CX-5', 'MX-5'],
+  'Mercedes-Benz': ['A klasa', 'B klasa', 'C klasa', 'E klasa', 'S klasa', 'CLA', 'GLA', 'GLC', 'GLE', 'Vito', 'Sprinter'],
+  'Mitsubishi': ['ASX', 'Colt', 'Lancer', 'Outlander', 'Pajero', 'L200'],
+  'Nissan': ['Juke', 'Micra', 'Note', 'Navara', 'Qashqai', 'X-Trail', 'Leaf'],
+  'Opel': ['Astra', 'Corsa', 'Insignia', 'Meriva', 'Mokka', 'Vectra', 'Zafira', 'Grandland', 'Crossland'],
+  'Peugeot': ['107', '206', '207', '208', '307', '308', '407', '508', '2008', '3008', '5008', 'Partner'],
+  'Renault': ['Captur', 'Clio', 'Kadjar', 'Kangoo', 'Laguna', 'Megane', 'Scenic', 'Twingo', 'Arkana'],
+  'Seat': ['Arona', 'Ateca', 'Ibiza', 'Leon', 'Toledo', 'Altea'],
+  'Škoda': ['Fabia', 'Octavia', 'Superb', 'Rapid', 'Scala', 'Kamiq', 'Karoq', 'Kodiaq', 'Yeti', 'Enyaq'],
+  'Suzuki': ['Swift', 'Vitara', 'SX4', 'S-Cross', 'Ignis', 'Jimny'],
+  'Tesla': ['Model 3', 'Model Y', 'Model S', 'Model X'],
+  'Toyota': ['Auris', 'Avensis', 'Aygo', 'C-HR', 'Corolla', 'RAV4', 'Yaris', 'Land Cruiser', 'Hilux'],
+  'Volkswagen': ['Caddy', 'Golf', 'Jetta', 'Passat', 'Polo', 'Tiguan', 'Touareg', 'Touran', 'T-Roc', 'Up!', 'ID.3', 'Transporter'],
+  'Volvo': ['S60', 'V40', 'V60', 'V70', 'XC40', 'XC60', 'XC90'],
+  'Zastava': ['Yugo', 'Florida', '101', '128', '10'],
+};
+const BODY_TYPES = ['Hečbek', 'Limuzina', 'Karavan', 'SUV / džip', 'Monovolumen', 'Kupe', 'Kombi', 'Pikap'];
+const CAR_COLORS = [['Bela', '#f2f3f5'], ['Srebrna', '#b9bec6'], ['Siva', '#6c727a'], ['Crna', '#1d1f22'], ['Plava', '#1f4fa3'],
+  ['Svetlo plava', '#5aa6e0'], ['Crvena', '#c0262d'], ['Bordo', '#6e1a26'], ['Zelena', '#2e6b3f'], ['Žuta', '#f2c230'], ['Narandžasta', '#e87422'], ['Braon', '#6b4a32']];
+const FUELS = ['Benzin', 'Dizel', 'TNG (plin)', 'Metan (CNG)', 'Hibrid', 'Električni'];
+
+/* ================== Navigacija ================== */
+let tab = 'pocetna';
+document.getElementById('nav').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  tab = b.dataset.tab; render();
+});
+document.getElementById('carSelect').addEventListener('change', e => {
+  if (e.target.value === '__new') { e.target.value = S.currentCar || ''; carForm(); return; }
+  S.currentCar = e.target.value; save(); render();
+});
+document.getElementById('fab').addEventListener('click', () => {
+  if (!car()) return carForm();
+  ({ pocetna: quickAdd, servisi: () => serviceForm(), podsetnici: () => reminderForm(),
+     gorivo: () => fuelForm(), gume: () => tireForm(), vise: quickAdd })[tab]();
+});
+
+function render() {
+  const sel = document.getElementById('carSelect');
+  sel.innerHTML = S.cars.map(c => `<option value="${c.id}" ${c.id === S.currentCar ? 'selected' : ''}>${esc(c.make)} ${esc(c.model)}${c.plate ? ' · ' + esc(c.plate) : ''}</option>`).join('')
+    + '<option value="__new">+ Dodaj novo vozilo</option>';
+  sel.style.display = S.cars.length ? '' : 'none';
+  document.querySelectorAll('#nav button').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
+  const v = document.getElementById('view');
+  if (!car()) { v.innerHTML = welcome(); return; }
+  v.innerHTML = ({ pocetna: home, servisi: services, podsetnici: reminders, gorivo: fuel, gume: tires, vise: more })[tab]();
+  if (tab === 'pocetna') mount3D(car());
+}
+
+/* ================== Ekrani ================== */
+function welcome() {
+  return `<div class="card empty"><div style="font-size:48px">🚗</div>
+    <h2>Dobrodošao u Servisnu knjižicu</h2>
+    <p>Ovde čuvaš sve o svom autu: servise, kilometražu, troškove, registraciju, osiguranje i dokumenta.
+    Podaci ostaju samo na ovom uređaju.</p>
+    <button onclick="carForm()">Dodaj svoje vozilo</button></div>`;
+}
+
+function nextService(c) {
+  const last = [...c.services].sort((a, b) => b.date.localeCompare(a.date) || b.km - a.km)[0];
+  if (!last || !(last.nextKm || last.nextDate)) return null;
+  const km = currentKm(c), parts = [];
+  if (last.nextKm) { const left = last.nextKm - km; parts.push(left >= 0 ? `još ${fmtNum(left)} km (na ${fmtNum(last.nextKm)} km)` : `prekoračeno ${fmtNum(-left)} km`); }
+  if (last.nextDate) parts.push(`najkasnije ${fmtDate(last.nextDate)}`);
+  const bad = (last.nextKm && last.nextKm - km < 0) || (last.nextDate && daysUntil(last.nextDate) < 0);
+  const warn = (last.nextKm && last.nextKm - km < 1000) || (last.nextDate && daysUntil(last.nextDate) <= 30);
+  return { text: parts.join(' · '), cls: bad ? 'bad' : warn ? 'warn' : 'ok', label: bad ? 'kasni' : warn ? 'uskoro' : 'u redu' };
+}
+function nextServiceRow(c) {
+  const n = nextService(c);
+  return n ? `<div class="item"><div class="row"><div><b>🔧 Sledeći servis</b><div class="muted">${n.text}</div></div>
+      <span class="pill ${n.cls}">${n.label}</span></div></div>` : '';
+}
+function home() {
+  const c = car(), km = currentKm(c);
+  const rem = [...c.reminders].sort((a, b) => a.date.localeCompare(b.date));
+  const urgent = rem.filter(r => daysUntil(r.date) <= 30);
+  const last = [...c.services].sort((a, b) => b.date.localeCompare(a.date))[0];
+  const year = new Date().getFullYear() + '';
+  const spentYear = allCosts(c).filter(x => x.date.startsWith(year)).reduce((s, x) => s + x.amount, 0);
+  const cons = consumption(c);
+  const nextSvc = nextServiceRow(c);
+  return `
+  <div class="card">
+    <div id="car3d"></div>
+    <div class="row"><div><div class="big">${esc(c.make)} ${esc(c.model)}</div>
+      <div class="muted">${[c.year, c.fuelType, c.plate].filter(Boolean).map(esc).join(' · ')}</div></div>
+      <button class="sec small" onclick="carForm('${c.id}')">Izmeni</button></div>
+    <div class="grid2" style="margin-top:12px">
+      <div class="stat"><div class="muted">Kilometraža</div><div class="big">${fmtNum(km)} km</div></div>
+      <div class="stat" onclick="tab='vise';render()" style="cursor:pointer"><div class="muted">Troškovi ${year}. ›</div><div class="big">${fmtMoney(spentYear)}</div></div>
+      <div class="stat"><div class="muted">Prosečna potrošnja</div><div class="big">${cons ? cons.toFixed(1) + ' l' : '—'}</div><div class="muted">na 100 km</div></div>
+      <div class="stat"><div class="muted">Broj servisa</div><div class="big">${c.services.length}</div></div>
+    </div>
+  </div>
+  <div class="card"><h2>Pažnja</h2>
+    ${nextSvc}
+    ${urgent.length ? urgent.map(reminderRow).join('') : (nextSvc ? '' : '<div class="muted">Nema ničega što uskoro ističe. 👍</div>')}
+    ${!rem.length ? '<div class="muted" style="margin-top:8px">Dodaj datume registracije i osiguranja u „Podsetnici“.</div>' : ''}
+    ${!nextService(c) ? '<div class="muted" style="margin-top:8px">Savet: kad upisuješ servis, popuni „Sledeći servis na km“ i aplikacija će te podsećati.</div>' : ''}
+  </div>
+  <div class="card"><h2>Poslednji servis</h2>
+    ${last ? serviceRow(last) : '<div class="muted">Još nema unetih servisa.</div>'}
+  </div>`;
+}
+
+function serviceRow(s) {
+  return `<div class="item" onclick="serviceForm('${s.id}')" style="cursor:pointer">
+    <div class="row"><b>${esc(s.type)}</b><b>${s.cost ? fmtMoney(s.cost) : ''}</b></div>
+    <div class="muted">${fmtDate(s.date)} · ${fmtNum(s.km)} km${s.shop ? ' · ' + esc(s.shop) : ''}${s.receipt ? ' · 🧾 račun' : ''}</div>
+    ${s.notes ? `<div style="font-size:14px;margin-top:4px">${esc(s.notes)}</div>` : ''}</div>`;
+}
+function services() {
+  const list = [...car().services].sort((a, b) => b.date.localeCompare(a.date));
+  const total = list.reduce((s, x) => s + (+x.cost || 0), 0);
+  return `<div class="card"><div class="row"><h2>Istorija servisa</h2><span class="muted">ukupno ${fmtMoney(total)}</span></div>
+    ${list.length ? list.map(serviceRow).join('') : '<div class="empty">Nema servisa. Pritisni + da dodaš prvi.</div>'}</div>`;
+}
+
+function reminderRow(r) {
+  const [cls, txt] = status(daysUntil(r.date));
+  return `<div class="item" onclick="reminderForm('${r.id}')" style="cursor:pointer"><div class="row">
+    <div><b>${esc(r.type)}</b><div class="muted">${fmtDate(r.date)}${r.notes ? ' · ' + esc(r.notes) : ''}</div></div>
+    <span class="pill ${cls}">${txt}</span></div></div>`;
+}
+function reminders() {
+  const list = [...car().reminders].sort((a, b) => a.date.localeCompare(b.date));
+  return `<div class="card"><h2>Podsetnici</h2>
+    ${nextServiceRow(car())}
+    ${list.length ? list.map(reminderRow).join('') : '<div class="empty">Dodaj registraciju, osiguranje, tehnički… Pritisni +.</div>'}
+    <p class="muted">Zeleno: više od 30 dana · Žuto: do 30 dana · Crveno: isteklo.</p></div>`;
+}
+
+function consumption(c) {
+  const f = [...c.fuel].filter(x => x.km && x.liters).sort((a, b) => a.km - b.km);
+  if (f.length < 2) return null;
+  const liters = f.slice(1).reduce((s, x) => s + +x.liters, 0);
+  const dist = f[f.length - 1].km - f[0].km;
+  return dist > 0 ? liters / dist * 100 : null;
+}
+function fuel() {
+  const c = car(), list = [...c.fuel].sort((a, b) => b.date.localeCompare(a.date) || b.km - a.km);
+  const cons = consumption(c), total = list.reduce((s, x) => s + (+x.price || 0), 0);
+  const liters = list.reduce((s, x) => s + (+x.liters || 0), 0);
+  const kms = list.map(x => +x.km).filter(Boolean), dist = kms.length > 1 ? Math.max(...kms) - Math.min(...kms) : 0;
+  return `<div class="card"><div class="grid2">
+      <div class="stat"><div class="muted">Prosečna potrošnja</div><div class="big">${cons ? cons.toFixed(1) : '—'}</div><div class="muted">l / 100 km</div></div>
+      <div class="stat"><div class="muted">Ukupno za gorivo</div><div class="big">${fmtMoney(total)}</div></div>
+      <div class="stat"><div class="muted">Ukupno sipano</div><div class="big">${fmtNum(Math.round(liters))} l</div><div class="muted">${list.length} točenja</div></div>
+      <div class="stat"><div class="muted">Cena po km</div><div class="big">${dist ? (total / dist).toFixed(2) : '—'}</div><div class="muted">${S.currency || 'RSD'} / km${dist ? ', ' + fmtNum(dist) + ' km' : ''}</div></div></div>
+    <p class="muted">Za tačnu potrošnju: svaki put sipaj pun rezervoar i upiši kilometražu.</p></div>
+    <div class="card"><h2>Točenja</h2>
+    ${list.length ? list.map(f => `<div class="item" onclick="fuelForm('${f.id}')" style="cursor:pointer">
+      <div class="row"><b>${fmtNum(f.liters)} l</b><b>${fmtMoney(f.price)}</b></div>
+      <div class="muted">${fmtDate(f.date)} · ${fmtNum(f.km)} km${f.liters && f.price ? ' · ' + (f.price / f.liters).toFixed(1) + ' /l' : ''}</div></div>`).join('')
+      : '<div class="empty">Nema točenja. Pritisni + da dodaš.</div>'}</div>`;
+}
+
+function tires() {
+  const c = car(), list = [...c.tires].sort((a, b) => b.date.localeCompare(a.date));
+  const mounted = list.find(t => /Montaža/.test(t.action));
+  const bought = list.filter(t => t.action === 'Kupovina novih guma');
+  return `<div class="card"><h2>Trenutno na autu</h2>
+    ${mounted ? `<div class="big">${mounted.action === 'Montaža zimskih' ? '❄️ Zimske' : '☀️ Letnje'}</div>
+      <div class="muted">montirane ${fmtDate(mounted.date)}${mounted.km ? ' na ' + fmtNum(mounted.km) + ' km' : ''}${mounted.km ? ' · pređeno od tada ' + fmtNum(currentKm(c) - mounted.km) + ' km' : ''}</div>`
+      : '<div class="muted">Upiši kad si menjao gume (zimske/letnje) i aplikacija će pamtiti šta je na autu.</div>'}
+    ${bought.length ? `<div class="muted" style="margin-top:8px">Poslednja kupovina: ${fmtDate(bought[0].date)} · ${esc([bought[0].brand, bought[0].size, bought[0].season].filter(Boolean).join(', '))}</div>` : ''}
+  </div>
+  <div class="card"><h2>Istorija guma</h2>
+    ${list.length ? list.map(t => `<div class="item" onclick="tireForm('${t.id}')" style="cursor:pointer">
+      <div class="row"><b>${esc(t.action)}</b><b>${t.cost ? fmtMoney(t.cost) : ''}</b></div>
+      <div class="muted">${fmtDate(t.date)}${t.km ? ' · ' + fmtNum(t.km) + ' km' : ''}${[t.season, t.brand, t.size].filter(Boolean).length ? ' · ' + esc([t.season, t.brand, t.size].filter(Boolean).join(', ')) : ''}${t.receipt ? ' · 🧾 račun' : ''}</div>
+      ${t.notes ? `<div style="font-size:14px;margin-top:4px">${esc(t.notes)}</div>` : ''}</div>`).join('')
+      : '<div class="empty">Nema unosa. Pritisni + da upišeš kupovinu ili zamenu guma.</div>'}</div>`;
+}
+function allCosts(c) {
+  return [
+    ...c.services.map(s => ({ cat: 'Servisi', date: s.date, amount: +s.cost || 0 })),
+    ...c.fuel.map(f => ({ cat: 'Gorivo', date: f.date, amount: +f.price || 0 })),
+    ...c.reminders.map(r => ({ cat: r.type, date: r.paidDate || r.date, amount: +r.cost || 0 })),
+    ...c.expenses.map(e => ({ cat: e.type, date: e.date, amount: +e.amount || 0 })),
+    ...c.tires.map(t => ({ cat: 'Gume', date: t.date, amount: +t.cost || 0 })),
+  ].filter(x => x.amount > 0 && x.date);
+}
+function yearly(c) {
+  const kmPts = [...c.services, ...c.fuel, ...c.tires].filter(x => +x.km && x.date).map(x => [x.date.slice(0, 4), +x.km]);
+  const costs = allCosts(c), years = [...new Set([...costs.map(x => x.date.slice(0, 4)), ...kmPts.map(x => x[0])])].sort();
+  return years.map(y => {
+    const cy = costs.filter(x => x.date.startsWith(y)), sum = f => cy.filter(f).reduce((s, x) => s + x.amount, 0);
+    const upTo = kmPts.filter(p => p[0] <= y).map(p => p[1]), before = kmPts.filter(p => p[0] < y).map(p => p[1]), inY = kmPts.filter(p => p[0] === y).map(p => p[1]);
+    const end = upTo.length ? Math.max(...upTo) : 0, start = before.length ? Math.max(...before) : (inY.length ? Math.min(...inY) : 0);
+    const liters = c.fuel.filter(f => f.date.startsWith(y)).reduce((s, f) => s + (+f.liters || 0), 0);
+    const total = sum(() => true), km = Math.max(0, end - start);
+    return { y, km, liters, fuel: sum(x => x.cat === 'Gorivo'), service: sum(x => x.cat === 'Servisi'), tires: sum(x => x.cat === 'Gume'),
+             other: sum(x => !['Gorivo', 'Servisi', 'Gume'].includes(x.cat)), total, perKm: km ? total / km : 0, perMonth: total / 12 };
+  }).reverse();
+}
+function yearlyCard(c) {
+  const ys = yearly(c);
+  if (!ys.length) return '';
+  const r = (label, f) => `<tr><td>${label}</td>${ys.map(y => `<td>${f(y)}</td>`).join('')}</tr>`;
+  return `<div class="card"><h2>📅 Godišnji pregled</h2><div style="overflow-x:auto"><table class="yr">
+    <tr><th></th>${ys.map(y => `<th>${y.y}.</th>`).join('')}</tr>
+    ${r('Pređeno', y => y.km ? fmtNum(y.km) + ' km' : '—')}
+    ${r('Sipano goriva', y => y.liters ? fmtNum(Math.round(y.liters)) + ' l' : '—')}
+    ${r('Gorivo', y => fmtMoney(y.fuel))}
+    ${r('Servisi', y => fmtMoney(y.service))}
+    ${r('Gume', y => fmtMoney(y.tires))}
+    ${r('Ostalo (reg., osig., …)', y => fmtMoney(y.other))}
+    ${r('<b>Ukupno</b>', y => '<b>' + fmtMoney(y.total) + '</b>')}
+    ${r('Mesečno u proseku', y => fmtMoney(y.perMonth))}
+    ${r('Košta po km', y => y.perKm ? y.perKm.toFixed(1) + ' ' + (S.currency || 'RSD') : '—')}
+  </table></div></div>`;
+}
+let costYear = 'sve';
+function more() {
+  const c = car(), costs = allCosts(c);
+  const years = [...new Set(costs.map(x => x.date.slice(0, 4)))].sort().reverse();
+  const shown = costYear === 'sve' ? costs : costs.filter(x => x.date.startsWith(costYear));
+  const byCat = {}; shown.forEach(x => byCat[x.cat] = (byCat[x.cat] || 0) + x.amount);
+  const total = shown.reduce((s, x) => s + x.amount, 0), max = Math.max(1, ...Object.values(byCat));
+  const exp = [...c.expenses].sort((a, b) => b.date.localeCompare(a.date));
+  return `${yearlyCard(c)}
+  <div class="card"><h2>Troškovi</h2>
+    <div class="chips">${['sve', ...years].map(y => `<button class="${y === costYear ? 'on' : ''}" onclick="costYear='${y}';render()">${y === 'sve' ? 'Sve' : y}</button>`).join('')}</div>
+    <div class="big">${fmtMoney(total)}</div>
+    ${Object.entries(byCat).sort((a, b) => b[1] - a[1]).map(([k, v]) => `<div style="margin-top:8px"><div class="row"><span>${esc(k)}</span><span>${fmtMoney(v)}</span></div><div class="bar"><div style="width:${v / max * 100}%"></div></div></div>`).join('') || '<div class="muted">Još nema troškova.</div>'}
+  </div>
+  <div class="card"><div class="row"><h2>Ostali troškovi</h2><button class="small" onclick="expenseForm()">+ Dodaj</button></div>
+    ${exp.length ? exp.map(e => `<div class="item" onclick="expenseForm('${e.id}')" style="cursor:pointer"><div class="row"><b>${esc(e.type)}</b><b>${fmtMoney(e.amount)}</b></div><div class="muted">${fmtDate(e.date)}${e.notes ? ' · ' + esc(e.notes) : ''}</div></div>`).join('') : '<div class="muted">Parking, pranje, putarina, kazne…</div>'}
+  </div>
+  <div class="card"><div class="row"><h2>Dokumenta i slike</h2><button class="small" onclick="docForm()">+ Dodaj</button></div>
+    ${c.docs.length ? `<div class="thumbs">${c.docs.map(d => `<figure onclick="docView('${d.id}')"><img src="${d.img}" alt=""><figcaption>${esc(d.title || d.type)}</figcaption></figure>`).join('')}</div>` : '<div class="muted">Slikaj saobraćajnu, polisu, račune sa servisa…</div>'}
+  </div>
+  <div class="card"><h2>Podaci o vozilu</h2>
+    ${[['Marka', c.make], ['Model', c.model], ['Godište', c.year], ['Gorivo', c.fuelType], ['Registarska oznaka', c.plate],
+       ['Broj šasije (VIN)', c.vin], ['Motor', c.engine], ['Boja', c.color], ['Datum kupovine', fmtDate(c.bought)]]
+       .filter(x => x[1]).map(([k, v]) => `<div class="row item"><span class="muted">${k}</span><span>${esc(v)}</span></div>`).join('')}
+    <div class="actions"><button class="sec" onclick="carForm('${c.id}')">Izmeni vozilo</button></div>
+  </div>
+  <div class="card"><h2>🖨️ Štampa / PDF</h2>
+    <p class="muted">Napravi lepo složen izveštaj sa svim podacima o autu: servisi, gume, gorivo, podsetnici, troškovi i računi. Možeš ga odštampati ili sačuvati kao PDF.</p>
+    <div class="actions" style="justify-content:flex-start"><button onclick="printForm()">Štampaj / sačuvaj PDF</button></div></div>
+  <div class="card"><h2>Rezervna kopija</h2>
+    <p class="muted">Podaci su samo na ovom uređaju. Povremeno sačuvaj kopiju da ih ne izgubiš ili da ih preneseš na drugi telefon.</p>
+    <div class="actions" style="justify-content:flex-start">
+      <button onclick="exportData()">Sačuvaj kopiju</button>
+      <button class="sec" onclick="document.getElementById('imp').click()">Učitaj kopiju</button>
+      <input type="file" id="imp" accept=".json,application/json" style="display:none" onchange="importData(this.files[0])">
+    </div></div>`;
+}
+
+/* ================== Forme ================== */
+const dlg = document.getElementById('dlg'), dlgForm = document.getElementById('dlgForm');
+function openForm(title, fields, onSave, onDelete) {
+  dlgForm.innerHTML = `<h3>${title}</h3>` + fields.map(f => {
+    const v = f.value ?? '';
+    let input;
+    if (f.options) input = `<select name="${f.name}">${f.options.map(o => `<option ${o === v ? 'selected' : ''}>${esc(o)}</option>`).join('')}</select>`;
+    else if (f.type === 'swatch') input = `<div class="swatches">${CAR_COLORS.map(([n, h]) => `<label title="${n}"><input type="radio" name="${f.name}" value="${h}" ${h === v ? 'checked' : ''}><span style="background:${h}"></span></label>`).join('')}</div>`;
+    else if (f.type === 'receipt') input = `${v ? `<img src="${v}" style="max-width:100%;max-height:220px;border-radius:8px;display:block;margin-bottom:6px">
+        <label style="display:flex;gap:6px;align-items:center;margin:0 0 6px"><input type="checkbox" name="${f.name}__del" style="width:auto"> Ukloni ovaj račun</label>` : ''}
+        <input name="${f.name}" type="file" accept="image/*">`;
+    else if (f.type === 'textarea') input = `<textarea name="${f.name}">${esc(v)}</textarea>`;
+    else input = `<input name="${f.name}" type="${f.type || 'text'}" value="${esc(v)}" ${f.required ? 'required' : ''} ${f.type === 'number' ? 'step="any" inputmode="decimal"' : ''} ${f.attrs || ''}>`;
+    return `<label>${f.label}${f.required ? ' *' : ''}</label>${input}${f.hint ? `<div class="muted">${f.hint}</div>` : ''}`;
+  }).join('') + `<div class="actions">${onDelete ? '<button type="button" class="danger" id="delBtn">Obriši</button>' : ''}
+    <button type="button" class="sec" id="cancelBtn">Otkaži</button><button type="submit" value="ok">Sačuvaj</button></div>`;
+  dlgForm.onsubmit = async e => {
+    e.preventDefault();
+    const data = Object.fromEntries(new FormData(dlgForm));
+    for (const f of fields) {
+      if (f.type === 'number' && data[f.name] !== '') data[f.name] = +data[f.name];
+      if (f.type === 'receipt') {
+        const file = data[f.name], del = data[f.name + '__del']; delete data[f.name + '__del'];
+        if (file && file.size) data[f.name] = await shrink(file);
+        else if (del) data[f.name] = '';
+        else delete data[f.name];
+      }
+    }
+    const ok = await onSave(data);
+    if (ok !== false) { dlg.close(); save(); render(); }
+  };
+  document.getElementById('cancelBtn').onclick = () => dlg.close();
+  const mk = dlgForm.querySelector('[name=make]');
+  if (mk) {
+    dlgForm.insertAdjacentHTML('beforeend', `<datalist id="makesList">${Object.keys(CAR_MAKES).map(m => `<option value="${m}">`).join('')}</datalist><datalist id="modelsList"></datalist>`);
+    const fill = () => document.getElementById('modelsList').innerHTML = (CAR_MAKES[mk.value] || []).map(m => `<option value="${esc(m)}">`).join('');
+    mk.addEventListener('input', fill); fill();
+  }
+  if (onDelete) document.getElementById('delBtn').onclick = () => {
+    if (confirm('Da li sigurno želiš da obrišeš?')) { onDelete(); dlg.close(); save(); render(); }
+  };
+  dlg.showModal();
+}
+
+function carForm(id) {
+  const c = S.cars.find(x => x.id === id) || {};
+  openForm(id ? 'Izmeni vozilo' : 'Novo vozilo', [
+    { name: 'make', label: 'Marka', value: c.make, required: true, attrs: 'list="makesList" autocomplete="off" placeholder="Izaberi ili upiši marku"' },
+    { name: 'model', label: 'Model', value: c.model, required: true, attrs: 'list="modelsList" autocomplete="off" placeholder="Izaberi ili upiši model"' },
+    { name: 'body', label: 'Oblik auta (za 3D prikaz)', value: c.body || 'Hečbek', options: BODY_TYPES },
+    { name: 'paint', label: 'Boja auta', value: c.paint || '#b9bec6', type: 'swatch' },
+    { name: 'year', label: 'Godište', value: c.year, type: 'number' },
+    { name: 'fuelType', label: 'Gorivo', value: c.fuelType, options: FUELS },
+    { name: 'plate', label: 'Registarska oznaka', value: c.plate, attrs: 'placeholder="BG-123-AB"' },
+    { name: 'km', label: 'Trenutna kilometraža', value: c.km, type: 'number' },
+    { name: 'vin', label: 'Broj šasije (VIN)', value: c.vin },
+    { name: 'engine', label: 'Motor', value: c.engine, attrs: 'placeholder="npr. 1.6 TDI, 77 kW"' },
+    { name: 'color', label: 'Naziv boje (iz saobraćajne)', value: c.color },
+    { name: 'bought', label: 'Datum kupovine', value: c.bought, type: 'date' },
+  ], d => {
+    if (id) Object.assign(c, d);
+    else { const n = { id: uid(), services: [], reminders: [], fuel: [], expenses: [], docs: [], tires: [], ...d };
+           S.cars.push(n); S.currentCar = n.id; tab = 'pocetna'; }
+  }, id ? () => { S.cars = S.cars.filter(x => x.id !== id); S.currentCar = S.cars[0]?.id || null; } : null);
+}
+
+function crud(listName, id, title, fields, defaults = {}) {
+  const c = car(), list = c[listName], item = list.find(x => x.id === id);
+  openForm((item ? 'Izmeni: ' : 'Novo: ') + title, fields(item || defaults),
+    d => { if (item) Object.assign(item, d); else list.push({ id: uid(), ...d }); },
+    item ? () => { c[listName] = list.filter(x => x.id !== id); } : null);
+}
+function serviceForm(id) {
+  const km = currentKm(car());
+  crud('services', id, 'servis', s => [
+    { name: 'type', label: 'Vrsta servisa', value: s.type, options: SERVICE_TYPES },
+    { name: 'date', label: 'Datum', value: s.date || today(), type: 'date', required: true },
+    { name: 'km', label: 'Kilometraža', value: s.km ?? (km || ''), type: 'number', required: true },
+    { name: 'cost', label: 'Cena', value: s.cost, type: 'number' },
+    { name: 'shop', label: 'Servis / majstor', value: s.shop },
+    { name: 'notes', label: 'Šta je urađeno', value: s.notes, type: 'textarea', hint: 'npr. ulje 5W-30, filter ulja, vazduha, kabine' },
+    { name: 'nextKm', label: 'Sledeći servis na km', value: s.nextKm, type: 'number', hint: 'npr. trenutna + 15.000 km' },
+    { name: 'nextDate', label: 'Sledeći servis najkasnije', value: s.nextDate, type: 'date', hint: 'Aplikacija će te podsetiti kad se približi km ili datum' },
+    { name: 'receipt', label: 'Račun (slika)', value: s.receipt, type: 'receipt', hint: 'Slikaj račun telefonom' },
+  ]);
+}
+function reminderForm(id) {
+  crud('reminders', id, 'podsetnik', r => [
+    { name: 'type', label: 'Šta ističe', value: r.type, options: REMINDER_TYPES },
+    { name: 'date', label: 'Datum isteka', value: r.date, type: 'date', required: true },
+    { name: 'cost', label: 'Plaćeno (cena)', value: r.cost, type: 'number', hint: 'Ulazi u troškove' },
+    { name: 'paidDate', label: 'Datum plaćanja', value: r.paidDate, type: 'date' },
+    { name: 'notes', label: 'Napomena', value: r.notes, attrs: 'placeholder="npr. Dunav osiguranje, polisa br…"' },
+    { name: 'receipt', label: 'Račun / polisa (slika)', value: r.receipt, type: 'receipt', hint: 'Slikaj račun telefonom' },
+  ]);
+}
+function fuelForm(id) {
+  crud('fuel', id, 'točenje goriva', f => [
+    { name: 'date', label: 'Datum', value: f.date || today(), type: 'date', required: true },
+    { name: 'km', label: 'Kilometraža', value: f.km, type: 'number', required: true },
+    { name: 'liters', label: 'Litara', value: f.liters, type: 'number', required: true },
+    { name: 'price', label: 'Ukupno plaćeno', value: f.price, type: 'number' },
+    { name: 'receipt', label: 'Račun (slika)', value: f.receipt, type: 'receipt', hint: 'Slikaj račun telefonom' },
+  ]);
+}
+function tireForm(id) {
+  const km = currentKm(car());
+  crud('tires', id, 'gume', t => [
+    { name: 'action', label: 'Šta je urađeno', value: t.action, options: TIRE_ACTIONS },
+    { name: 'date', label: 'Datum', value: t.date || today(), type: 'date', required: true },
+    { name: 'km', label: 'Kilometraža', value: t.km ?? (km || ''), type: 'number' },
+    { name: 'season', label: 'Vrsta guma', value: t.season, options: TIRE_SEASONS },
+    { name: 'brand', label: 'Marka i model gume', value: t.brand, attrs: 'placeholder="npr. Michelin Alpin 6"' },
+    { name: 'size', label: 'Dimenzija', value: t.size, attrs: 'placeholder="npr. 205/55 R16"' },
+    { name: 'dot', label: 'Godina proizvodnje (DOT)', value: t.dot, attrs: 'placeholder="npr. 3824 = 38. nedelja 2024."' },
+    { name: 'cost', label: 'Cena', value: t.cost, type: 'number' },
+    { name: 'notes', label: 'Napomena', value: t.notes, attrs: 'placeholder="npr. vulkanizer, gde su uskladištene"' },
+    { name: 'receipt', label: 'Račun (slika)', value: t.receipt, type: 'receipt', hint: 'Slikaj račun telefonom' },
+  ]);
+}
+function expenseForm(id) {
+  crud('expenses', id, 'trošak', e => [
+    { name: 'type', label: 'Vrsta', value: e.type, options: EXPENSE_TYPES },
+    { name: 'date', label: 'Datum', value: e.date || today(), type: 'date', required: true },
+    { name: 'amount', label: 'Iznos', value: e.amount, type: 'number', required: true },
+    { name: 'notes', label: 'Napomena', value: e.notes },
+    { name: 'receipt', label: 'Račun (slika)', value: e.receipt, type: 'receipt', hint: 'Slikaj račun telefonom' },
+  ]);
+}
+
+function quickAdd() {
+  dlgForm.innerHTML = `<h3>Šta dodaješ?</h3><div style="display:grid;gap:8px;margin-top:12px">
+    <button type="button" onclick="dlg.close();serviceForm()">🔧 Servis</button>
+    <button type="button" onclick="dlg.close();fuelForm()">⛽ Točenje goriva</button>
+    <button type="button" onclick="dlg.close();tireForm()">🛞 Gume (kupovina / zamena)</button>
+    <button type="button" onclick="dlg.close();reminderForm()">⏰ Podsetnik (registracija, osiguranje…)</button>
+    <button type="button" onclick="dlg.close();expenseForm()">💶 Ostali trošak</button>
+    <button type="button" onclick="dlg.close();docForm()">📄 Dokument / slika</button>
+    <button type="button" class="sec" onclick="dlg.close()">Otkaži</button></div>`;
+  dlgForm.onsubmit = e => e.preventDefault();
+  dlg.showModal();
+}
+
+/* Dokumenta: slika se smanjuje da ne zauzima puno mesta */
+function shrink(file) {
+  return new Promise((res, rej) => {
+    const img = new Image(), url = URL.createObjectURL(file);
+    img.onload = () => { const max = 1400, k = Math.min(1, max / Math.max(img.width, img.height));
+      const cv = document.createElement('canvas'); cv.width = img.width * k; cv.height = img.height * k;
+      cv.getContext('2d').drawImage(img, 0, 0, cv.width, cv.height); URL.revokeObjectURL(url);
+      res(cv.toDataURL('image/jpeg', 0.8)); };
+    img.onerror = rej; img.src = url;
+  });
+}
+function docForm() {
+  openForm('Novi dokument / slika', [
+    { name: 'type', label: 'Vrsta', options: DOC_TYPES },
+    { name: 'title', label: 'Naziv', attrs: 'placeholder="npr. Račun – mali servis 2026"' },
+    { name: 'file', label: 'Slika', type: 'file', required: true, attrs: 'accept="image/*"' },
+  ], async d => {
+    if (!d.file || !d.file.size) { alert('Izaberi sliku.'); return false; }
+    const img = await shrink(d.file);
+    car().docs.push({ id: uid(), type: d.type, title: d.title, date: today(), img });
+  });
+}
+function docView(id) {
+  const c = car(), d = c.docs.find(x => x.id === id);
+  dlgForm.innerHTML = `<h3>${esc(d.title || d.type)}</h3><div class="muted">${esc(d.type)} · ${fmtDate(d.date)}</div>
+    <img src="${d.img}" style="width:100%;margin-top:10px;border-radius:8px">
+    <div class="actions"><button type="button" class="danger" id="dd">Obriši</button><button type="button" class="sec" onclick="dlg.close()">Zatvori</button></div>`;
+  document.getElementById('dd').onclick = () => { if (confirm('Obrisati dokument?')) { c.docs = c.docs.filter(x => x.id !== id); dlg.close(); save(); render(); } };
+  dlg.showModal();
+}
+
+/* ================== Štampa ================== */
+function printForm() {
+  dlgForm.innerHTML = `<h3>Štampa izveštaja</h3><p class="muted">Izaberi šta da uđe u izveštaj.</p>
+    ${[['services', 'Servisi', 1], ['tires', 'Gume', 1], ['reminders', 'Podsetnici (registracija, osiguranje…)', 1], ['fuel', 'Gorivo', 1],
+       ['costs', 'Pregled troškova', 1], ['receipts', 'Slike računa i dokumenata', 0]].map(([k, t, on]) =>
+      `<label style="display:flex;gap:8px;align-items:center;color:var(--text);font-size:15px"><input type="checkbox" name="${k}" ${on ? 'checked' : ''} style="width:auto"> ${t}</label>`).join('')}
+    <label>Period</label><select name="year"><option value="">Sve godine</option>${[...new Set(allCosts(car()).map(x => x.date.slice(0, 4)))].sort().reverse().map(y => `<option>${y}</option>`).join('')}</select>
+    <p class="muted">Na telefonu u prozoru za štampu izaberi „Sačuvaj kao PDF“ ako želiš fajl.</p>
+    <div class="actions"><button type="button" class="sec" onclick="dlg.close()">Otkaži</button><button type="submit">Štampaj</button></div>`;
+  dlgForm.onsubmit = e => { e.preventDefault(); const o = Object.fromEntries(new FormData(dlgForm)); dlg.close(); printReport(o); };
+  dlg.showModal();
+}
+function printReport(o) {
+  const c = car(), y = o.year, inY = d => !y || (d || '').startsWith(y);
+  const tbl = (head, rows) => rows.length ? `<table><tr>${head.map(h => `<th class="${h[1] || ''}">${h[0]}</th>`).join('')}</tr>${rows.map(r => `<tr>${r.map((v, i) => `<td class="${head[i][1] || ''}">${v ?? ''}</td>`).join('')}</tr>`).join('')}</table>` : '<p>Nema unosa.</p>';
+  const money = n => n ? fmtMoney(n) : '';
+  const byDate = (a, b) => a.date.localeCompare(b.date);
+  let h = `<div style="display:flex;justify-content:space-between;align-items:flex-end;border-bottom:3px solid #1e3a5f;padding-bottom:8px">
+    <div><div style="color:#1e3a5f;font-weight:700;letter-spacing:1px">SERVISNA KNJIŽICA</div><h1>${esc(c.make)} ${esc(c.model)}</h1></div>
+    <div style="text-align:right">Izveštaj od ${fmtDate(today())}${y ? '<br>Period: ' + y + '.' : ''}</div></div>
+    <h2>Podaci o vozilu</h2>${tbl([['Podatak'], ['Vrednost']], [['Marka i model', esc(c.make + ' ' + c.model)], ['Godište', esc(c.year)], ['Gorivo', esc(c.fuelType)],
+      ['Registarska oznaka', esc(c.plate)], ['Broj šasije (VIN)', esc(c.vin)], ['Motor', esc(c.engine)], ['Boja', esc(c.color)],
+      ['Datum kupovine', fmtDate(c.bought)], ['Trenutna kilometraža', fmtNum(currentKm(c)) + ' km']].filter(r => r[1] && r[1] !== 'undefined'))}`;
+  const ns = nextService(c);
+  if (ns) h += `<p><b>Sledeći servis:</b> ${ns.text}</p>`;
+  if (o.services) { const l = c.services.filter(x => inY(x.date)).sort(byDate);
+    h += `<div class="sec"><h2>Servisi</h2>${tbl([['Datum'], ['Km', 'n'], ['Vrsta'], ['Šta je urađeno'], ['Servis'], ['Cena', 'n']],
+      l.map(x => [fmtDate(x.date), fmtNum(x.km), esc(x.type), esc(x.notes), esc(x.shop), money(x.cost)]))}</div>`; }
+  if (o.tires) { const l = c.tires.filter(x => inY(x.date)).sort(byDate);
+    h += `<div class="sec"><h2>Gume</h2>${tbl([['Datum'], ['Km', 'n'], ['Šta'], ['Gume'], ['Napomena'], ['Cena', 'n']],
+      l.map(x => [fmtDate(x.date), fmtNum(x.km), esc(x.action), esc([x.season, x.brand, x.size, x.dot && 'DOT ' + x.dot].filter(Boolean).join(', ')), esc(x.notes), money(x.cost)]))}</div>`; }
+  if (o.reminders) { const l = [...c.reminders].sort(byDate);
+    h += `<div class="sec"><h2>Registracija, osiguranje i ostali rokovi</h2>${tbl([['Šta'], ['Važi do'], ['Status'], ['Napomena'], ['Plaćeno', 'n']],
+      l.map(x => [esc(x.type), fmtDate(x.date), status(daysUntil(x.date))[1], esc(x.notes), money(x.cost)]))}</div>`; }
+  if (o.fuel) { const l = c.fuel.filter(x => inY(x.date)).sort((a, b) => byDate(a, b) || a.km - b.km);
+    const lit = l.reduce((s, x) => s + (+x.liters || 0), 0), tot = l.reduce((s, x) => s + (+x.price || 0), 0), cons = consumption(c);
+    h += `<div class="sec"><h2>Gorivo</h2><p>Ukupno sipano: <b>${fmtNum(Math.round(lit))} l</b> · Plaćeno: <b>${fmtMoney(tot)}</b> · Prosečna potrošnja: <b>${cons ? cons.toFixed(1) + ' l/100 km' : '—'}</b></p>
+      ${tbl([['Datum'], ['Km', 'n'], ['Litara', 'n'], ['Cena/l', 'n'], ['Plaćeno', 'n']], l.map(x => [fmtDate(x.date), fmtNum(x.km), fmtNum(x.liters), x.price && x.liters ? (x.price / x.liters).toFixed(1) : '', money(x.price)]))}</div>`; }
+  if (o.costs) { const cs = allCosts(c).filter(x => inY(x.date)), by = {}; cs.forEach(x => by[x.cat] = (by[x.cat] || 0) + x.amount);
+    const tot = cs.reduce((s, x) => s + x.amount, 0);
+    h += `<div class="sec"><h2>Pregled troškova</h2>${tbl([['Kategorija'], ['Iznos', 'n']], [...Object.entries(by).sort((a, b) => b[1] - a[1]).map(([k, v]) => [esc(k), fmtMoney(v)]), ['<b>UKUPNO</b>', '<b>' + fmtMoney(tot) + '</b>']])}</div>`; }
+  if (o.costs && !y) { const ys = yearly(c).reverse();
+    if (ys.length) h += `<div class="sec"><h2>Godišnji pregled</h2>${tbl([['Godina'], ['Pređeno km', 'n'], ['Litara', 'n'], ['Gorivo', 'n'], ['Servisi', 'n'], ['Gume', 'n'], ['Ostalo', 'n'], ['Ukupno', 'n']],
+      ys.map(r => [r.y + '.', fmtNum(r.km), fmtNum(Math.round(r.liters)), fmtMoney(r.fuel), fmtMoney(r.service), fmtMoney(r.tires), fmtMoney(r.other), '<b>' + fmtMoney(r.total) + '</b>']))}</div>`; }
+  if (o.receipts) {
+    const r = [...c.services.map(x => [x, 'Servis: ' + x.type]), ...c.tires.map(x => [x, 'Gume: ' + x.action]), ...c.fuel.map(x => [x, 'Gorivo']),
+      ...c.reminders.map(x => [x, x.type]), ...c.expenses.map(x => [x, x.type])].filter(([x]) => x.receipt && inY(x.date)).sort((a, b) => byDate(a[0], b[0]));
+    const docs = c.docs.filter(d => inY(d.date));
+    if (r.length || docs.length) h += `<h2 style="page-break-before:always">Računi i dokumenta</h2>` +
+      r.map(([x, t]) => `<div class="rc"><b>${esc(t)}</b> · ${fmtDate(x.date)}<br><img src="${x.receipt}"></div>`).join('') +
+      docs.map(d => `<div class="rc"><b>${esc(d.title || d.type)}</b> · ${esc(d.type)}<br><img src="${d.img}"></div>`).join('');
+  }
+  document.getElementById('print').innerHTML = h;
+  if (NATIVE && Plug('Printer')) {
+    const doc = `<!DOCTYPE html><html><head><meta charset="utf-8">${document.querySelector('style').outerHTML}</head><body><div id="print">${h}</div></body></html>`;
+    Plug('Printer').printHtml({ html: doc, name: `Servisna knjižica - ${c.make} ${c.model}` }).catch(e => alert('Štampa nije uspela: ' + (e.message || e)));
+  } else setTimeout(() => window.print(), 300);
+}
+
+/* ================== 3D auto (generički model po obliku karoserije) ================== */
+const PROFILES = {
+  //        dužina/2, visina pod, pojas, krov, hauba, vrh šoferšajbne, kraj krova, dno zadnjeg stakla, točak r, zadnji kraj
+  'Hečbek':      { L: 1.95, belt: 0.95, roof: 1.48, hood: 0.85, ws: 0.15, re: -1.45, rw: -1.78, r: 0.32, trunk: 0 },
+  'Limuzina':    { L: 2.30, belt: 0.95, roof: 1.45, hood: 1.05, ws: 0.30, re: -0.85, rw: -1.45, r: 0.33, trunk: 1 },
+  'Karavan':     { L: 2.30, belt: 0.95, roof: 1.47, hood: 1.05, ws: 0.30, re: -1.95, rw: -2.20, r: 0.33, trunk: 0 },
+  'SUV / džip':  { L: 2.20, belt: 1.18, roof: 1.78, hood: 1.10, ws: 0.40, re: -1.80, rw: -2.08, r: 0.39, trunk: 0 },
+  'Monovolumen': { L: 2.20, belt: 1.05, roof: 1.75, hood: 1.55, ws: 0.55, re: -1.85, rw: -2.08, r: 0.33, trunk: 0 },
+  'Kupe':        { L: 2.20, belt: 0.90, roof: 1.30, hood: 0.95, ws: 0.05, re: -0.70, rw: -1.65, r: 0.33, trunk: 1 },
+  'Kombi':       { L: 2.45, belt: 1.15, roof: 2.10, hood: 2.05, ws: 1.55, re: -2.30, rw: -2.40, r: 0.36, trunk: 0 },
+  'Pikap':       { L: 2.55, belt: 1.15, roof: 1.80, hood: 1.30, ws: 0.65, re: -0.55, rw: -0.75, r: 0.39, trunk: 2 },
+};
+let R3 = null;
+function mount3D(c) {
+  const box = document.getElementById('car3d');
+  if (!box) return;
+  if (!window.THREE) { box.innerHTML = '<div class="empty" style="font-size:64px;padding-top:50px">🚗</div>'; return; }
+  try {
+    if (!R3) {
+      const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+      renderer.setPixelRatio(Math.min(2, devicePixelRatio));
+      const scene = new THREE.Scene(), cam = new THREE.PerspectiveCamera(30, 2, 0.1, 100);
+      scene.add(new THREE.HemisphereLight(0xffffff, 0x8899aa, 1.6));
+      const sun = new THREE.DirectionalLight(0xffffff, 2.2); sun.position.set(4, 6, 5); scene.add(sun);
+      const back = new THREE.DirectionalLight(0xffffff, 0.8); back.position.set(-5, 3, -4); scene.add(back);
+      const shadow = new THREE.Mesh(new THREE.CircleGeometry(1, 48), new THREE.MeshBasicMaterial({ color: 0x000000, transparent: true, opacity: 0.18 }));
+      shadow.rotation.x = -Math.PI / 2; shadow.position.y = 0.005; shadow.scale.set(2.9, 1.35, 1); scene.add(shadow);
+      R3 = { renderer, scene, cam, group: null, key: '', angle: -0.55, drag: null, last: 0 };
+      const el = renderer.domElement;
+      el.addEventListener('pointerdown', e => { R3.drag = e.clientX; el.setPointerCapture(e.pointerId); });
+      el.addEventListener('pointermove', e => { if (R3.drag != null) { R3.angle += (e.clientX - R3.drag) * 0.01; R3.drag = e.clientX; R3.last = performance.now(); } });
+      el.addEventListener('pointerup', () => { R3.drag = null; R3.last = performance.now(); });
+      const loop = () => {
+        requestAnimationFrame(loop);
+        if (!R3.renderer.domElement.isConnected) return;
+        if (R3.drag == null && performance.now() - R3.last > 2500) R3.angle += 0.006;
+        R3.group.rotation.y = R3.angle;
+        R3.renderer.render(R3.scene, R3.cam);
+      };
+      requestAnimationFrame(loop);
+    }
+    const key = (c.body || 'Hečbek') + (c.paint || '');
+    if (R3.key !== key) {
+      if (R3.group) R3.scene.remove(R3.group);
+      R3.group = buildCar(c.body || 'Hečbek', c.paint || '#b9bec6'); R3.scene.add(R3.group); R3.key = key;
+      const L = PROFILES[c.body || 'Hečbek'].L;
+      R3.cam.position.set(0, 2.4, 6.2 + (L - 2) * 2); R3.cam.lookAt(0, 0.75, 0);
+    }
+    box.innerHTML = ''; box.appendChild(R3.renderer.domElement);
+    box.insertAdjacentHTML('beforeend', '<div class="hint">prevuci da okreneš</div>');
+    const w = box.clientWidth || 360, h = box.clientHeight || 220;
+    R3.renderer.setSize(w, h, false); R3.cam.aspect = w / h; R3.cam.updateProjectionMatrix();
+  } catch (e) { console.warn(e); box.innerHTML = '<div class="empty" style="font-size:64px;padding-top:50px">🚗</div>'; }
+}
+function buildCar(body, paintHex) {
+  const P = PROFILES[body] || PROFILES['Hečbek'], T = THREE, g = new T.Group();
+  const L = P.L, W = 1.78, r = P.r, bottom = r * 0.62, fw = L - 0.62 - (body === 'Kombi' ? 0.1 : 0), rwX = P.rw + 0.62, ar = r + 0.07;
+  const paint = new T.MeshStandardMaterial({ color: paintHex, metalness: 0.45, roughness: 0.32 });
+  const glass = new T.MeshStandardMaterial({ color: 0x1c2733, metalness: 0.6, roughness: 0.15 });
+  const dark = new T.MeshStandardMaterial({ color: 0x24272b, roughness: 0.8 });
+  const extrude = (pts, depth, mat, bevel = 0.07) => {
+    const sh = new T.Shape(); pts.forEach(([x, y], i) => i ? sh.lineTo(x, y) : sh.moveTo(x, y));
+    const geo = new T.ExtrudeGeometry(sh, { depth, bevelEnabled: true, bevelThickness: bevel, bevelSize: bevel * 0.8, bevelSegments: 4, curveSegments: 16 });
+    geo.translate(0, 0, -depth / 2); return new T.Mesh(geo, mat);
+  };
+  // karoserija: bočni profil sa lukovima za točkove
+  const sh = new T.Shape();
+  const rearEnd = P.rw;
+  sh.moveTo(rearEnd + 0.05, bottom);
+  sh.lineTo(rwX - ar, bottom); sh.lineTo(rwX - ar, r); sh.absarc(rwX, r, ar, Math.PI, 0, true); sh.lineTo(rwX + ar, bottom);
+  sh.lineTo(fw - ar, bottom); sh.lineTo(fw - ar, r); sh.absarc(fw, r, ar, Math.PI, 0, true); sh.lineTo(fw + ar, bottom);
+  sh.lineTo(L - 0.05, bottom);
+  sh.quadraticCurveTo(L + 0.05, bottom + 0.05, L + 0.03, P.belt - 0.22);
+  sh.quadraticCurveTo(L, P.belt - 0.05, L - 0.25, P.belt - 0.02);
+  if (body === 'Kombi') { sh.lineTo(P.ws + 0.2, P.roof - 0.1); sh.quadraticCurveTo(P.ws, P.roof, P.ws - 0.3, P.roof); }
+  else { sh.lineTo(P.hood, P.belt + 0.04); sh.lineTo(P.ws, P.roof - 0.04); sh.quadraticCurveTo(P.ws - 0.15, P.roof, P.ws - 0.35, P.roof); }
+  if (P.trunk === 2) { // pikap: kabina pa sanduk
+    sh.lineTo(P.re + 0.1, P.roof); sh.quadraticCurveTo(P.re, P.roof, P.re, P.roof - 0.1); sh.lineTo(P.re, P.belt + 0.02);
+    sh.lineTo(rearEnd + 0.08, P.belt + 0.02);
+  } else if (P.trunk === 1) { // limuzina / kupe: zadnje staklo pa gepek
+    sh.lineTo(P.re + 0.2, P.roof); sh.quadraticCurveTo(P.re, P.roof - 0.02, P.re - 0.15, P.roof - 0.12);
+    sh.lineTo(P.rw + 0.55, P.belt + 0.08); sh.quadraticCurveTo(P.rw + 0.05, P.belt + 0.08, P.rw + 0.02, P.belt - 0.08);
+  } else { // hečbek / karavan / suv
+    sh.lineTo(P.re + 0.15, P.roof); sh.quadraticCurveTo(P.re - 0.05, P.roof, P.re - 0.1, P.roof - 0.12);
+    sh.lineTo(P.rw + 0.06, P.belt - 0.02);
+  }
+  sh.quadraticCurveTo(rearEnd - 0.04, P.belt - 0.15, rearEnd - 0.02, bottom + 0.25);
+  sh.quadraticCurveTo(rearEnd, bottom, rearEnd + 0.05, bottom);
+  const bodyGeo = new T.ExtrudeGeometry(sh, { depth: W - 0.16, bevelEnabled: true, bevelThickness: 0.08, bevelSize: 0.06, bevelSegments: 5, curveSegments: 20 });
+  bodyGeo.translate(0, 0, -(W - 0.16) / 2);
+  g.add(new T.Mesh(bodyGeo, paint));
+  // stakla: bočna (šira od karoserije) i šoferšajbna
+  const top = P.roof - 0.07, bl = P.belt + 0.1;
+  let side;
+  if (body === 'Kombi') side = [[P.ws + 0.05, bl], [P.ws - 0.15, top], [P.re + 0.15, top], [P.re + 0.1, bl]];
+  else if (P.trunk === 2) side = [[P.hood - 0.15, bl], [P.ws - 0.05, top], [P.re + 0.1, top], [P.re + 0.08, bl]];
+  else if (P.trunk === 1) side = [[P.hood - 0.12, bl], [P.ws - 0.06, top], [P.re + 0.12, top], [P.re - 0.25, bl]];
+  else side = [[P.hood - 0.12, bl], [P.ws - 0.06, top], [P.re + 0.1, top], [P.re - 0.12, bl]];
+  g.add(extrude(side, W - 0.06, glass, 0.04));
+  const wsPts = body === 'Kombi' ? [[P.ws + 0.25, bl], [P.ws + 0.07, top], [P.ws - 0.05, top], [P.ws + 0.13, bl]]
+    : [[P.hood + 0.09, P.belt + 0.1], [P.ws + 0.07, P.roof + 0.0], [P.ws - 0.03, P.roof - 0.02], [P.hood - 0.01, P.belt + 0.1]];
+  g.add(extrude(wsPts, W - 0.42, glass, 0.06));
+  // zadnje staklo
+  if (P.trunk !== 2) {
+    const rx = P.trunk === 1 ? [[P.re + 0.08, P.roof - 0.06], [P.re - 0.15, P.roof - 0.1], [P.rw + 0.55, P.belt + 0.1], [P.rw + 0.65, P.belt + 0.1]]
+      : [[P.re + 0.05, P.roof - 0.06], [P.re - 0.12, P.roof - 0.14], [P.rw + 0.04, P.belt + 0.08], [P.rw + 0.14, P.belt + 0.08]];
+    g.add(extrude(rx, W - 0.42, glass, 0.06));
+  }
+  // točkovi
+  const tire = new T.MeshStandardMaterial({ color: 0x1a1a1a, roughness: 0.9 });
+  const rim = new T.MeshStandardMaterial({ color: 0xc8ccd2, metalness: 0.85, roughness: 0.25 });
+  [fw, rwX].forEach(x => [-1, 1].forEach(sd => {
+    const wg = new T.Group();
+    const t = new T.Mesh(new T.TorusGeometry(r * 0.72, r * 0.28, 16, 32), tire); wg.add(t);
+    const rm = new T.Mesh(new T.CylinderGeometry(r * 0.62, r * 0.62, 0.2, 24), rim); rm.rotation.x = Math.PI / 2; wg.add(rm);
+    for (let i = 0; i < 5; i++) { const sp = new T.Mesh(new T.BoxGeometry(0.06, r * 1.1, 0.04), dark); sp.rotation.z = i * Math.PI * 2 / 5; sp.position.z = sd * 0.1; wg.add(sp); }
+    wg.position.set(x, r, sd * (W / 2 - 0.12)); g.add(wg);
+  }));
+  // svetla, branici, retrovizori
+  const headM = new T.MeshStandardMaterial({ color: 0xfff6d8, emissive: 0x666050, roughness: 0.2 });
+  const tailM = new T.MeshStandardMaterial({ color: 0xc81e1e, emissive: 0x500000, roughness: 0.3 });
+  const hy = P.belt - 0.16;
+  [-1, 1].forEach(sd => {
+    const hl = new T.Mesh(new T.BoxGeometry(0.08, 0.12, 0.38), headM); hl.position.set(L + 0.06, hy, sd * (W / 2 - 0.3)); g.add(hl);
+    const tl = new T.Mesh(new T.BoxGeometry(0.08, 0.14, 0.32), tailM); tl.position.set(rearEnd - 0.06, hy, sd * (W / 2 - 0.27)); g.add(tl);
+    const mir = new T.Mesh(new T.BoxGeometry(0.16, 0.12, 0.16), paint); mir.position.set(P.hood - 0.15, P.belt + 0.12, sd * (W / 2 + 0.04)); g.add(mir);
+  });
+  const fb = new T.Mesh(new T.BoxGeometry(0.12, 0.18, W - 0.1), dark); fb.position.set(L + 0.05, bottom + 0.1, 0); g.add(fb);
+  const rb = new T.Mesh(new T.BoxGeometry(0.12, 0.18, W - 0.1), dark); rb.position.set(rearEnd - 0.05, bottom + 0.1, 0); g.add(rb);
+  const grille = new T.Mesh(new T.BoxGeometry(0.05, 0.14, 0.6), dark); grille.position.set(L + 0.07, hy - 0.02, 0); g.add(grille);
+  g.position.x = -(L + rearEnd) / 2;
+  const wrap = new T.Group(); wrap.add(g); return wrap;
+}
+
+/* ================== Rezervna kopija ================== */
+async function exportData() {
+  const name = `servisna-knjizica-${today()}.json`;
+  if (NATIVE && Plug('Filesystem') && Plug('Share')) {
+    try {
+      const r = await Plug('Filesystem').writeFile({ path: name, data: JSON.stringify(S), directory: 'CACHE', encoding: 'utf8' });
+      await Plug('Share').share({ title: 'Servisna knjižica - kopija', files: [r.uri], dialogTitle: 'Sačuvaj kopiju (npr. na Google Drive ili pošalji sebi)' });
+    } catch (e) { if (!/cancel/i.test(e.message || '')) alert('Kopija nije sačuvana: ' + (e.message || e)); }
+    return;
+  }
+  const blob = new Blob([JSON.stringify(S)], { type: 'application/json' });
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob);
+  a.download = `servisna-knjizica-${today()}.json`; a.click();
+}
+async function importData(file) {
+  if (!file) return;
+  try { const d = JSON.parse(await file.text());
+    if (!Array.isArray(d.cars)) throw 0;
+    if (!confirm('Ovo će zameniti sve trenutne podatke podacima iz kopije. Nastaviti?')) return;
+    d.cars.forEach(c => ['services', 'reminders', 'fuel', 'expenses', 'docs', 'tires'].forEach(k => c[k] = c[k] || []));
+    S = d; await save(); render(); alert('Kopija je učitana.');
+  } catch { alert('Ovo nije ispravan fajl kopije.'); }
+}
+
+/* ================== Obaveštenja na telefonu (samo Android aplikacija) ================== */
+const hashId = str => { let h = 0; for (const ch of str) h = (h * 31 + ch.charCodeAt(0)) | 0; return Math.abs(h) % 2000000000; };
+let notifTimer = null;
+function scheduleNotifications() {
+  const LN = Plug('LocalNotifications'); if (!LN) return;
+  clearTimeout(notifTimer);
+  notifTimer = setTimeout(async () => {
+    try {
+      let perm = await LN.checkPermissions();
+      if (perm.display !== 'granted') perm = await LN.requestPermissions();
+      if (perm.display !== 'granted') return;
+      const pending = await LN.getPending();
+      if (pending.notifications.length) await LN.cancel({ notifications: pending.notifications.map(n => ({ id: n.id })) });
+      const list = [], now = Date.now();
+      const add = (key, date, title, body) => {
+        for (const [before, when] of [[30, 'za mesec dana'], [7, 'za 7 dana'], [1, 'sutra'], [0, 'danas']]) {
+          const at = new Date(date + 'T09:00'); at.setDate(at.getDate() - before);
+          if (at.getTime() > now + 60000) list.push({ id: hashId(key + before), title: title.replace('{kad}', when), body: body.replace('{kad}', when), schedule: { at, allowWhileIdle: true } });
+        }
+      };
+      for (const c of S.cars) {
+        const name = `${c.make} ${c.model}`;
+        for (const r of c.reminders) add('r' + r.id, r.date, `⏰ ${r.type} ističe {kad}`, `${name}: ${r.type} ističe {kad} (${fmtDate(r.date)}).`);
+        const last = [...c.services].sort((a, b) => b.date.localeCompare(a.date))[0];
+        if (last && last.nextDate) add('s' + last.id, last.nextDate, '🔧 Servis {kad}', `${name}: servis je zakazan {kad} (${fmtDate(last.nextDate)}).`);
+      }
+      list.sort((a, b) => a.schedule.at - b.schedule.at);
+      if (list.length) await LN.schedule({ notifications: list.slice(0, 60) });
+    } catch (e) { console.warn('Obaveštenja:', e); }
+  }, 800);
+}
+function kmCheckNotice(c) {
+  const LN = Plug('LocalNotifications'), n = nextService(c);
+  if (!LN || !n || n.cls === 'ok') return;
+  const key = 'kmNotice-' + c.id + '-' + n.label;
+  if (sessionStorage.getItem(key)) return; sessionStorage.setItem(key, 1);
+  LN.schedule({ notifications: [{ id: hashId(key), title: '🔧 Servis ' + (n.cls === 'bad' ? 'kasni' : 'je uskoro'), body: `${c.make} ${c.model}: ${n.text}`, schedule: { at: new Date(Date.now() + 3000) } }] }).catch(() => {});
+}
+
+/* ================== Start ================== */
+(async () => {
+  try { const st = await dbGet('state'); if (st) S = st; } catch (e) { console.warn(e); }
+  S.cars.forEach(c => ['services', 'reminders', 'fuel', 'expenses', 'docs', 'tires'].forEach(k => c[k] = c[k] || []));
+  render();
+  scheduleNotifications(); S.cars.forEach(kmCheckNotice);
+  if (!NATIVE && 'serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js');
+})();
+</script>
+</body>
+</html>
