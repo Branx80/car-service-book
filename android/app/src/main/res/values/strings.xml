@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">Servisna knjižica</string>
-    <string name="title_activity_main">Servisna knjižica</string>
-    <string name="package_name">rs.servisnaknjizica.app</string>
-    <string name="custom_url_scheme">rs.servisnaknjizica.app</string>
+    <string name="app_name">MyCarDiary</string>
+    <string name="title_activity_main">MyCarDiary</string>
+    <string name="package_name">app.mycardiary</string>
+    <string name="custom_url_scheme">app.mycardiary</string>
 </resources>

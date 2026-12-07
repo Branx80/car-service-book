@@ -1,11 +1,18 @@
 {
-  "name": "Servisna knjižica",
-  "short_name": "Servisna",
+  "name": "MyCarDiary",
+  "short_name": "MyCarDiary",
   "description": "Digitalna servisna knjižica za tvoj auto",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#f3f5f8",
   "theme_color": "#1e3a5f",
   "lang": "sr",
-  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
 }
