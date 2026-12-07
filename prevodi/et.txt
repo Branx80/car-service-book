@@ -1,0 +1,304 @@
+et|Eesti|et-EE
++ Lisa uus sõiduk
+Tere tulemast Car Service Booki
+Hoia siin kõike oma auto kohta: hooldused, läbisõit, kulud, registreerimine, kindlustus ja dokumendid. Andmed jäävad ainult sellesse seadmesse.
+Lisa oma sõiduk
+Garaaž
+Hooldused
+Meeldetuletused
+Rehvid
+Kütus
+Veel
+Seaded
+Lisa
+Uus sõiduk
+Mark *
+Mudel *
+Mark
+Mudel
+Luukpära
+Sedaan
+Universaal
+Maastur (SUV)
+Mahtuniversaal
+Kupee
+Kaubik
+Pikap
+Auto värv
+Aasta
+Bensiin
+Diisel
+Vedelgaas (LPG)
+Surugaas (CNG)
+Hübriid
+Elektriline
+Numbrimärk
+Praegune läbisõit
+VIN-kood
+Mootor
+Värvi nimetus (registreerimistunnistuselt)
+Värv
+Ostukuupäev
+Tühista
+Salvesta
+Vali või kirjuta mark
+Vali või kirjuta mudel
+Valge
+Hõbedane
+Hall
+Must
+Sinine
+Helesinine
+Punane
+Veinipunane
+Roheline
+Kollane
+Oranž
+Pruun
+nt 1.6 TDI, 77 kW
+Minu garaaž
+Lisa sõiduk
+Lisa veel sõidukeid
+Muuda
+Läbisõit
+Keskmine kütusekulu
+100 km kohta
+Hooldused
+Tähelepanu
+Midagi ei aegu varsti. 👍
+Lisa registreerimise ja kindlustuse kuupäevad jaotises „Meeldetuletused”.
+Vihje: hoolduse lisamisel täida „Järgmine hooldus km juures” ja rakendus tuletab meelde.
+Viimane hooldus
+Hooldusi veel pole.
+Hooldusajalugu
+Hooldusi pole. Esimese lisamiseks puuduta +.
+Hoolduse tüüp
+Väike hooldus (õli ja filtrid)
+Suur hooldus (hammasrihm)
+Pidurid
+Aku
+Kliimaseade
+Veermik
+Sidur
+Elekter
+Kere / värv
+Muu
+Kuupäev *
+Kuupäev
+Läbisõit *
+Hind
+Töökoda / mehaanik
+Mida tehti
+nt õli 5W-30, õli-, õhu- ja salongifilter
+Järgmine hooldus km juures
+nt praegune + 15 000 km
+Järgmine hooldus hiljemalt
+Rakendus tuletab meelde, kui km või kuupäev läheneb
+Arve (foto)
+Pildista arvet
+🔧 Järgmine hooldus
+varsti
+hilinenud
+OK
+Lisa registreerimine, kindlustus, ülevaatus… Puuduta +.
+Roheline: üle 30 päeva · Kollane: kuni 30 päeva · Punane: aegunud.
+Mis aegub
+Registreerimine
+Liikluskindlustus
+Kaskokindlustus
+Tehnoülevaatus
+Hooldus
+Rehvivahetus (talv/suvi)
+Tulekustuti
+Esmaabikomplekt
+Vinjett / teemaks
+Aegumiskuupäev *
+Makstud (hind)
+Arvestatakse kuludesse
+Maksekuupäev
+Märkus
+Arve / poliis (foto)
+nt kindlustusandja, poliisi nr…
+Praegu autol
+Märgi üles rehvivahetused (talv/suvi) ja rakendus mäletab, mis rehvid autol on.
+Rehvide ajalugu
+Kirjeid pole. Ostu või vahetuse lisamiseks puuduta +.
+Ostetud uued rehvid
+Talverehvid paigaldatud
+Suverehvid paigaldatud
+Rehvide roteerimine
+Parandus / paikamine
+Tasakaalustamine
+Rehvi tüüp
+Talv
+Suvi
+Lamellrehv / aastaringne
+❄️ Talv
+☀️ Suvi
+Rehvi mark ja mudel
+Mõõt
+Valmistamiskuupäev (DOT)
+nt Michelin Alpin 6
+nt 205/55 R16
+nt 3824 = 2024. aasta 38. nädal
+nt rehvitöökoda, kus neid hoitakse
+l / 100 km
+Kütusekulud kokku
+Tangitud kokku
+Hind km kohta
+Täpse kulu saamiseks: tangi alati paak täis ja sisesta läbisõit.
+Tankimised
+Tankimisi pole. Lisamiseks puuduta +.
+Liitrit *
+Liitrit
+Makstud kokku
+🔧 Hooldus
+📅 Aasta ülevaade
+Aasta ülevaade
+Sõidetud
+Tangitud kütus
+Muu (reg., kindlustus, …)
+Kokku
+Kuu keskmine
+Hind km kohta
+Kulud
+Kõik
+Muud kulud
++ Lisa
+Parkimine, autopesu, teemaksud, trahvid…
+Dokumendid ja fotod
+Pildista registreerimistunnistus, poliis, hooldusarved…
+Sõiduki andmed
+Muuda sõidukit
+🖨️ Prindi / PDF
+Loo korralik aruanne kõigi auto andmetega: hooldused, rehvid, kütus, meeldetuletused, kulud ja arved. Prindi see või salvesta PDF-ina.
+Prindi / salvesta PDF
+⚙️ Ava
+Keel, valuuta, teavitused ja varukoopia.
+⚙️ Seaded
+Keel
+Valuuta
+Teavitused
+Meeldetuletused telefonis (registreerimine, kindlustus, hooldus)
+Meeldetuletused tulevad kuu, 7 päeva ja 1 päev enne ning samal päeval kell 9.
+Varukoopia
+Sinu andmed on ainult selles seadmes. Salvesta aeg-ajalt varukoopia, et neid mitte kaotada või et need teise telefoni üle viia.
+Salvesta varukoopia
+Taasta varukoopia
+Versioon
+Tasuta versioon
+PRO tulekul
+Kustuta
+Tüüp
+Parkimine
+Autopesu
+Teemaks
+Trahv
+Varustus
+Summa *
+Summa
+Mida lisad?
+⛽ Tankimine
+🛞 Rehvid (ost / vahetus)
+⏰ Meeldetuletus (registreerimine, kindlustus…)
+💶 Muu kulu
+📄 Dokument / foto
+Uus dokument / foto
+Registreerimistunnistus
+Kindlustuspoliis
+Arve
+Ülevaatuse protokoll
+Auto foto
+Pealkiri
+Foto *
+Foto
+nt Arve – väike hooldus 2026
+Prindi aruanne
+Vali, mis aruandesse läheb.
+Meeldetuletused (registreerimine, kindlustus…)
+Kulude ülevaade
+Arvete ja dokumentide fotod
+Periood
+Kõik aastad
+Telefonis vali printimisaknas „Salvesta PDF-ina”, kui soovid faili.
+Prindi
+OK
+AUTO HOOLDUSRAAMAT
+Kirje
+Väärtus
+Mark ja mudel
+Järgmine hooldus:
+Km
+Mis
+Registreerimine, kindlustus ja muud tähtajad
+Kehtib kuni
+Olek
+Makstud
+Tangitud kokku:
+· Makstud:
+· Keskmine kulu:
+Hind/l
+Kategooria
+KOKKU
+Aasta
+Sõidetud km
+Arved ja dokumendid
+Kas oled kindel, et soovid selle kustutada?
+Vali foto.
+Kustutada dokument?
+See asendab kõik praegused andmed varukoopiaga. Jätkata?
+Varukoopia taastatud.
+See ei ole kehtiv varukoopiafail.
+Eemalda foto
+🧾 arve
+Vali sõiduk
+Eemalda see arve
+🔧 Hooldus hilinenud
+🔧 Hooldus varsti
+Sulge
+Car Service Book - varukoopia
+Salvesta varukoopia (nt Google Drive'i või saada endale)
+Töötlen…
+Sinu auto foto
+Pildista kogu autot küljelt või nurga alt. Rakendus eemaldab tausta, teravdab pilti ja paigutab auto keskele.
+📷 Lisa oma auto foto
+$1 p pärast
+aegus $1 p tagasi
+aegub täna
+Kulud $1 ›
+kokku $1
+$1 tankimist
+$1 / km, $2 km
+$1 / km
+veel $1 km ($2 km juures)
+üle $1 km
+hiljemalt $1
+paigaldatud $1, $2 km juures
+paigaldatud $1
+sellest ajast sõidetud $1 km
+Viimane ost: $1
+Aruanne $1
+Periood: $1
+kuni $1 sõidukit
+Tasuta versioon salvestab kuni $1 sõidukit. Pro-versioon (tulekul) lubab piiramatult sõidukeid perele või ettevõttele.
+Uus
+Muuda
+hooldus
+meeldetuletus
+tankimine
+rehvid
+kulu
+aegub kuu pärast
+aegub 7 päeva pärast
+aegub homme
+aegub täna
+🔧 Hooldus kuu pärast
+🔧 Hooldus 7 päeva pärast
+🔧 Hooldus homme
+🔧 Hooldus täna
+hooldus kuu pärast
+hooldus 7 päeva pärast
+hooldus homme
+hooldus täna
+Printimine ebaõnnestus
+Varukoopiat ei salvestatud

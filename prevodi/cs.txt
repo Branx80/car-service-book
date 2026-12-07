@@ -1,0 +1,304 @@
+cs|Čeština|cs-CZ
++ Přidat nové vozidlo
+Vítejte v Car Service Book
+Zde uchováváš vše o svém autě: servisy, nájezd, náklady, registraci, pojištění a dokumenty. Data zůstávají jen v tomto zařízení.
+Přidat své vozidlo
+Garáž
+Servisy
+Připomínky
+Pneumatiky
+Palivo
+Více
+Nastavení
+Přidat
+Nové vozidlo
+Značka *
+Model *
+Značka
+Model
+Hatchback
+Sedan
+Kombi
+SUV
+MPV
+Kupé
+Dodávka
+Pick-up
+Barva auta
+Rok výroby
+Benzín
+Nafta
+LPG
+CNG
+Hybrid
+Elektro
+SPZ
+Aktuální nájezd
+Číslo karoserie (VIN)
+Motor
+Název barvy (z technického průkazu)
+Barva
+Datum koupě
+Zrušit
+Uložit
+Vyber nebo napiš značku
+Vyber nebo napiš model
+Bílá
+Stříbrná
+Šedá
+Černá
+Modrá
+Světle modrá
+Červená
+Vínová
+Zelená
+Žlutá
+Oranžová
+Hnědá
+např. 1.6 TDI, 77 kW
+Moje garáž
+Přidat vozidlo
+Přidat další vozidla
+Upravit
+Nájezd
+Průměrná spotřeba
+na 100 km
+Počet servisů
+Pozor
+Nic brzy nevyprší. 👍
+Přidej data registrace a pojištění v „Připomínkách“.
+Tip: při zadání servisu vyplň „Další servis při km“ a aplikace ti připomene.
+Poslední servis
+Zatím žádné servisy.
+Historie servisů
+Žádné servisy. Klepni na + a přidej první.
+Druh servisu
+Malý servis (olej a filtry)
+Velký servis (rozvodový řemen)
+Brzdy
+Baterie
+Klimatizace
+Podvozek
+Spojka
+Elektrika
+Karoserie / lak
+Ostatní
+Datum *
+Datum
+Nájezd *
+Cena
+Servis / mechanik
+Co se udělalo
+např. olej 5W-30, olejový, vzduchový, kabinový filtr
+Další servis při km
+např. aktuální + 15 000 km
+Další servis nejpozději
+Aplikace upozorní, až se přiblíží km nebo datum
+Účtenka (foto)
+Vyfoť účtenku
+🔧 Další servis
+brzy
+po termínu
+v pořádku
+Přidej registraci, pojištění, STK… Klepni na +.
+Zelená: více než 30 dní · Žlutá: do 30 dní · Červená: vypršelo.
+Co vyprší
+Registrace
+Povinné ručení
+Havarijní pojištění
+STK
+Servis
+Přezutí pneumatik (zimní/letní)
+Hasicí přístroj
+Lékárnička
+Dálniční známka / mýto
+Datum vypršení *
+Zaplaceno (cena)
+Počítá se do nákladů
+Datum platby
+Poznámka
+Účtenka / pojistka (foto)
+např. pojišťovna, číslo smlouvy…
+Nyní na autě
+Zapiš, kdy přezouváš (zimní/letní), a aplikace si zapamatuje, co je na autě.
+Historie pneumatik
+Žádné záznamy. Klepni na + pro nákup nebo přezutí.
+Nákup nových pneumatik
+Nasazení zimních
+Nasazení letních
+Rotace pneumatik
+Oprava
+Vyvážení
+Druh pneumatik
+Zimní
+Letní
+Celoroční
+❄️ Zimní
+☀️ Letní
+Značka a model pneumatiky
+Rozměr
+Datum výroby (DOT)
+např. Michelin Alpin 6
+např. 205/55 R16
+např. 3824 = 38. týden 2024
+např. pneuservis, kde jsou uskladněny
+l / 100 km
+Celkem za palivo
+Celkem natankováno
+Cena za km
+Pro přesnou spotřebu: tankuj pokaždé plnou nádrž a zapiš nájezd.
+Tankování
+Žádná tankování. Klepni na + a přidej.
+Litrů *
+Litrů
+Celkem zaplaceno
+🔧 Servis
+📅 Roční přehled
+Roční přehled
+Ujeto
+Natankované palivo
+Ostatní (reg., poj., …)
+Celkem
+Měsíční průměr
+Náklady na km
+Náklady
+Vše
+Ostatní náklady
++ Přidat
+Parkování, mytí, mýto, pokuty…
+Dokumenty a fotky
+Vyfoť technický průkaz, pojistku, účtenky ze servisu…
+Údaje o vozidle
+Upravit vozidlo
+🖨️ Tisk / PDF
+Vytvoř přehlednou zprávu se všemi údaji o autě: servisy, pneumatiky, palivo, připomínky, náklady a účtenky. Vytiskni ji nebo ulož jako PDF.
+Tisk / uložit PDF
+⚙️ Otevřít
+Jazyk, měna, oznámení a záloha.
+⚙️ Nastavení
+Jazyk
+Měna
+Oznámení
+Připomínky v telefonu (registrace, pojištění, servis)
+Oznámení přijdou měsíc, 7 dní a den před vypršením a v samotný den, v 9 hodin.
+Záloha
+Data jsou jen v tomto zařízení. Občas si ulož zálohu, abys o ně nepřišel nebo je mohl přenést do jiného telefonu.
+Uložit zálohu
+Načíst zálohu
+Verze
+Verze zdarma
+PRO brzy
+Smazat
+Druh
+Parkování
+Mytí
+Mýto
+Pokuta
+Výbava
+Částka *
+Částka
+Co přidáváš?
+⛽ Tankování
+🛞 Pneumatiky (nákup / přezutí)
+⏰ Připomínka (registrace, pojištění…)
+💶 Jiný náklad
+📄 Dokument / fotka
+Nový dokument / fotka
+Technický průkaz
+Pojistná smlouva
+Účtenka
+Protokol STK
+Fotka auta
+Název
+Fotka *
+Fotka
+např. Účtenka – malý servis 2026
+Tisk zprávy
+Vyber, co bude ve zprávě.
+Připomínky (registrace, pojištění…)
+Přehled nákladů
+Fotky účtenek a dokumentů
+Období
+Všechny roky
+V telefonu v okně tisku zvol „Uložit jako PDF“, pokud chceš soubor.
+Tisk
+OK
+CAR SERVICE BOOK · SERVISNÍ KNÍŽKA
+Údaj
+Hodnota
+Značka a model
+Další servis:
+Km
+Co
+Registrace, pojištění a další termíny
+Platí do
+Stav
+Zaplaceno
+Celkem natankováno:
+· Zaplaceno:
+· Průměrná spotřeba:
+Cena/l
+Kategorie
+CELKEM
+Rok
+Ujeté km
+Účtenky a dokumenty
+Opravdu chceš smazat?
+Vyber fotku.
+Smazat dokument?
+Tímto se všechna současná data nahradí zálohou. Pokračovat?
+Záloha načtena.
+Toto není platný soubor zálohy.
+Odstranit fotku
+🧾 účtenka
+Vybrat vozidlo
+Odstranit tuto účtenku
+🔧 Servis po termínu
+🔧 Servis brzy
+Zavřít
+Car Service Book - záloha
+Uložit zálohu (např. na Disk Google nebo poslat sobě)
+Zpracovávám…
+Fotka tvého auta
+Vyfoť celé auto z boku nebo šikmo. Aplikace sama odstraní pozadí, zaostří fotku a umístí auto doprostřed.
+📷 Přidat fotku svého auta
+za $1 d
+vypršelo před $1 d
+vyprší dnes
+Náklady $1 ›
+celkem $1
+$1 tankování
+$1 / km, $2 km
+$1 / km
+ještě $1 km (při $2 km)
+překročeno o $1 km
+nejpozději $1
+nasazeny $1 při $2 km
+nasazeny $1
+od té doby ujeto $1 km
+Poslední nákup: $1
+Zpráva ze dne $1
+Období: $1
+až $1 vozidla
+Verze zdarma uloží až $1 vozidla. Verze Pro (brzy) umožní neomezený počet vozidel pro rodinu nebo firmu.
+Nový
+Upravit
+servis
+připomínka
+tankování
+pneumatiky
+náklad
+vyprší za měsíc
+vyprší za 7 dní
+vyprší zítra
+vyprší dnes
+🔧 Servis za měsíc
+🔧 Servis za 7 dní
+🔧 Servis zítra
+🔧 Servis dnes
+servis za měsíc
+servis za 7 dní
+servis zítra
+servis dnes
+Tisk se nezdařil
+Záloha nebyla uložena

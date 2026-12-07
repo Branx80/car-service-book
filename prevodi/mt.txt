@@ -1,0 +1,304 @@
+mt|Malti|mt-MT
++ Żid vettura ġdida
+Merħba f'Car Service Book
+Żomm hawn kollox dwar il-karozza tiegħek: servizzi, kilometraġġ, spejjeż, reġistrazzjoni, assigurazzjoni u dokumenti. Id-data tiegħek tibqa' biss fuq dan l-apparat.
+Żid il-vettura tiegħek
+Garaxx
+Servizzi
+Tfakkiriet
+Tajers
+Fjuwil
+Aktar
+Settings
+Żid
+Vettura ġdida
+Għamla *
+Mudell *
+Għamla
+Mudell
+Hatchback
+Sedan
+Estate
+SUV
+MPV
+Coupé
+Van
+Pickup
+Kulur tal-karozza
+Sena
+Petrol
+Diesel
+LPG
+CNG
+Ibrida
+Elettrika
+Numru tal-plakka
+Kilometraġġ attwali
+VIN
+Magna
+Isem il-kulur (mil-liċenzja)
+Kulur
+Data tax-xiri
+Ikkanċella
+Issejvja
+Agħżel jew ikteb għamla
+Agħżel jew ikteb mudell
+Abjad
+Fidda
+Griż
+Iswed
+Blu
+Blu ċar
+Aħmar
+Burgundy
+Aħdar
+Isfar
+Oranġjo
+Kannella
+eż. 1.6 TDI, 77 kW
+Il-garaxx tiegħi
+Żid vettura
+Żid aktar vetturi
+Editja
+Kilometraġġ
+Konsum medju
+kull 100 km
+Servizzi
+Attenzjoni
+Xejn mhu se jiskadi dalwaqt. 👍
+Żid id-dati tal-liċenzja u l-assigurazzjoni taħt “Tfakkiriet”.
+Parir: meta żżid servizz, imla “Is-servizz li jmiss f'km” u l-app tfakkrek.
+L-aħħar servizz
+Għad m'hemmx servizzi.
+Storja tas-servizzi
+M'hemmx servizzi. Agħfas + biex iżżid l-ewwel wieħed.
+Tip ta' servizz
+Servizz żgħir (żejt u filtri)
+Servizz kbir (timing belt)
+Brejkijiet
+Batterija
+Arja kkundizzjonata
+Sospensjoni
+Clutch
+Elettriku
+Karrozzerija / żebgħa
+Oħrajn
+Data *
+Data
+Kilometraġġ *
+Prezz
+Garaxx / mekkaniku
+X'sar
+eż. żejt 5W-30, filtru taż-żejt, tal-arja u tal-kabina
+Is-servizz li jmiss f'km
+eż. attwali + 15,000 km
+Is-servizz li jmiss sa mhux aktar tard minn
+L-app tfakkrek meta l-km jew id-data joqorbu
+Irċevuta (ritratt)
+Ħu ritratt tal-irċevuta
+🔧 Is-servizz li jmiss
+dalwaqt
+skadut
+OK
+Żid liċenzja, assigurazzjoni, VRT… Agħfas +.
+Aħdar: aktar minn 30 jum · Isfar: sa 30 jum · Aħmar: skadut.
+X'jiskadi
+Liċenzja
+Assigurazzjoni third party
+Assigurazzjoni komprensiva
+Spezzjoni teknika (VRT)
+Servizz
+Bdil tat-tajers (xitwa/sajf)
+Estintur
+Kaxxa tal-ewwel għajnuna
+Vinjetta / pedaġġ
+Data tal-iskadenza *
+Imħallas (prezz)
+Magħdud fl-ispejjeż
+Data tal-ħlas
+Nota
+Irċevuta / polza (ritratt)
+eż. kumpanija tal-assigurazzjoni, nru tal-polza…
+Fuq il-karozza issa
+Niżżel meta tbiddel it-tajers (xitwa/sajf) u l-app tiftakar x'hemm fuq il-karozza.
+Storja tat-tajers
+M'hemmx entrati. Agħfas + biex tniżżel xiri jew bdil.
+Tajers ġodda mixtrija
+Tajers tax-xitwa mmuntati
+Tajers tas-sajf immuntati
+Rotazzjoni tat-tajers
+Tiswija / garża
+Ibbilanċjar
+Tip ta' tajer
+Xitwa
+Sajf
+L-istaġuni kollha
+❄️ Xitwa
+☀️ Sajf
+Għamla u mudell tat-tajer
+Daqs
+Data tal-produzzjoni (DOT)
+eż. Michelin Alpin 6
+eż. 205/55 R16
+eż. 3824 = ġimgħa 38 tal-2024
+eż. ħanut tat-tajers, fejn jinżammu
+l / 100 km
+Spiża totali tal-fjuwil
+Total mimli
+Spiża kull km
+Għal konsum preċiż: imla t-tank kull darba u daħħal il-kilometraġġ.
+Mili
+M'hemmx mili. Agħfas + biex iżżid.
+Litri *
+Litri
+Total imħallas
+🔧 Servizz
+📅 Ħarsa ġenerali tas-sena
+Ħarsa ġenerali tas-sena
+Misjuq
+Fjuwil mimli
+Oħrajn (liċ., assigurazzjoni, …)
+Total
+Medja fix-xahar
+Spiża kull km
+Spejjeż
+Kollha
+Spejjeż oħra
++ Żid
+Parkeġġ, ħasil tal-karozza, pedaġġi, multi…
+Dokumenti u ritratti
+Ħu ritratt tal-liċenzja, il-polza, l-irċevuti tas-servizz…
+Dettalji tal-vettura
+Editja l-vettura
+🖨️ Stampa / PDF
+Oħloq rapport ordnat bid-data kollha tal-karozza: servizzi, tajers, fjuwil, tfakkiriet, spejjeż u rċevuti. Stampah jew issejvjah bħala PDF.
+Stampa / issejvja PDF
+⚙️ Iftaħ
+Lingwa, munita, notifiki u backup.
+⚙️ Settings
+Lingwa
+Munita
+Notifiki
+Tfakkiriet fuq it-telefon (liċenzja, assigurazzjoni, servizz)
+It-tfakkiriet jaslu xahar, 7 ijiem u jum qabel, u fl-istess jum, fid-9 ta' filgħodu.
+Backup
+Id-data tiegħek tinsab biss fuq dan l-apparat. Issejvja backup kultant biex ma titlifhiex jew biex tgħaddiha fuq telefon ieħor.
+Issejvja backup
+Irkupra backup
+Verżjoni
+Verżjoni b'xejn
+PRO dalwaqt
+Ħassar
+Tip
+Parkeġġ
+Ħasil tal-karozza
+Pedaġġ
+Multa
+Tagħmir
+Ammont *
+Ammont
+X'qed iżżid?
+⛽ Mili
+🛞 Tajers (xiri / bdil)
+⏰ Tfakkira (liċenzja, assigurazzjoni…)
+💶 Spiża oħra
+📄 Dokument / ritratt
+Dokument / ritratt ġdid
+Liċenzja tal-vettura
+Polza tal-assigurazzjoni
+Irċevuta
+Rapport tal-ispezzjoni
+Ritratt tal-karozza
+Titlu
+Ritratt *
+Ritratt
+eż. Irċevuta – servizz żgħir 2026
+Stampa r-rapport
+Agħżel x'jidħol fir-rapport.
+Tfakkiriet (liċenzja, assigurazzjoni…)
+Ħarsa ġenerali tal-ispejjeż
+Ritratti tal-irċevuti u d-dokumenti
+Perjodu
+Is-snin kollha
+Fuq it-telefon, agħżel “Issejvja bħala PDF” fit-tieqa tal-istampar jekk trid fajl.
+Stampa
+OK
+KTIEB TAS-SERVIZZ TAL-KAROZZA
+Oġġett
+Valur
+Għamla u mudell
+Is-servizz li jmiss:
+Km
+X'
+Liċenzja, assigurazzjoni u skadenzi oħra
+Validu sa
+Status
+Imħallas
+Total mimli:
+· Imħallas:
+· Konsum medju:
+Prezz/l
+Kategorija
+TOTAL
+Sena
+Km misjuqa
+Irċevuti u dokumenti
+Żgur li trid tħassar dan?
+Agħżel ritratt.
+Tħassar id-dokument?
+Dan se jissostitwixxi d-data attwali kollha bil-backup. Tkompli?
+Backup irkuprat.
+Dan mhuwiex fajl ta' backup validu.
+Neħħi r-ritratt
+🧾 irċevuta
+Agħżel vettura
+Neħħi din l-irċevuta
+🔧 Servizz skadut
+🔧 Servizz dalwaqt
+Agħlaq
+Car Service Book - backup
+Issejvja backup (eż. fuq Google Drive jew ibgħatu lilek innifsek)
+Qed nipproċessa…
+Ritratt tal-karozza tiegħek
+Ħu ritratt tal-karozza kollha mill-ġenb jew mill-ġenb b'angolu. L-app tneħħi l-isfond, tagħmel ir-ritratt aktar ċar u tpoġġi l-karozza fiċ-ċentru.
+📷 Żid ritratt tal-karozza tiegħek
+fi $1 j
+skada $1 j ilu
+jiskadi llum
+Spejjeż $1 ›
+total $1
+$1 mili
+$1 / km, $2 km
+$1 / km
+fadal $1 km (f'$2 km)
+skadut b'$1 km
+sa mhux aktar tard minn $1
+immuntati $1 f'$2 km
+immuntati $1
+$1 km misjuqa minn dakinhar
+L-aħħar xiri: $1
+Rapport mill-$1
+Perjodu: $1
+sa $1 vetturi
+Il-verżjoni b'xejn iżżomm sa $1 vetturi. Il-verżjoni Pro (dalwaqt) tippermetti vetturi bla limitu għall-familja jew in-negozju.
+Ġdid
+Editja
+servizz
+tfakkira
+mili
+tajers
+spiża
+jiskadi fi xahar
+jiskadi fi 7 ijiem
+jiskadi għada
+jiskadi llum
+🔧 Servizz fi xahar
+🔧 Servizz fi 7 ijiem
+🔧 Servizz għada
+🔧 Servizz illum
+servizz fi xahar
+servizz fi 7 ijiem
+servizz għada
+servizz illum
+L-istampar ma rnexxiex
+Il-backup ma ġiex issejvjat

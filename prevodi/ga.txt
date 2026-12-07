@@ -1,0 +1,304 @@
+ga|Gaeilge|ga-IE
++ Cuir feithicil nua leis
+Fáilte go Car Service Book
+Coinnigh gach rud faoi do charr anseo: seirbhísí, míleáiste, costais, clárú, árachas agus cáipéisí. Ní fhágann do shonraí an gléas seo.
+Cuir do fheithicil leis
+Garáiste
+Seirbhísí
+Meabhrúcháin
+Boinn
+Breosla
+Tuilleadh
+Socruithe
+Cuir leis
+Feithicil nua
+Déantús *
+Samhail *
+Déantús
+Samhail
+Haisteán
+Salún
+Eastát
+SUV
+MPV
+Cúpé
+Veain
+Leoraí piocála
+Dath an chairr
+Bliain
+Peitreal
+Díosal
+LPG
+CNG
+Hibrideach
+Leictreach
+Uimhirphláta
+Míleáiste reatha
+VIN
+Inneall
+Ainm an datha (ón teastas clárúcháin)
+Dath
+Dáta ceannaigh
+Cealaigh
+Sábháil
+Roghnaigh nó clóscríobh déantús
+Roghnaigh nó clóscríobh samhail
+Bán
+Airgid
+Liath
+Dubh
+Gorm
+Gorm éadrom
+Dearg
+Fíondearg
+Glas
+Buí
+Oráiste
+Donn
+m.sh. 1.6 TDI, 77 kW
+Mo gharáiste
+Cuir feithicil leis
+Cuir tuilleadh feithiclí leis
+Cuir in eagar
+Míleáiste
+Ídiú meánach
+in aghaidh 100 km
+Seirbhísí
+Aire
+Níl aon rud ag dul as feidhm go luath. 👍
+Cuir dátaí cláraithe agus árachais leis faoi “Meabhrúcháin”.
+Leid: nuair a chuireann tú seirbhís leis, líon isteach “An chéad seirbhís eile ag km” agus cuirfidh an aip i gcuimhne duit.
+Seirbhís dheireanach
+Gan seirbhísí fós.
+Stair seirbhíse
+Gan seirbhísí. Tapáil + chun an chéad cheann a chur leis.
+Cineál seirbhíse
+Seirbhís bheag (ola agus scagairí)
+Seirbhís mhór (crios ama)
+Coscáin
+Ceallra
+Aerchóiriú
+Crochadh
+Crág
+Leictreachas
+Cabhail / péint
+Eile
+Dáta *
+Dáta
+Míleáiste *
+Praghas
+Garáiste / meicneoir
+Cad a rinneadh
+m.sh. ola 5W-30, scagaire ola, aeir agus cábáin
+An chéad seirbhís eile ag km
+m.sh. reatha + 15,000 km
+An chéad seirbhís eile tráth nach déanaí ná
+Cuirfidh an aip i gcuimhne duit nuair a bheidh na km nó an dáta gar
+Admháil (grianghraf)
+Glac grianghraf den admháil
+🔧 An chéad seirbhís eile
+go luath
+thar téarma
+OK
+Cuir clárú, árachas, NCT… leis. Tapáil +.
+Glas: níos mó ná 30 lá · Buí: suas le 30 lá · Dearg: as feidhm.
+Cad atá ag dul as feidhm
+Clárú
+Árachas tríú páirtí
+Árachas cuimsitheach
+Tástáil teicniúil (NCT)
+Seirbhís
+Athrú bonn (geimhreadh/samhradh)
+Múchtóir dóiteáin
+Fearas garchabhrach
+Dola
+Dáta éaga *
+Íoctha (praghas)
+Áirithe sna costais
+Dáta íocaíochta
+Nóta
+Admháil / polasaí (grianghraf)
+m.sh. árachóir, uimh. polasaí…
+Ar an gcarr anois
+Taifead nuair a athraíonn tú boinn (geimhreadh/samhradh) agus cuimhneoidh an aip cad atá ar an gcarr.
+Stair bonn
+Gan iontrálacha. Tapáil + chun ceannach nó athrú a thaifeadadh.
+Boinn nua ceannaithe
+Boinn gheimhridh feistithe
+Boinn shamhraidh feistithe
+Rothlú bonn
+Deisiú / paiste
+Cothromú
+Cineál boinn
+Geimhreadh
+Samhradh
+Gach séasúr
+❄️ Geimhreadh
+☀️ Samhradh
+Déantús agus samhail an bhoinn
+Méid
+Dáta déanta (DOT)
+m.sh. Michelin Alpin 6
+m.sh. 205/55 R16
+m.sh. 3824 = seachtain 38 de 2024
+m.sh. siopa bonn, cá stóráiltear iad
+l / 100 km
+Costas iomlán breosla
+Iomlán líonta
+Costas in aghaidh km
+Le haghaidh ídithe cruinn: líon an t-umar gach uair agus cuir isteach an míleáiste.
+Líonadh
+Gan líonadh. Tapáil + chun cur leis.
+Lítir *
+Lítir
+Iomlán íoctha
+🔧 Seirbhís
+📅 Forbhreathnú bliantúil
+Forbhreathnú bliantúil
+Tiomáinte
+Breosla líonta
+Eile (clárú, árachas, …)
+Iomlán
+Meán míosúil
+Costas in aghaidh km
+Costais
+Gach
+Costais eile
++ Cuir leis
+Páirceáil, níochán cairr, dolaí, fíneálacha…
+Cáipéisí agus grianghraif
+Glac grianghraf den teastas clárúcháin, den pholasaí, d'admhálacha seirbhíse…
+Sonraí na feithicle
+Cuir an fheithicil in eagar
+🖨️ Priontáil / PDF
+Cruthaigh tuarascáil néata le sonraí uile an chairr: seirbhísí, boinn, breosla, meabhrúcháin, costais agus admhálacha. Priontáil í nó sábháil mar PDF.
+Priontáil / sábháil PDF
+⚙️ Oscail
+Teanga, airgeadra, fógraí agus cúltaca.
+⚙️ Socruithe
+Teanga
+Airgeadra
+Fógraí
+Meabhrúcháin ar an bhfón (clárú, árachas, seirbhís)
+Tagann meabhrúcháin mí, 7 lá agus 1 lá roimh ré, agus ar an lá féin, ag 9 r.n.
+Cúltaca
+Níl do shonraí ach ar an ngléas seo. Sábháil cúltaca anois is arís ionas nach gcaillfidh tú iad, nó chun iad a aistriú go fón eile.
+Sábháil cúltaca
+Athchóirigh cúltaca
+Leagan
+Leagan saor in aisce
+PRO ag teacht go luath
+Scrios
+Cineál
+Páirceáil
+Níochán cairr
+Dola
+Fíneáil
+Trealamh
+Méid *
+Méid
+Cad atá á chur leis agat?
+⛽ Líonadh
+🛞 Boinn (ceannach / athrú)
+⏰ Meabhrúchán (clárú, árachas…)
+💶 Costas eile
+📄 Cáipéis / grianghraf
+Cáipéis / grianghraf nua
+Teastas clárúcháin
+Polasaí árachais
+Admháil
+Tuarascáil tástála
+Grianghraf den charr
+Teideal
+Grianghraf *
+Grianghraf
+m.sh. Admháil – seirbhís bheag 2026
+Priontáil tuarascáil
+Roghnaigh cad a théann sa tuarascáil.
+Meabhrúcháin (clárú, árachas…)
+Forbhreathnú costas
+Grianghraif d'admhálacha agus de cháipéisí
+Tréimhse
+Gach bliain
+Ar an bhfón, roghnaigh “Sábháil mar PDF” san fhuinneog phriontála más mian leat comhad.
+Priontáil
+OK
+LEABHAR SEIRBHÍSE AN CHAIRR
+Mír
+Luach
+Déantús agus samhail
+An chéad seirbhís eile:
+Km
+Cad
+Clárú, árachas agus spriocdhátaí eile
+Bailí go dtí
+Stádas
+Íoctha
+Iomlán líonta:
+· Íoctha:
+· Ídiú meánach:
+Praghas/l
+Catagóir
+IOMLÁN
+Bliain
+Km tiomáinte
+Admhálacha agus cáipéisí
+An bhfuil tú cinnte gur mian leat é seo a scriosadh?
+Roghnaigh grianghraf.
+Scrios an cháipéis?
+Cuirfidh sé seo an cúltaca in áit na sonraí reatha go léir. Lean ar aghaidh?
+Cúltaca athchóirithe.
+Ní comhad cúltaca bailí é seo.
+Bain grianghraf
+🧾 admháil
+Roghnaigh feithicil
+Bain an admháil seo
+🔧 Seirbhís thar téarma
+🔧 Seirbhís go luath
+Dún
+Car Service Book - cúltaca
+Sábháil cúltaca (m.sh. chuig Google Drive nó seol chugat féin é)
+Á phróiseáil…
+Grianghraf de do charr
+Glac grianghraf den charr ar fad ón taobh nó ar fiar. Baineann an aip an cúlra, géaraíonn sí an grianghraf agus cuireann sí an carr sa lár.
+📷 Cuir grianghraf de do charr leis
+i gceann $1 l
+chuaigh as feidhm $1 l ó shin
+ag dul as feidhm inniu
+Costais $1 ›
+iomlán $1
+$1 líonadh
+$1 / km, $2 km
+$1 / km
+$1 km fágtha (ag $2 km)
+thar téarma $1 km
+tráth nach déanaí ná $1
+feistithe $1 ag $2 km
+feistithe $1
+$1 km tiomáinte ó shin
+Ceannach deireanach: $1
+Tuarascáil ó $1
+Tréimhse: $1
+suas le $1 feithicil
+Stórálann an leagan saor in aisce suas le $1 feithicil. Ceadaíonn an leagan Pro (go luath) líon gan teorainn feithiclí don teaghlach nó don ghnó.
+Nua
+Cuir in eagar
+seirbhís
+meabhrúchán
+líonadh
+boinn
+costas
+ag dul as feidhm i gceann míosa
+ag dul as feidhm i gceann 7 lá
+ag dul as feidhm amárach
+ag dul as feidhm inniu
+🔧 Seirbhís i gceann míosa
+🔧 Seirbhís i gceann 7 lá
+🔧 Seirbhís amárach
+🔧 Seirbhís inniu
+seirbhís i gceann míosa
+seirbhís i gceann 7 lá
+seirbhís amárach
+seirbhís inniu
+Theip ar an bpriontáil
+Níor sábháladh an cúltaca

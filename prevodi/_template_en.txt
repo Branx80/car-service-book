@@ -1,0 +1,304 @@
+1: code|name|locale
+2: + Add new vehicle
+3: Welcome to Car Service Book
+4: Keep everything about your car here: services, mileage, costs, registration, insurance and documents. Your data stays only on this device.
+5: Add your vehicle
+6: Garage
+7: Services
+8: Reminders
+9: Tires
+10: Fuel
+11: More
+12: Settings
+13: Add
+14: New vehicle
+15: Make *
+16: Model *
+17: Make
+18: Model
+19: Hatchback
+20: Sedan
+21: Estate
+22: SUV
+23: MPV
+24: Coupé
+25: Van
+26: Pickup
+27: Car color
+28: Year
+29: Petrol
+30: Diesel
+31: LPG
+32: CNG
+33: Hybrid
+34: Electric
+35: License plate
+36: Current mileage
+37: VIN
+38: Engine
+39: Color name (from registration)
+40: Color
+41: Purchase date
+42: Cancel
+43: Save
+44: Choose or type a make
+45: Choose or type a model
+46: White
+47: Silver
+48: Grey
+49: Black
+50: Blue
+51: Light blue
+52: Red
+53: Burgundy
+54: Green
+55: Yellow
+56: Orange
+57: Brown
+58: e.g. 1.6 TDI, 77 kW
+59: My garage
+60: Add vehicle
+61: Add more vehicles
+62: Edit
+63: Mileage
+64: Average consumption
+65: per 100 km
+66: Services
+67: Attention
+68: Nothing is expiring soon. 👍
+69: Add registration and insurance dates under “Reminders”.
+70: Tip: when you add a service, fill in “Next service at km” and the app will remind you.
+71: Last service
+72: No services yet.
+73: Service history
+74: No services. Tap + to add the first one.
+75: Service type
+76: Minor service (oil & filters)
+77: Major service (timing belt)
+78: Brakes
+79: Battery
+80: Air conditioning
+81: Suspension
+82: Clutch
+83: Electrics
+84: Bodywork / paint
+85: Other
+86: Date *
+87: Date
+88: Mileage *
+89: Price
+90: Garage / mechanic
+91: What was done
+92: e.g. 5W-30 oil, oil, air and cabin filter
+93: Next service at km
+94: e.g. current + 15,000 km
+95: Next service no later than
+96: The app will remind you when the km or date gets close
+97: Receipt (photo)
+98: Take a photo of the receipt
+99: 🔧 Next service
+100: soon
+101: overdue
+102: OK
+103: Add registration, insurance, inspection… Tap +.
+104: Green: more than 30 days · Yellow: up to 30 days · Red: expired.
+105: What expires
+106: Registration
+107: Liability insurance
+108: Comprehensive insurance
+109: Technical inspection
+110: Service
+111: Tire change (winter/summer)
+112: Fire extinguisher
+113: First aid kit
+114: Vignette / toll
+115: Expiry date *
+116: Paid (price)
+117: Counted in costs
+118: Payment date
+119: Note
+120: Receipt / policy (photo)
+121: e.g. insurer, policy no…
+122: Currently on the car
+123: Log when you swap tires (winter/summer) and the app remembers what is on the car.
+124: Tire history
+125: No entries. Tap + to log a purchase or swap.
+126: New tires bought
+127: Winter tires mounted
+128: Summer tires mounted
+129: Tire rotation
+130: Repair / patch
+131: Balancing
+132: Tire type
+133: Winter
+134: Summer
+135: All-season
+136: ❄️ Winter
+137: ☀️ Summer
+138: Tire brand and model
+139: Size
+140: Production date (DOT)
+141: e.g. Michelin Alpin 6
+142: e.g. 205/55 R16
+143: e.g. 3824 = week 38 of 2024
+144: e.g. tire shop, where they are stored
+145: l / 100 km
+146: Total fuel cost
+147: Total refuelled
+148: Cost per km
+149: For accurate consumption: fill the tank every time and enter the mileage.
+150: Fill-ups
+151: No fill-ups. Tap + to add.
+152: Litres *
+153: Litres
+154: Total paid
+155: 🔧 Service
+156: 📅 Yearly overview
+157: Yearly overview
+158: Driven
+159: Fuel refuelled
+160: Other (reg., insurance, …)
+161: Total
+162: Monthly average
+163: Cost per km
+164: Costs
+165: All
+166: Other costs
+167: + Add
+168: Parking, car wash, tolls, fines…
+169: Documents and photos
+170: Photograph your registration, policy, service receipts…
+171: Vehicle details
+172: Edit vehicle
+173: 🖨️ Print / PDF
+174: Create a neat report with all your car data: services, tires, fuel, reminders, costs and receipts. Print it or save it as PDF.
+175: Print / save PDF
+176: ⚙️ Open
+177: Language, currency, notifications and backup.
+178: ⚙️ Settings
+179: Language
+180: Currency
+181: Notifications
+182: Phone reminders (registration, insurance, service)
+183: Reminders arrive a month, 7 days and 1 day before, and on the day itself, at 9 am.
+184: Backup
+185: Your data is only on this device. Save a backup now and then so you don't lose it or to move it to another phone.
+186: Save backup
+187: Restore backup
+188: Version
+189: Free version
+190: PRO coming soon
+191: Delete
+192: Type
+193: Parking
+194: Car wash
+195: Toll
+196: Fine
+197: Equipment
+198: Amount *
+199: Amount
+200: What are you adding?
+201: ⛽ Fill-up
+202: 🛞 Tires (purchase / swap)
+203: ⏰ Reminder (registration, insurance…)
+204: 💶 Other cost
+205: 📄 Document / photo
+206: New document / photo
+207: Vehicle registration
+208: Insurance policy
+209: Receipt
+210: Inspection report
+211: Car photo
+212: Title
+213: Photo *
+214: Photo
+215: e.g. Receipt – minor service 2026
+216: Print report
+217: Choose what goes into the report.
+218: Reminders (registration, insurance…)
+219: Cost overview
+220: Receipt and document photos
+221: Period
+222: All years
+223: On your phone, choose “Save as PDF” in the print window if you want a file.
+224: Print
+225: OK
+226: CAR SERVICE BOOK
+227: Item
+228: Value
+229: Make and model
+230: Next service:
+231: Km
+232: What
+233: Registration, insurance and other deadlines
+234: Valid until
+235: Status
+236: Paid
+237: Total refuelled:
+238: · Paid:
+239: · Average consumption:
+240: Price/l
+241: Category
+242: TOTAL
+243: Year
+244: Km driven
+245: Receipts and documents
+246: Are you sure you want to delete this?
+247: Choose a photo.
+248: Delete document?
+249: This will replace all current data with the backup. Continue?
+250: Backup restored.
+251: This is not a valid backup file.
+252: Remove photo
+253: 🧾 receipt
+254: Choose vehicle
+255: Remove this receipt
+256: 🔧 Service overdue
+257: 🔧 Service due soon
+258: Close
+259: Car Service Book - backup
+260: Save backup (e.g. to Google Drive or send to yourself)
+261: Processing…
+262: Photo of your car
+263: Photograph the whole car from the side or at an angle. The app removes the background, sharpens the photo and centres the car.
+264: 📷 Add a photo of your car
+265: in $1 d
+266: expired $1 d ago
+267: expires today
+268: Costs $1 ›
+269: total $1
+270: $1 fill-ups
+271: $1 / km, $2 km
+272: $1 / km
+273: $1 km left (at $2 km)
+274: overdue by $1 km
+275: by $1
+276: mounted $1 at $2 km
+277: mounted $1
+278: $1 km driven since
+279: Last purchase: $1
+280: Report from $1
+281: Period: $1
+282: up to $1 vehicles
+283: The free version stores up to $1 vehicles. The Pro version (coming soon) allows unlimited vehicles for your family or business.
+284: New
+285: Edit
+286: service
+287: reminder
+288: fill-up
+289: tires
+290: cost
+291: expires in a month
+292: expires in 7 days
+293: expires tomorrow
+294: expires today
+295: 🔧 Service in a month
+296: 🔧 Service in 7 days
+297: 🔧 Service tomorrow
+298: 🔧 Service today
+299: service due in a month
+300: service due in 7 days
+301: service due tomorrow
+302: service due today
+303: Printing failed
+304: Backup not saved

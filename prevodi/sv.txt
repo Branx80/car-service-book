@@ -1,0 +1,304 @@
+sv|Svenska|sv-SE
++ Lägg till nytt fordon
+Välkommen till Car Service Book
+Spara allt om din bil här: service, mätarställning, kostnader, registrering, försäkring och dokument. Dina data stannar bara på den här enheten.
+Lägg till ditt fordon
+Garage
+Service
+Påminnelser
+Däck
+Bränsle
+Mer
+Inställningar
+Lägg till
+Nytt fordon
+Märke *
+Modell *
+Märke
+Modell
+Halvkombi
+Sedan
+Kombi
+SUV
+Minibuss
+Coupé
+Skåpbil
+Pickup
+Bilens färg
+År
+Bensin
+Diesel
+Gasol (LPG)
+Fordonsgas (CNG)
+Hybrid
+El
+Registreringsnummer
+Aktuell mätarställning
+Chassinummer (VIN)
+Motor
+Färgnamn (från registreringsbeviset)
+Färg
+Köpdatum
+Avbryt
+Spara
+Välj eller skriv ett märke
+Välj eller skriv en modell
+Vit
+Silver
+Grå
+Svart
+Blå
+Ljusblå
+Röd
+Vinröd
+Grön
+Gul
+Orange
+Brun
+t.ex. 1.6 TDI, 77 kW
+Mitt garage
+Lägg till fordon
+Lägg till fler fordon
+Redigera
+Mätarställning
+Genomsnittlig förbrukning
+per 100 km
+Service
+Observera
+Inget går ut snart. 👍
+Lägg till datum för registrering och försäkring under ”Påminnelser”.
+Tips: när du lägger till en service, fyll i ”Nästa service vid km” så påminner appen dig.
+Senaste service
+Inga servicer ännu.
+Servicehistorik
+Inga servicer. Tryck på + för att lägga till den första.
+Typ av service
+Liten service (olja och filter)
+Stor service (kamrem)
+Bromsar
+Batteri
+Luftkonditionering
+Fjädring
+Koppling
+Elsystem
+Kaross / lack
+Övrigt
+Datum *
+Datum
+Mätarställning *
+Pris
+Verkstad / mekaniker
+Vad som gjordes
+t.ex. olja 5W-30, olje-, luft- och kupéfilter
+Nästa service vid km
+t.ex. nuvarande + 15 000 km
+Nästa service senast
+Appen påminner dig när km eller datum närmar sig
+Kvitto (foto)
+Fotografera kvittot
+🔧 Nästa service
+snart
+försenad
+OK
+Lägg till registrering, försäkring, besiktning… Tryck på +.
+Grön: mer än 30 dagar · Gul: upp till 30 dagar · Röd: utgången.
+Vad går ut
+Registrering
+Trafikförsäkring
+Helförsäkring
+Besiktning
+Service
+Däckbyte (vinter/sommar)
+Brandsläckare
+Förbandslåda
+Vägavgift / vinjett
+Utgångsdatum *
+Betalt (pris)
+Räknas i kostnader
+Betalningsdatum
+Anteckning
+Kvitto / försäkringsbrev (foto)
+t.ex. försäkringsbolag, försäkringsnummer…
+På bilen nu
+Notera när du byter däck (vinter/sommar) så kommer appen ihåg vad som sitter på bilen.
+Däckhistorik
+Inga poster. Tryck på + för att notera ett köp eller byte.
+Nya däck köpta
+Vinterdäck monterade
+Sommardäck monterade
+Däckrotation
+Reparation / lagning
+Balansering
+Däcktyp
+Vinter
+Sommar
+Helårs
+❄️ Vinter
+☀️ Sommar
+Däckmärke och modell
+Storlek
+Tillverkningsdatum (DOT)
+t.ex. Michelin Alpin 6
+t.ex. 205/55 R16
+t.ex. 3824 = vecka 38 år 2024
+t.ex. däckfirma, var de förvaras
+l / 100 km
+Total bränslekostnad
+Totalt tankat
+Kostnad per km
+För korrekt förbrukning: fyll tanken varje gång och ange mätarställningen.
+Tankningar
+Inga tankningar. Tryck på + för att lägga till.
+Liter *
+Liter
+Totalt betalt
+🔧 Service
+📅 Årsöversikt
+Årsöversikt
+Körda
+Tankat bränsle
+Övrigt (reg., försäkring, …)
+Totalt
+Månadsgenomsnitt
+Kostnad per km
+Kostnader
+Alla
+Övriga kostnader
++ Lägg till
+Parkering, biltvätt, vägtullar, böter…
+Dokument och foton
+Fotografera registreringsbevis, försäkring, servicekvitton…
+Fordonsuppgifter
+Redigera fordon
+🖨️ Skriv ut / PDF
+Skapa en snygg rapport med all data om bilen: service, däck, bränsle, påminnelser, kostnader och kvitton. Skriv ut eller spara som PDF.
+Skriv ut / spara PDF
+⚙️ Öppna
+Språk, valuta, aviseringar och säkerhetskopia.
+⚙️ Inställningar
+Språk
+Valuta
+Aviseringar
+Påminnelser i telefonen (registrering, försäkring, service)
+Påminnelser kommer en månad, 7 dagar och 1 dag innan samt på dagen, kl. 9.
+Säkerhetskopia
+Dina data finns bara på den här enheten. Spara en säkerhetskopia ibland så att du inte förlorar dem eller för att flytta dem till en annan telefon.
+Spara säkerhetskopia
+Återställ säkerhetskopia
+Version
+Gratisversion
+PRO kommer snart
+Radera
+Typ
+Parkering
+Biltvätt
+Vägtull
+Böter
+Utrustning
+Belopp *
+Belopp
+Vad lägger du till?
+⛽ Tankning
+🛞 Däck (köp / byte)
+⏰ Påminnelse (registrering, försäkring…)
+💶 Övrig kostnad
+📄 Dokument / foto
+Nytt dokument / foto
+Registreringsbevis
+Försäkringsbrev
+Kvitto
+Besiktningsprotokoll
+Foto på bilen
+Rubrik
+Foto *
+Foto
+t.ex. Kvitto – liten service 2026
+Skriv ut rapport
+Välj vad som ska ingå i rapporten.
+Påminnelser (registrering, försäkring…)
+Kostnadsöversikt
+Foton av kvitton och dokument
+Period
+Alla år
+I telefonen, välj ”Spara som PDF” i utskriftsfönstret om du vill ha en fil.
+Skriv ut
+OK
+BILENS SERVICEBOK
+Post
+Värde
+Märke och modell
+Nästa service:
+Km
+Vad
+Registrering, försäkring och andra tidsfrister
+Gäller till
+Status
+Betalt
+Totalt tankat:
+· Betalt:
+· Genomsnittlig förbrukning:
+Pris/l
+Kategori
+TOTALT
+År
+Körda km
+Kvitton och dokument
+Är du säker på att du vill radera detta?
+Välj ett foto.
+Radera dokumentet?
+Detta ersätter all nuvarande data med säkerhetskopian. Fortsätta?
+Säkerhetskopian återställd.
+Detta är inte en giltig säkerhetskopia.
+Ta bort foto
+🧾 kvitto
+Välj fordon
+Ta bort detta kvitto
+🔧 Service försenad
+🔧 Service snart
+Stäng
+Car Service Book - säkerhetskopia
+Spara säkerhetskopia (t.ex. till Google Drive eller skicka till dig själv)
+Bearbetar…
+Foto på din bil
+Fotografera hela bilen från sidan eller snett. Appen tar bort bakgrunden, skärper bilden och centrerar bilen.
+📷 Lägg till ett foto av din bil
+om $1 d
+gick ut för $1 d sedan
+går ut i dag
+Kostnader $1 ›
+totalt $1
+$1 tankningar
+$1 / km, $2 km
+$1 / km
+$1 km kvar (vid $2 km)
+försenad med $1 km
+senast $1
+monterade $1 vid $2 km
+monterade $1
+$1 km körda sedan dess
+Senaste köp: $1
+Rapport från $1
+Period: $1
+upp till $1 fordon
+Gratisversionen sparar upp till $1 fordon. Pro-versionen (kommer snart) tillåter obegränsat antal fordon för familjen eller företaget.
+Ny
+Redigera
+service
+påminnelse
+tankning
+däck
+kostnad
+går ut om en månad
+går ut om 7 dagar
+går ut i morgon
+går ut i dag
+🔧 Service om en månad
+🔧 Service om 7 dagar
+🔧 Service i morgon
+🔧 Service i dag
+service om en månad
+service om 7 dagar
+service i morgon
+service i dag
+Utskriften misslyckades
+Säkerhetskopian sparades inte

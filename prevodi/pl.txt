@@ -1,0 +1,304 @@
+pl|Polski|pl-PL
++ Dodaj nowy pojazd
+Witaj w Car Service Book
+Tu przechowujesz wszystko o swoim aucie: serwisy, przebieg, koszty, rejestrację, ubezpieczenie i dokumenty. Dane zostają tylko na tym urządzeniu.
+Dodaj swój pojazd
+Garaż
+Serwisy
+Przypomnienia
+Opony
+Paliwo
+Więcej
+Ustawienia
+Dodaj
+Nowy pojazd
+Marka *
+Model *
+Marka
+Model
+Hatchback
+Sedan
+Kombi
+SUV
+Minivan
+Coupé
+Furgon
+Pick-up
+Kolor auta
+Rok produkcji
+Benzyna
+Diesel
+LPG
+CNG
+Hybryda
+Elektryczny
+Numer rejestracyjny
+Aktualny przebieg
+Numer VIN
+Silnik
+Nazwa koloru (z dowodu rejestracyjnego)
+Kolor
+Data zakupu
+Anuluj
+Zapisz
+Wybierz lub wpisz markę
+Wybierz lub wpisz model
+Biały
+Srebrny
+Szary
+Czarny
+Niebieski
+Jasnoniebieski
+Czerwony
+Bordowy
+Zielony
+Żółty
+Pomarańczowy
+Brązowy
+np. 1.6 TDI, 77 kW
+Mój garaż
+Dodaj pojazd
+Dodaj więcej pojazdów
+Edytuj
+Przebieg
+Średnie spalanie
+na 100 km
+Liczba serwisów
+Uwaga
+Nic nie wygasa wkrótce. 👍
+Dodaj daty rejestracji i ubezpieczenia w „Przypomnieniach”.
+Wskazówka: dodając serwis, wpisz „Następny serwis przy km”, a aplikacja ci przypomni.
+Ostatni serwis
+Brak serwisów.
+Historia serwisów
+Brak serwisów. Naciśnij +, aby dodać pierwszy.
+Rodzaj serwisu
+Mały serwis (olej i filtry)
+Duży serwis (pasek rozrządu)
+Hamulce
+Akumulator
+Klimatyzacja
+Zawieszenie
+Sprzęgło
+Elektryka
+Blacharka / lakier
+Inne
+Data *
+Data
+Przebieg *
+Cena
+Warsztat / mechanik
+Co zostało zrobione
+np. olej 5W-30, filtr oleju, powietrza, kabinowy
+Następny serwis przy km
+np. aktualny + 15 000 km
+Następny serwis najpóźniej
+Aplikacja przypomni, gdy zbliżą się km lub data
+Rachunek (zdjęcie)
+Zrób zdjęcie rachunku
+🔧 Następny serwis
+wkrótce
+spóźniony
+w porządku
+Dodaj rejestrację, ubezpieczenie, przegląd… Naciśnij +.
+Zielony: ponad 30 dni · Żółty: do 30 dni · Czerwony: wygasło.
+Co wygasa
+Rejestracja
+Ubezpieczenie OC
+Ubezpieczenie AC
+Przegląd techniczny
+Serwis
+Wymiana opon (zimowe/letnie)
+Gaśnica
+Apteczka
+Winieta / opłata drogowa
+Data ważności *
+Zapłacono (cena)
+Wliczane w koszty
+Data płatności
+Notatka
+Rachunek / polisa (zdjęcie)
+np. ubezpieczyciel, nr polisy…
+Obecnie na aucie
+Zapisuj wymianę opon (zimowe/letnie), a aplikacja zapamięta, co jest założone.
+Historia opon
+Brak wpisów. Naciśnij +, aby dodać zakup lub wymianę.
+Zakup nowych opon
+Założenie zimowych
+Założenie letnich
+Rotacja opon
+Naprawa
+Wyważanie
+Rodzaj opon
+Zimowe
+Letnie
+Całoroczne
+❄️ Zimowe
+☀️ Letnie
+Marka i model opony
+Rozmiar
+Data produkcji (DOT)
+np. Michelin Alpin 6
+np. 205/55 R16
+np. 3824 = 38. tydzień 2024
+np. wulkanizator, gdzie są przechowywane
+l / 100 km
+Razem za paliwo
+Razem zatankowano
+Koszt na km
+Dla dokładnego spalania: tankuj zawsze do pełna i wpisuj przebieg.
+Tankowania
+Brak tankowań. Naciśnij +, aby dodać.
+Litry *
+Litry
+Razem zapłacono
+🔧 Serwis
+📅 Podsumowanie roczne
+Podsumowanie roczne
+Przejechano
+Zatankowane paliwo
+Inne (rej., ubezp., …)
+Razem
+Średnio miesięcznie
+Koszt na km
+Koszty
+Wszystko
+Inne koszty
++ Dodaj
+Parking, mycie, opłaty drogowe, mandaty…
+Dokumenty i zdjęcia
+Zrób zdjęcie dowodu rejestracyjnego, polisy, rachunków z warsztatu…
+Dane pojazdu
+Edytuj pojazd
+🖨️ Drukuj / PDF
+Utwórz przejrzysty raport ze wszystkimi danymi auta: serwisy, opony, paliwo, przypomnienia, koszty i rachunki. Wydrukuj go lub zapisz jako PDF.
+Drukuj / zapisz PDF
+⚙️ Otwórz
+Język, waluta, powiadomienia i kopia zapasowa.
+⚙️ Ustawienia
+Język
+Waluta
+Powiadomienia
+Przypomnienia w telefonie (rejestracja, ubezpieczenie, serwis)
+Powiadomienia przychodzą miesiąc, 7 dni i 1 dzień przed terminem oraz w sam dzień, o 9:00.
+Kopia zapasowa
+Dane są tylko na tym urządzeniu. Co jakiś czas zapisz kopię, aby ich nie stracić lub przenieść na inny telefon.
+Zapisz kopię
+Wczytaj kopię
+Wersja
+Wersja bezpłatna
+PRO wkrótce
+Usuń
+Rodzaj
+Parking
+Mycie
+Opłata drogowa
+Mandat
+Wyposażenie
+Kwota *
+Kwota
+Co dodajesz?
+⛽ Tankowanie
+🛞 Opony (zakup / wymiana)
+⏰ Przypomnienie (rejestracja, ubezpieczenie…)
+💶 Inny koszt
+📄 Dokument / zdjęcie
+Nowy dokument / zdjęcie
+Dowód rejestracyjny
+Polisa ubezpieczeniowa
+Rachunek
+Protokół przeglądu
+Zdjęcie auta
+Tytuł
+Zdjęcie *
+Zdjęcie
+np. Rachunek – mały serwis 2026
+Drukuj raport
+Wybierz, co ma się znaleźć w raporcie.
+Przypomnienia (rejestracja, ubezpieczenie…)
+Podsumowanie kosztów
+Zdjęcia rachunków i dokumentów
+Okres
+Wszystkie lata
+W telefonie wybierz „Zapisz jako PDF” w oknie drukowania, jeśli chcesz plik.
+Drukuj
+OK
+CAR SERVICE BOOK · KSIĄŻKA SERWISOWA
+Pozycja
+Wartość
+Marka i model
+Następny serwis:
+Km
+Co
+Rejestracja, ubezpieczenie i inne terminy
+Ważne do
+Status
+Zapłacono
+Razem zatankowano:
+· Zapłacono:
+· Średnie spalanie:
+Cena/l
+Kategoria
+RAZEM
+Rok
+Przejechane km
+Rachunki i dokumenty
+Czy na pewno chcesz usunąć?
+Wybierz zdjęcie.
+Usunąć dokument?
+To zastąpi wszystkie obecne dane danymi z kopii. Kontynuować?
+Kopia wczytana.
+To nie jest prawidłowy plik kopii.
+Usuń zdjęcie
+🧾 rachunek
+Wybierz pojazd
+Usuń ten rachunek
+🔧 Serwis spóźniony
+🔧 Serwis wkrótce
+Zamknij
+Car Service Book - kopia
+Zapisz kopię (np. na Dysku Google lub wyślij do siebie)
+Przetwarzanie…
+Zdjęcie twojego auta
+Sfotografuj całe auto z boku lub pod kątem. Aplikacja sama usunie tło, wyostrzy zdjęcie i ustawi auto na środku.
+📷 Dodaj zdjęcie swojego auta
+za $1 d
+wygasło $1 d temu
+wygasa dziś
+Koszty $1 ›
+razem $1
+$1 tankowań
+$1 / km, $2 km
+$1 / km
+jeszcze $1 km (przy $2 km)
+przekroczono o $1 km
+najpóźniej $1
+założone $1 przy $2 km
+założone $1
+od tego czasu $1 km
+Ostatni zakup: $1
+Raport z dnia $1
+Okres: $1
+do $1 pojazdów
+Wersja bezpłatna przechowuje do $1 pojazdów. Wersja Pro (wkrótce) pozwoli na nieograniczoną liczbę pojazdów dla rodziny lub firmy.
+Nowy
+Edytuj
+serwis
+przypomnienie
+tankowanie
+opony
+koszt
+wygasa za miesiąc
+wygasa za 7 dni
+wygasa jutro
+wygasa dziś
+🔧 Serwis za miesiąc
+🔧 Serwis za 7 dni
+🔧 Serwis jutro
+🔧 Serwis dziś
+serwis za miesiąc
+serwis za 7 dni
+serwis jutro
+serwis dziś
+Drukowanie nie powiodło się
+Kopia nie została zapisana

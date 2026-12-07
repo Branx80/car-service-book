@@ -1,0 +1,304 @@
+sq|Shqip|sq-AL
++ Shto automjet të ri
+Mirë se vini në Car Service Book
+Këtu ruan gjithçka për makinën tënde: servise, kilometrazhin, shpenzimet, regjistrimin, sigurimin dhe dokumentet. Të dhënat mbeten vetëm në këtë pajisje.
+Shto automjetin tënd
+Garazhi
+Servise
+Kujtesa
+Goma
+Karburant
+Më shumë
+Cilësimet
+Shto
+Automjet i ri
+Marka *
+Modeli *
+Marka
+Modeli
+Hatchback
+Sedan
+Karavan
+SUV
+Minivan
+Kupe
+Furgon
+Pikap
+Ngjyra e makinës
+Viti
+Benzinë
+Naftë
+Gaz (LPG)
+Metan (CNG)
+Hibrid
+Elektrik
+Targa
+Kilometrazhi aktual
+Numri i shasisë (VIN)
+Motori
+Emri i ngjyrës (nga leja e qarkullimit)
+Ngjyra
+Data e blerjes
+Anulo
+Ruaj
+Zgjidh ose shkruaj markën
+Zgjidh ose shkruaj modelin
+E bardhë
+Argjendi
+Gri
+E zezë
+Blu
+Blu e çelët
+E kuqe
+Bordo
+Jeshile
+E verdhë
+Portokalli
+Kafe
+p.sh. 1.6 TDI, 77 kW
+Garazhi im
+Shto automjet
+Shto më shumë automjete
+Ndrysho
+Kilometrazhi
+Konsumi mesatar
+për 100 km
+Numri i serviseve
+Kujdes
+Asgjë nuk skadon së shpejti. 👍
+Shto datat e regjistrimit dhe sigurimit te „Kujtesa”.
+Këshillë: kur shton një servis, plotëso „Servisi tjetër në km” dhe aplikacioni do të të kujtojë.
+Servisi i fundit
+Ende pa servise.
+Historiku i serviseve
+Asnjë servis. Shtyp + për të shtuar të parin.
+Lloji i servisit
+Servis i vogël (vaj dhe filtra)
+Servis i madh (rripi i distribucionit)
+Frenat
+Bateria
+Kondicioneri
+Pezullimi
+Friksioni
+Elektrika
+Karroceria / bojatisja
+Tjetër
+Data *
+Data
+Kilometrazhi *
+Çmimi
+Servisi / mekaniku
+Çfarë u bë
+p.sh. vaj 5W-30, filtër vaji, ajri, kabine
+Servisi tjetër në km
+p.sh. aktual + 15.000 km
+Servisi tjetër jo më vonë se
+Aplikacioni do të të kujtojë kur afrohen km ose data
+Fatura (foto)
+Fotografo faturën
+🔧 Servisi tjetër
+së shpejti
+me vonesë
+në rregull
+Shto regjistrimin, sigurimin, kolaudimin… Shtyp +.
+Jeshile: mbi 30 ditë · E verdhë: deri në 30 ditë · E kuqe: ka skaduar.
+Çfarë skadon
+Regjistrimi
+Sigurimi i detyrueshëm
+Sigurimi kasko
+Kolaudimi teknik
+Servisi
+Ndërrimi i gomave (dimërore/verore)
+Fikësi i zjarrit
+Kutia e ndihmës së parë
+Vinjeta / pagesa rrugore
+Data e skadimit *
+E paguar (çmimi)
+Llogaritet te shpenzimet
+Data e pagesës
+Shënim
+Fatura / polica (foto)
+p.sh. siguruesi, nr. i policës…
+Aktualisht në makinë
+Shëno kur ndërron gomat (dimërore/verore) dhe aplikacioni mban mend çfarë është në makinë.
+Historiku i gomave
+Asnjë regjistrim. Shtyp + për blerje ose ndërrim.
+Blerje gomash të reja
+Montim dimërore
+Montim verore
+Rrotullim gomash
+Riparim / arnim
+Balancim
+Lloji i gomave
+Dimërore
+Verore
+Për të gjitha stinët
+❄️ Dimërore
+☀️ Verore
+Marka dhe modeli i gomës
+Përmasa
+Data e prodhimit (DOT)
+p.sh. Michelin Alpin 6
+p.sh. 205/55 R16
+p.sh. 3824 = java 38 e 2024
+p.sh. gomisti, ku ruhen
+l / 100 km
+Gjithsej për karburant
+Gjithsej i mbushur
+Kosto për km
+Për konsum të saktë: mbush rezervuarin plot çdo herë dhe shëno kilometrazhin.
+Mbushjet
+Asnjë mbushje. Shtyp + për të shtuar.
+Litra *
+Litra
+Gjithsej i paguar
+🔧 Servisi
+📅 Përmbledhje vjetore
+Përmbledhje vjetore
+Përshkuar
+Karburant i mbushur
+Tjetër (regj., sig., …)
+Gjithsej
+Mesatarja mujore
+Kosto për km
+Shpenzimet
+Të gjitha
+Shpenzime të tjera
++ Shto
+Parkim, larje, pagesa rrugore, gjoba…
+Dokumente dhe foto
+Fotografo lejen e qarkullimit, policën, faturat e servisit…
+Të dhënat e automjetit
+Ndrysho automjetin
+🖨️ Printim / PDF
+Krijo një raport të rregullt me të gjitha të dhënat e makinës: servise, goma, karburant, kujtesa, shpenzime dhe fatura. Printoje ose ruaje si PDF.
+Printo / ruaj PDF
+⚙️ Hap
+Gjuha, monedha, njoftimet dhe kopja rezervë.
+⚙️ Cilësimet
+Gjuha
+Monedha
+Njoftimet
+Kujtesa në telefon (regjistrimi, sigurimi, servisi)
+Njoftimet vijnë një muaj, 7 ditë dhe një ditë para skadimit, si dhe në vetë ditën, në orën 9.
+Kopja rezervë
+Të dhënat janë vetëm në këtë pajisje. Ruaj herë pas here një kopje që të mos i humbasësh ose t'i kalosh në një telefon tjetër.
+Ruaj kopjen
+Ngarko kopjen
+Versioni
+Versioni falas
+PRO së shpejti
+Fshi
+Lloji
+Parkim
+Larje
+Pagesë rrugore
+Gjobë
+Pajisje
+Shuma *
+Shuma
+Çfarë po shton?
+⛽ Mbushje karburanti
+🛞 Goma (blerje / ndërrim)
+⏰ Kujtesë (regjistrim, sigurim…)
+💶 Shpenzim tjetër
+📄 Dokument / foto
+Dokument / foto e re
+Leja e qarkullimit
+Polica e sigurimit
+Fatura
+Procesverbali i kolaudimit
+Foto e makinës
+Titulli
+Foto *
+Foto
+p.sh. Fatura – servis i vogël 2026
+Printo raportin
+Zgjidh çfarë hyn në raport.
+Kujtesa (regjistrim, sigurim…)
+Përmbledhje shpenzimesh
+Foto të faturave dhe dokumenteve
+Periudha
+Të gjitha vitet
+Në telefon, zgjidh „Ruaj si PDF” në dritaren e printimit nëse do një skedar.
+Printo
+Në rregull
+CAR SERVICE BOOK · LIBRI I SERVISIT
+Të dhëna
+Vlera
+Marka dhe modeli
+Servisi tjetër:
+Km
+Çfarë
+Regjistrimi, sigurimi dhe afate të tjera
+E vlefshme deri
+Statusi
+E paguar
+Gjithsej i mbushur:
+· E paguar:
+· Konsumi mesatar:
+Çmimi/l
+Kategoria
+GJITHSEJ
+Viti
+Km të përshkuar
+Fatura dhe dokumente
+A je i sigurt që do ta fshish?
+Zgjidh një foto.
+Ta fshij dokumentin?
+Kjo do të zëvendësojë të gjitha të dhënat aktuale me kopjen. Vazhdo?
+Kopja u ngarkua.
+Ky nuk është skedar i vlefshëm kopjeje.
+Hiq foton
+🧾 faturë
+Zgjidh automjetin
+Hiq këtë faturë
+🔧 Servisi është me vonesë
+🔧 Servisi së shpejti
+Mbyll
+Car Service Book - kopje
+Ruaj kopjen (p.sh. në Google Drive ose dërgoja vetes)
+Duke përpunuar…
+Foto e makinës tënde
+Fotografo të gjithë makinën nga ana ose pjerrtas. Aplikacioni heq vetë sfondin, e qartëson foton dhe e vendos makinën në qendër.
+📷 Shto foton e makinës
+pas $1 d
+skadoi para $1 d
+skadon sot
+Shpenzimet $1 ›
+gjithsej $1
+$1 mbushje
+$1 / km, $2 km
+$1 / km
+edhe $1 km (në $2 km)
+tejkaluar me $1 km
+jo më vonë se $1
+montuar $1 në $2 km
+montuar $1
+përshkuar që atëherë $1 km
+Blerja e fundit: $1
+Raport më $1
+Periudha: $1
+deri në $1 automjete
+Versioni falas ruan deri në $1 automjete. Versioni Pro (së shpejti) lejon automjete pa kufi për familjen ose biznesin.
+E re
+Ndrysho
+servis
+kujtesë
+mbushje karburanti
+goma
+shpenzim
+skadon pas një muaji
+skadon pas 7 ditësh
+skadon nesër
+skadon sot
+🔧 Servis pas një muaji
+🔧 Servis pas 7 ditësh
+🔧 Servis nesër
+🔧 Servis sot
+servisi pas një muaji
+servisi pas 7 ditësh
+servisi nesër
+servisi sot
+Printimi dështoi
+Kopja nuk u ruajt

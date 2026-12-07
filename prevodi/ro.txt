@@ -1,0 +1,304 @@
+ro|Română|ro-RO
++ Adaugă vehicul nou
+Bun venit în Car Service Book
+Aici păstrezi tot despre mașina ta: revizii, kilometraj, costuri, înmatriculare, asigurare și documente. Datele rămân doar pe acest dispozitiv.
+Adaugă vehiculul tău
+Garaj
+Revizii
+Mementouri
+Anvelope
+Combustibil
+Mai mult
+Setări
+Adaugă
+Vehicul nou
+Marcă *
+Model *
+Marcă
+Model
+Hatchback
+Sedan
+Break
+SUV
+Monovolum
+Coupé
+Dubă
+Pick-up
+Culoarea mașinii
+An fabricație
+Benzină
+Motorină
+GPL
+GNC
+Hibrid
+Electric
+Număr de înmatriculare
+Kilometraj actual
+Serie șasiu (VIN)
+Motor
+Denumirea culorii (din talon)
+Culoare
+Data cumpărării
+Anulează
+Salvează
+Alege sau scrie marca
+Alege sau scrie modelul
+Alb
+Argintiu
+Gri
+Negru
+Albastru
+Bleu
+Roșu
+Bordo
+Verde
+Galben
+Portocaliu
+Maro
+ex. 1.6 TDI, 77 kW
+Garajul meu
+Adaugă vehicul
+Adaugă mai multe vehicule
+Editează
+Kilometraj
+Consum mediu
+la 100 km
+Număr de revizii
+Atenție
+Nimic nu expiră curând. 👍
+Adaugă datele de înmatriculare și asigurare în „Mementouri”.
+Sfat: când adaugi o revizie, completează „Următoarea revizie la km” și aplicația îți va aminti.
+Ultima revizie
+Încă nu există revizii.
+Istoric revizii
+Nicio revizie. Apasă + pentru prima.
+Tip revizie
+Revizie mică (ulei și filtre)
+Revizie mare (curea de distribuție)
+Frâne
+Baterie
+Aer condiționat
+Suspensie
+Ambreiaj
+Instalație electrică
+Caroserie / vopsea
+Altele
+Data *
+Data
+Kilometraj *
+Preț
+Service / mecanic
+Ce s-a făcut
+ex. ulei 5W-30, filtru de ulei, aer, habitaclu
+Următoarea revizie la km
+ex. actual + 15.000 km
+Următoarea revizie cel târziu
+Aplicația te anunță când se apropie km sau data
+Bon (foto)
+Fotografiază bonul
+🔧 Următoarea revizie
+curând
+întârziată
+în regulă
+Adaugă înmatricularea, asigurarea, ITP-ul… Apasă +.
+Verde: peste 30 de zile · Galben: până la 30 de zile · Roșu: expirat.
+Ce expiră
+Înmatriculare / impozit
+RCA
+CASCO
+ITP
+Revizie
+Schimbare anvelope (iarnă/vară)
+Extinctor
+Trusă de prim ajutor
+Rovinietă / taxă de drum
+Data expirării *
+Plătit (preț)
+Se adaugă la costuri
+Data plății
+Notă
+Bon / poliță (foto)
+ex. asigurător, nr. poliță…
+Acum pe mașină
+Notează când schimbi anvelopele (iarnă/vară) și aplicația ține minte ce e pe mașină.
+Istoric anvelope
+Nicio înregistrare. Apasă + pentru o achiziție sau schimbare.
+Cumpărare anvelope noi
+Montare anvelope de iarnă
+Montare anvelope de vară
+Rotirea anvelopelor
+Reparație / petic
+Echilibrare
+Tip anvelope
+Iarnă
+Vară
+All-season
+❄️ Iarnă
+☀️ Vară
+Marca și modelul anvelopei
+Dimensiune
+Data fabricației (DOT)
+ex. Michelin Alpin 6
+ex. 205/55 R16
+ex. 3824 = săptămâna 38 din 2024
+ex. vulcanizare, unde sunt depozitate
+l / 100 km
+Total combustibil
+Total alimentat
+Cost pe km
+Pentru un consum exact: fă plinul de fiecare dată și notează kilometrajul.
+Alimentări
+Nicio alimentare. Apasă + pentru a adăuga.
+Litri *
+Litri
+Total plătit
+🔧 Revizie
+📅 Rezumat anual
+Rezumat anual
+Parcurs
+Combustibil alimentat
+Altele (înm., asig., …)
+Total
+Medie lunară
+Cost pe km
+Costuri
+Tot
+Alte costuri
++ Adaugă
+Parcare, spălătorie, taxe de drum, amenzi…
+Documente și fotografii
+Fotografiază talonul, polița, bonurile de la service…
+Datele vehiculului
+Editează vehiculul
+🖨️ Tipărire / PDF
+Creează un raport clar cu toate datele mașinii: revizii, anvelope, combustibil, mementouri, costuri și bonuri. Tipărește-l sau salvează-l ca PDF.
+Tipărește / salvează PDF
+⚙️ Deschide
+Limbă, monedă, notificări și copie de rezervă.
+⚙️ Setări
+Limbă
+Monedă
+Notificări
+Mementouri pe telefon (înmatriculare, asigurare, revizie)
+Notificările vin cu o lună, 7 zile și o zi înainte, și în ziua respectivă, la ora 9.
+Copie de rezervă
+Datele sunt doar pe acest dispozitiv. Salvează din când în când o copie ca să nu le pierzi sau ca să le muți pe alt telefon.
+Salvează copia
+Încarcă copia
+Versiune
+Versiune gratuită
+PRO în curând
+Șterge
+Tip
+Parcare
+Spălătorie
+Taxă de drum
+Amendă
+Echipament
+Sumă *
+Sumă
+Ce adaugi?
+⛽ Alimentare
+🛞 Anvelope (cumpărare / schimbare)
+⏰ Memento (înmatriculare, asigurare…)
+💶 Alt cost
+📄 Document / fotografie
+Document / fotografie nouă
+Certificat de înmatriculare
+Poliță de asigurare
+Bon
+Raport ITP
+Fotografia mașinii
+Titlu
+Fotografie *
+Fotografie
+ex. Bon – revizie mică 2026
+Tipărește raportul
+Alege ce intră în raport.
+Mementouri (înmatriculare, asigurare…)
+Rezumatul costurilor
+Fotografii ale bonurilor și documentelor
+Perioadă
+Toți anii
+Pe telefon, alege „Salvează ca PDF” în fereastra de tipărire dacă vrei un fișier.
+Tipărește
+OK
+CAR SERVICE BOOK · CARTE DE SERVICE
+Informație
+Valoare
+Marcă și model
+Următoarea revizie:
+Km
+Ce
+Înmatriculare, asigurare și alte termene
+Valabil până la
+Stare
+Plătit
+Total alimentat:
+· Plătit:
+· Consum mediu:
+Preț/l
+Categorie
+TOTAL
+An
+Km parcurși
+Bonuri și documente
+Sigur vrei să ștergi?
+Alege o fotografie.
+Ștergi documentul?
+Aceasta va înlocui toate datele actuale cu copia. Continui?
+Copia a fost încărcată.
+Acesta nu este un fișier de copie valid.
+Elimină fotografia
+🧾 bon
+Alege vehiculul
+Elimină acest bon
+🔧 Revizie întârziată
+🔧 Revizie în curând
+Închide
+Car Service Book - copie
+Salvează copia (ex. pe Google Drive sau trimite-ți-o)
+Se procesează…
+Fotografia mașinii tale
+Fotografiază toată mașina din lateral sau din unghi. Aplicația elimină fundalul, clarifică poza și centrează mașina.
+📷 Adaugă o fotografie a mașinii
+peste $1 z
+expirat acum $1 z
+expiră azi
+Costuri $1 ›
+total $1
+$1 alimentări
+$1 / km, $2 km
+$1 / km
+încă $1 km (la $2 km)
+depășit cu $1 km
+cel târziu $1
+montate pe $1 la $2 km
+montate pe $1
+parcurși de atunci $1 km
+Ultima cumpărare: $1
+Raport din $1
+Perioadă: $1
+până la $1 vehicule
+Versiunea gratuită păstrează până la $1 vehicule. Versiunea Pro (în curând) permite vehicule nelimitate pentru familie sau firmă.
+Nou
+Editează
+revizie
+memento
+alimentare
+anvelope
+cost
+expiră peste o lună
+expiră peste 7 zile
+expiră mâine
+expiră azi
+🔧 Revizie peste o lună
+🔧 Revizie peste 7 zile
+🔧 Revizie mâine
+🔧 Revizie azi
+revizie peste o lună
+revizie peste 7 zile
+revizie mâine
+revizie azi
+Tipărirea a eșuat
+Copia nu a fost salvată

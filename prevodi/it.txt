@@ -1,0 +1,304 @@
+it|Italiano|it-IT
++ Aggiungi nuovo veicolo
+Benvenuto in Car Service Book
+Qui conservi tutto sulla tua auto: tagliandi, chilometraggio, spese, immatricolazione, assicurazione e documenti. I dati restano solo su questo dispositivo.
+Aggiungi il tuo veicolo
+Garage
+Tagliandi
+Promemoria
+Pneumatici
+Carburante
+Altro
+Impostazioni
+Aggiungi
+Nuovo veicolo
+Marca *
+Modello *
+Marca
+Modello
+Hatchback
+Berlina
+Station wagon
+SUV
+Monovolume
+Coupé
+Furgone
+Pick-up
+Colore dell'auto
+Anno
+Benzina
+Diesel
+GPL
+Metano (CNG)
+Ibrida
+Elettrica
+Targa
+Chilometraggio attuale
+Numero di telaio (VIN)
+Motore
+Nome del colore (dal libretto)
+Colore
+Data di acquisto
+Annulla
+Salva
+Scegli o scrivi la marca
+Scegli o scrivi il modello
+Bianco
+Argento
+Grigio
+Nero
+Blu
+Azzurro
+Rosso
+Bordeaux
+Verde
+Giallo
+Arancione
+Marrone
+es. 1.6 TDI, 77 kW
+Il mio garage
+Aggiungi veicolo
+Aggiungi altri veicoli
+Modifica
+Chilometraggio
+Consumo medio
+ogni 100 km
+Tagliandi
+Attenzione
+Nulla in scadenza a breve. 👍
+Aggiungi le date di immatricolazione e assicurazione in «Promemoria».
+Consiglio: quando aggiungi un tagliando, compila «Prossimo tagliando a km» e l'app te lo ricorderà.
+Ultimo tagliando
+Ancora nessun tagliando.
+Storico tagliandi
+Nessun tagliando. Tocca + per aggiungere il primo.
+Tipo di intervento
+Tagliando piccolo (olio e filtri)
+Tagliando grande (cinghia di distribuzione)
+Freni
+Batteria
+Climatizzatore
+Sospensioni
+Frizione
+Impianto elettrico
+Carrozzeria / verniciatura
+Altro
+Data *
+Data
+Chilometraggio *
+Prezzo
+Officina / meccanico
+Lavori eseguiti
+es. olio 5W-30, filtro olio, aria, abitacolo
+Prossimo tagliando a km
+es. attuale + 15.000 km
+Prossimo tagliando entro
+L'app ti avviserà quando si avvicinano i km o la data
+Ricevuta (foto)
+Fotografa la ricevuta
+🔧 Prossimo tagliando
+presto
+in ritardo
+ok
+Aggiungi immatricolazione, assicurazione, revisione… Tocca +.
+Verde: più di 30 giorni · Giallo: fino a 30 giorni · Rosso: scaduto.
+Cosa scade
+Immatricolazione / bollo
+Assicurazione RC
+Assicurazione kasko
+Revisione
+Tagliando
+Cambio gomme (invernali/estive)
+Estintore
+Kit di pronto soccorso
+Vignetta / pedaggio
+Data di scadenza *
+Pagato (prezzo)
+Conta nelle spese
+Data di pagamento
+Nota
+Ricevuta / polizza (foto)
+es. assicurazione, n. polizza…
+Attualmente sull'auto
+Segna quando cambi gomme (invernali/estive) e l'app ricorderà cosa è montato.
+Storico pneumatici
+Nessuna voce. Tocca + per un acquisto o un cambio.
+Acquisto pneumatici nuovi
+Montaggio invernali
+Montaggio estivi
+Rotazione pneumatici
+Riparazione
+Equilibratura
+Tipo di pneumatici
+Invernali
+Estivi
+Quattro stagioni
+❄️ Invernali
+☀️ Estivi
+Marca e modello del pneumatico
+Misura
+Data di produzione (DOT)
+es. Michelin Alpin 6
+es. 205/55 R16
+es. 3824 = settimana 38 del 2024
+es. gommista, dove sono depositati
+l / 100 km
+Totale carburante
+Totale rifornito
+Costo al km
+Per un consumo preciso: fai sempre il pieno e inserisci il chilometraggio.
+Rifornimenti
+Nessun rifornimento. Tocca + per aggiungere.
+Litri *
+Litri
+Totale pagato
+🔧 Tagliando
+📅 Riepilogo annuale
+Riepilogo annuale
+Percorsi
+Carburante rifornito
+Altro (bollo, assic., …)
+Totale
+Media mensile
+Costo al km
+Spese
+Tutto
+Altre spese
++ Aggiungi
+Parcheggio, lavaggio, pedaggi, multe…
+Documenti e foto
+Fotografa libretto, polizza, ricevute dell'officina…
+Dati del veicolo
+Modifica veicolo
+🖨️ Stampa / PDF
+Crea un report ordinato con tutti i dati dell'auto: tagliandi, pneumatici, carburante, promemoria, spese e ricevute. Stampalo o salvalo in PDF.
+Stampa / salva PDF
+⚙️ Apri
+Lingua, valuta, notifiche e backup.
+⚙️ Impostazioni
+Lingua
+Valuta
+Notifiche
+Promemoria sul telefono (immatricolazione, assicurazione, tagliando)
+I promemoria arrivano un mese, 7 giorni e 1 giorno prima della scadenza e il giorno stesso, alle 9.
+Backup
+I dati sono solo su questo dispositivo. Fai un backup ogni tanto per non perderli o per spostarli su un altro telefono.
+Salva backup
+Ripristina backup
+Versione
+Versione gratuita
+PRO in arrivo
+Elimina
+Tipo
+Parcheggio
+Lavaggio
+Pedaggio
+Multa
+Accessori
+Importo *
+Importo
+Cosa vuoi aggiungere?
+⛽ Rifornimento
+🛞 Pneumatici (acquisto / cambio)
+⏰ Promemoria (immatricolazione, assicurazione…)
+💶 Altra spesa
+📄 Documento / foto
+Nuovo documento / foto
+Libretto di circolazione
+Polizza assicurativa
+Ricevuta
+Verbale di revisione
+Foto dell'auto
+Titolo
+Foto *
+Foto
+es. Ricevuta – tagliando 2026
+Stampa report
+Scegli cosa includere nel report.
+Promemoria (immatricolazione, assicurazione…)
+Riepilogo spese
+Foto di ricevute e documenti
+Periodo
+Tutti gli anni
+Sul telefono, nella finestra di stampa scegli «Salva come PDF» se vuoi un file.
+Stampa
+OK
+CAR SERVICE BOOK · LIBRETTO TAGLIANDI
+Dato
+Valore
+Marca e modello
+Prossimo tagliando:
+Km
+Cosa
+Immatricolazione, assicurazione e altre scadenze
+Valido fino al
+Stato
+Pagato
+Totale rifornito:
+· Pagato:
+· Consumo medio:
+Prezzo/l
+Categoria
+TOTALE
+Anno
+Km percorsi
+Ricevute e documenti
+Vuoi davvero eliminare?
+Scegli una foto.
+Eliminare il documento?
+Tutti i dati attuali verranno sostituiti dal backup. Continuare?
+Backup ripristinato.
+Questo non è un file di backup valido.
+Rimuovi foto
+🧾 ricevuta
+Scegli veicolo
+Rimuovi questa ricevuta
+🔧 Tagliando in ritardo
+🔧 Tagliando a breve
+Chiudi
+Car Service Book - backup
+Salva il backup (es. su Google Drive o invialo a te stesso)
+Elaborazione…
+Foto della tua auto
+Fotografa l'auto intera di lato o di tre quarti. L'app rimuove lo sfondo, rende la foto più nitida e centra l'auto.
+📷 Aggiungi una foto della tua auto
+tra $1 g
+scaduto da $1 g
+scade oggi
+Spese $1 ›
+totale $1
+$1 rifornimenti
+$1 / km, $2 km
+$1 / km
+ancora $1 km (a $2 km)
+superato di $1 km
+entro il $1
+montati il $1 a $2 km
+montati il $1
+$1 km percorsi da allora
+Ultimo acquisto: $1
+Report del $1
+Periodo: $1
+fino a $1 veicoli
+La versione gratuita salva fino a $1 veicoli. La versione Pro (in arrivo) consente veicoli illimitati per famiglia o azienda.
+Nuovo
+Modifica
+tagliando
+promemoria
+rifornimento
+pneumatici
+spesa
+scade tra un mese
+scade tra 7 giorni
+scade domani
+scade oggi
+🔧 Tagliando tra un mese
+🔧 Tagliando tra 7 giorni
+🔧 Tagliando domani
+🔧 Tagliando oggi
+tagliando tra un mese
+tagliando tra 7 giorni
+tagliando domani
+tagliando oggi
+Stampa non riuscita
+Backup non salvato

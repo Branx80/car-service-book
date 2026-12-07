@@ -1,0 +1,304 @@
+lv|Latviešu|lv-LV
++ Pievienot jaunu transportlīdzekli
+Laipni lūdzam Car Service Book
+Glabā šeit visu par savu auto: apkopes, nobraukumu, izmaksas, reģistrāciju, apdrošināšanu un dokumentus. Dati paliek tikai šajā ierīcē.
+Pievieno savu transportlīdzekli
+Garāža
+Apkopes
+Atgādinājumi
+Riepas
+Degviela
+Vairāk
+Iestatījumi
+Pievienot
+Jauns transportlīdzeklis
+Marka *
+Modelis *
+Marka
+Modelis
+Hečbeks
+Sedans
+Universālis
+Apvidus auto (SUV)
+Minivens
+Kupeja
+Furgons
+Pikaps
+Auto krāsa
+Gads
+Benzīns
+Dīzelis
+Sašķidrinātā gāze (LPG)
+Saspiestā gāze (CNG)
+Hibrīds
+Elektriskais
+Numura zīme
+Pašreizējais nobraukums
+VIN numurs
+Dzinējs
+Krāsas nosaukums (no reģistrācijas apliecības)
+Krāsa
+Pirkuma datums
+Atcelt
+Saglabāt
+Izvēlies vai ieraksti marku
+Izvēlies vai ieraksti modeli
+Balta
+Sudraba
+Pelēka
+Melna
+Zila
+Gaiši zila
+Sarkana
+Bordo
+Zaļa
+Dzeltena
+Oranža
+Brūna
+piem. 1.6 TDI, 77 kW
+Mana garāža
+Pievienot transportlīdzekli
+Pievienot vēl transportlīdzekļus
+Rediģēt
+Nobraukums
+Vidējais patēriņš
+uz 100 km
+Apkopes
+Uzmanību
+Nekas drīzumā nebeidzas. 👍
+Pievieno reģistrācijas un apdrošināšanas datumus sadaļā “Atgādinājumi”.
+Padoms: pievienojot apkopi, aizpildi “Nākamā apkope pie km”, un lietotne tev atgādinās.
+Pēdējā apkope
+Apkopju vēl nav.
+Apkopju vēsture
+Apkopju nav. Pieskaries +, lai pievienotu pirmo.
+Apkopes veids
+Mazā apkope (eļļa un filtri)
+Lielā apkope (zobsiksna)
+Bremzes
+Akumulators
+Kondicionieris
+Balstiekārta
+Sajūgs
+Elektrība
+Virsbūve / krāsa
+Cits
+Datums *
+Datums
+Nobraukums *
+Cena
+Serviss / mehāniķis
+Kas tika darīts
+piem. eļļa 5W-30, eļļas, gaisa un salona filtrs
+Nākamā apkope pie km
+piem. pašreizējais + 15 000 km
+Nākamā apkope ne vēlāk kā
+Lietotne atgādinās, kad km vai datums tuvosies
+Čeks (foto)
+Nofotografē čeku
+🔧 Nākamā apkope
+drīz
+nokavēta
+Labi
+Pievieno reģistrāciju, apdrošināšanu, tehnisko apskati… Pieskaries +.
+Zaļš: vairāk nekā 30 dienas · Dzeltens: līdz 30 dienām · Sarkans: beidzies.
+Kas beidzas
+Reģistrācija
+OCTA
+KASKO
+Tehniskā apskate
+Apkope
+Riepu maiņa (ziema/vasara)
+Ugunsdzēšamais aparāts
+Aptieciņa
+Vinjete / ceļu nodeva
+Beigu datums *
+Samaksāts (cena)
+Ieskaitīts izmaksās
+Maksājuma datums
+Piezīme
+Čeks / polise (foto)
+piem. apdrošinātājs, polises nr…
+Pašlaik uz auto
+Atzīmē, kad maini riepas (ziema/vasara), un lietotne atcerēsies, kas ir uz auto.
+Riepu vēsture
+Ierakstu nav. Pieskaries +, lai atzīmētu pirkumu vai maiņu.
+Nopirktas jaunas riepas
+Uzliktas ziemas riepas
+Uzliktas vasaras riepas
+Riepu rotācija
+Remonts / lāpīšana
+Balansēšana
+Riepu veids
+Ziema
+Vasara
+Vissezonas
+❄️ Ziema
+☀️ Vasara
+Riepu marka un modelis
+Izmērs
+Ražošanas datums (DOT)
+piem. Michelin Alpin 6
+piem. 205/55 R16
+piem. 3824 = 2024. gada 38. nedēļa
+piem. riepu serviss, kur tās glabājas
+l / 100 km
+Kopējās degvielas izmaksas
+Kopā uzpildīts
+Izmaksas uz km
+Precīzam patēriņam: katru reizi uzpildi pilnu bāku un ievadi nobraukumu.
+Uzpildes
+Uzpilžu nav. Pieskaries +, lai pievienotu.
+Litri *
+Litri
+Kopā samaksāts
+🔧 Apkope
+📅 Gada pārskats
+Gada pārskats
+Nobraukts
+Uzpildītā degviela
+Cits (reģ., apdrošināšana, …)
+Kopā
+Mēneša vidējais
+Izmaksas uz km
+Izmaksas
+Visi
+Citas izmaksas
++ Pievienot
+Stāvvieta, auto mazgāšana, ceļu nodevas, sodi…
+Dokumenti un foto
+Nofotografē reģistrācijas apliecību, polisi, apkopju čekus…
+Transportlīdzekļa dati
+Rediģēt transportlīdzekli
+🖨️ Drukāt / PDF
+Izveido glītu atskaiti ar visiem auto datiem: apkopes, riepas, degviela, atgādinājumi, izmaksas un čeki. Izdrukā vai saglabā kā PDF.
+Drukāt / saglabāt PDF
+⚙️ Atvērt
+Valoda, valūta, paziņojumi un rezerves kopija.
+⚙️ Iestatījumi
+Valoda
+Valūta
+Paziņojumi
+Atgādinājumi tālrunī (reģistrācija, apdrošināšana, apkope)
+Atgādinājumi pienāk mēnesi, 7 dienas un 1 dienu iepriekš, kā arī pašā dienā plkst. 9.
+Rezerves kopija
+Tavi dati ir tikai šajā ierīcē. Laiku pa laikam saglabā rezerves kopiju, lai tos nepazaudētu vai pārvietotu uz citu tālruni.
+Saglabāt rezerves kopiju
+Atjaunot rezerves kopiju
+Versija
+Bezmaksas versija
+PRO drīzumā
+Dzēst
+Veids
+Stāvvieta
+Auto mazgāšana
+Ceļu nodeva
+Sods
+Aprīkojums
+Summa *
+Summa
+Ko tu pievieno?
+⛽ Uzpilde
+🛞 Riepas (pirkums / maiņa)
+⏰ Atgādinājums (reģistrācija, apdrošināšana…)
+💶 Citas izmaksas
+📄 Dokuments / foto
+Jauns dokuments / foto
+Reģistrācijas apliecība
+Apdrošināšanas polise
+Čeks
+Tehniskās apskates protokols
+Auto foto
+Nosaukums
+Foto *
+Foto
+piem. Čeks – mazā apkope 2026
+Drukāt atskaiti
+Izvēlies, kas būs atskaitē.
+Atgādinājumi (reģistrācija, apdrošināšana…)
+Izmaksu pārskats
+Čeku un dokumentu foto
+Periods
+Visi gadi
+Tālrunī drukāšanas logā izvēlies “Saglabāt kā PDF”, ja vēlies failu.
+Drukāt
+Labi
+AUTO SERVISA GRĀMATIŅA
+Pozīcija
+Vērtība
+Marka un modelis
+Nākamā apkope:
+Km
+Kas
+Reģistrācija, apdrošināšana un citi termiņi
+Derīgs līdz
+Statuss
+Samaksāts
+Kopā uzpildīts:
+· Samaksāts:
+· Vidējais patēriņš:
+Cena/l
+Kategorija
+KOPĀ
+Gads
+Nobraukti km
+Čeki un dokumenti
+Vai tiešām vēlies to dzēst?
+Izvēlies foto.
+Dzēst dokumentu?
+Tas aizstās visus pašreizējos datus ar rezerves kopiju. Turpināt?
+Rezerves kopija atjaunota.
+Šis nav derīgs rezerves kopijas fails.
+Noņemt foto
+🧾 čeks
+Izvēlies transportlīdzekli
+Noņemt šo čeku
+🔧 Apkope nokavēta
+🔧 Apkope drīz
+Aizvērt
+Car Service Book - rezerves kopija
+Saglabāt rezerves kopiju (piem. Google Drive vai nosūtīt sev)
+Apstrādā…
+Tava auto foto
+Nofotografē visu auto no sāniem vai slīpi. Lietotne noņem fonu, uzlabo asumu un novieto auto centrā.
+📷 Pievieno sava auto foto
+pēc $1 d
+beidzās pirms $1 d
+beidzas šodien
+Izmaksas $1 ›
+kopā $1
+$1 uzpildes
+$1 / km, $2 km
+$1 / km
+vēl $1 km (pie $2 km)
+nokavēta par $1 km
+ne vēlāk kā $1
+uzliktas $1 pie $2 km
+uzliktas $1
+kopš tā laika nobraukti $1 km
+Pēdējais pirkums: $1
+Atskaite no $1
+Periods: $1
+līdz $1 transportlīdzekļiem
+Bezmaksas versija glabā līdz $1 transportlīdzekļiem. Pro versija (drīzumā) ļauj neierobežotu skaitu ģimenei vai uzņēmumam.
+Jauns
+Rediģēt
+apkope
+atgādinājums
+uzpilde
+riepas
+izmaksas
+beidzas pēc mēneša
+beidzas pēc 7 dienām
+beidzas rīt
+beidzas šodien
+🔧 Apkope pēc mēneša
+🔧 Apkope pēc 7 dienām
+🔧 Apkope rīt
+🔧 Apkope šodien
+apkope pēc mēneša
+apkope pēc 7 dienām
+apkope rīt
+apkope šodien
+Drukāšana neizdevās
+Rezerves kopija netika saglabāta

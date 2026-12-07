@@ -1,0 +1,304 @@
+pt|Português|pt-PT
++ Adicionar novo veículo
+Bem-vindo ao Car Service Book
+Guarde aqui tudo sobre o seu carro: revisões, quilometragem, despesas, matrícula, seguro e documentos. Os dados ficam apenas neste dispositivo.
+Adicionar o seu veículo
+Garagem
+Revisões
+Lembretes
+Pneus
+Combustível
+Mais
+Definições
+Adicionar
+Novo veículo
+Marca *
+Modelo *
+Marca
+Modelo
+Hatchback
+Sedan
+Carrinha
+SUV
+Monovolume
+Coupé
+Furgão
+Pick-up
+Cor do carro
+Ano
+Gasolina
+Gasóleo
+GPL
+GNC
+Híbrido
+Elétrico
+Matrícula
+Quilometragem atual
+Número do quadro (VIN)
+Motor
+Nome da cor (documento único)
+Cor
+Data de compra
+Cancelar
+Guardar
+Escolha ou escreva a marca
+Escolha ou escreva o modelo
+Branco
+Prateado
+Cinzento
+Preto
+Azul
+Azul claro
+Vermelho
+Bordô
+Verde
+Amarelo
+Laranja
+Castanho
+ex. 1.6 TDI, 77 kW
+A minha garagem
+Adicionar veículo
+Adicionar mais veículos
+Editar
+Quilometragem
+Consumo médio
+aos 100 km
+Revisões
+Atenção
+Nada expira em breve. 👍
+Adicione as datas da matrícula e do seguro em «Lembretes».
+Dica: ao adicionar uma revisão, preencha «Próxima revisão aos km» e a app vai lembrá-lo.
+Última revisão
+Ainda sem revisões.
+Histórico de revisões
+Sem revisões. Toque em + para adicionar a primeira.
+Tipo de revisão
+Revisão pequena (óleo e filtros)
+Revisão grande (correia de distribuição)
+Travões
+Bateria
+Ar condicionado
+Suspensão
+Embraiagem
+Eletricidade
+Chapa / pintura
+Outro
+Data *
+Data
+Quilometragem *
+Preço
+Oficina / mecânico
+O que foi feito
+ex. óleo 5W-30, filtro de óleo, ar, habitáculo
+Próxima revisão aos km
+ex. atual + 15.000 km
+Próxima revisão o mais tardar
+A app avisa quando se aproximarem os km ou a data
+Fatura (foto)
+Fotografe a fatura
+🔧 Próxima revisão
+em breve
+atrasada
+ok
+Adicione matrícula, seguro, inspeção… Toque em +.
+Verde: mais de 30 dias · Amarelo: até 30 dias · Vermelho: expirado.
+O que expira
+Matrícula / IUC
+Seguro obrigatório
+Seguro contra todos os riscos
+Inspeção periódica
+Revisão
+Troca de pneus (inverno/verão)
+Extintor
+Kit de primeiros socorros
+Vinheta / portagem
+Data de validade *
+Pago (preço)
+Conta nas despesas
+Data de pagamento
+Nota
+Fatura / apólice (foto)
+ex. seguradora, n.º da apólice…
+Atualmente no carro
+Registe quando troca os pneus (inverno/verão) e a app lembra-se do que está montado.
+Histórico de pneus
+Sem registos. Toque em + para uma compra ou troca.
+Compra de pneus novos
+Montagem de inverno
+Montagem de verão
+Rotação de pneus
+Reparação
+Equilibragem
+Tipo de pneus
+Inverno
+Verão
+Todas as estações
+❄️ Inverno
+☀️ Verão
+Marca e modelo do pneu
+Medida
+Data de fabrico (DOT)
+ex. Michelin Alpin 6
+ex. 205/55 R16
+ex. 3824 = semana 38 de 2024
+ex. oficina de pneus, onde estão guardados
+l / 100 km
+Total em combustível
+Total abastecido
+Custo por km
+Para um consumo exato: atesta sempre o depósito e regista a quilometragem.
+Abastecimentos
+Sem abastecimentos. Toque em + para adicionar.
+Litros *
+Litros
+Total pago
+🔧 Revisão
+📅 Resumo anual
+Resumo anual
+Percorridos
+Combustível abastecido
+Outros (matr., seguro, …)
+Total
+Média mensal
+Custo por km
+Despesas
+Tudo
+Outras despesas
++ Adicionar
+Estacionamento, lavagem, portagens, multas…
+Documentos e fotos
+Fotografe o documento único, a apólice, faturas da oficina…
+Dados do veículo
+Editar veículo
+🖨️ Imprimir / PDF
+Crie um relatório organizado com todos os dados do carro: revisões, pneus, combustível, lembretes, despesas e faturas. Imprima-o ou guarde-o como PDF.
+Imprimir / guardar PDF
+⚙️ Abrir
+Idioma, moeda, notificações e cópia de segurança.
+⚙️ Definições
+Idioma
+Moeda
+Notificações
+Lembretes no telemóvel (matrícula, seguro, revisão)
+Os lembretes chegam um mês, 7 dias e 1 dia antes do prazo, e no próprio dia, às 9h.
+Cópia de segurança
+Os dados estão apenas neste dispositivo. Faça uma cópia de vez em quando para não os perder ou para os passar para outro telemóvel.
+Guardar cópia
+Restaurar cópia
+Versão
+Versão gratuita
+PRO em breve
+Eliminar
+Tipo
+Estacionamento
+Lavagem
+Portagem
+Multa
+Acessórios
+Montante *
+Montante
+O que quer adicionar?
+⛽ Abastecimento
+🛞 Pneus (compra / troca)
+⏰ Lembrete (matrícula, seguro…)
+💶 Outra despesa
+📄 Documento / foto
+Novo documento / foto
+Documento único automóvel
+Apólice de seguro
+Fatura
+Relatório de inspeção
+Foto do carro
+Título
+Foto *
+Foto
+ex. Fatura – revisão 2026
+Imprimir relatório
+Escolha o que incluir no relatório.
+Lembretes (matrícula, seguro…)
+Resumo de despesas
+Fotos de faturas e documentos
+Período
+Todos os anos
+No telemóvel, escolha «Guardar como PDF» na janela de impressão se quiser um ficheiro.
+Imprimir
+OK
+CAR SERVICE BOOK · LIVRO DE REVISÕES
+Dado
+Valor
+Marca e modelo
+Próxima revisão:
+Km
+O quê
+Matrícula, seguro e outros prazos
+Válido até
+Estado
+Pago
+Total abastecido:
+· Pago:
+· Consumo médio:
+Preço/l
+Categoria
+TOTAL
+Ano
+Km percorridos
+Faturas e documentos
+Tem a certeza de que quer eliminar?
+Escolha uma foto.
+Eliminar o documento?
+Isto vai substituir todos os dados atuais pela cópia. Continuar?
+Cópia restaurada.
+Este não é um ficheiro de cópia válido.
+Remover foto
+🧾 fatura
+Escolher veículo
+Remover esta fatura
+🔧 Revisão atrasada
+🔧 Revisão em breve
+Fechar
+Car Service Book - cópia
+Guardar cópia (ex. no Google Drive ou envie para si)
+A processar…
+Foto do seu carro
+Fotografe o carro inteiro de lado ou na diagonal. A app remove o fundo, torna a foto mais nítida e centra o carro.
+📷 Adicionar foto do seu carro
+daqui a $1 d
+expirou há $1 d
+expira hoje
+Despesas $1 ›
+total $1
+$1 abastecimentos
+$1 / km, $2 km
+$1 / km
+faltam $1 km (aos $2 km)
+excedido em $1 km
+o mais tardar $1
+montados a $1 aos $2 km
+montados a $1
+$1 km percorridos desde então
+Última compra: $1
+Relatório de $1
+Período: $1
+até $1 veículos
+A versão gratuita guarda até $1 veículos. A versão Pro (em breve) permite veículos ilimitados para a família ou empresa.
+Novo
+Editar
+revisão
+lembrete
+abastecimento
+pneus
+despesa
+expira daqui a um mês
+expira daqui a 7 dias
+expira amanhã
+expira hoje
+🔧 Revisão daqui a um mês
+🔧 Revisão daqui a 7 dias
+🔧 Revisão amanhã
+🔧 Revisão hoje
+revisão daqui a um mês
+revisão daqui a 7 dias
+revisão amanhã
+revisão hoje
+Falha ao imprimir
+Cópia não guardada

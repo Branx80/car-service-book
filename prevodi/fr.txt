@@ -1,0 +1,304 @@
+fr|Français|fr-FR
++ Ajouter un véhicule
+Bienvenue dans Car Service Book
+Conservez ici tout ce qui concerne votre voiture : entretiens, kilométrage, dépenses, immatriculation, assurance et documents. Vos données restent uniquement sur cet appareil.
+Ajouter votre véhicule
+Garage
+Entretiens
+Rappels
+Pneus
+Carburant
+Plus
+Paramètres
+Ajouter
+Nouveau véhicule
+Marque *
+Modèle *
+Marque
+Modèle
+Berline compacte
+Berline
+Break
+SUV
+Monospace
+Coupé
+Fourgon
+Pick-up
+Couleur de la voiture
+Année
+Essence
+Diesel
+GPL
+GNV (CNG)
+Hybride
+Électrique
+Immatriculation
+Kilométrage actuel
+Numéro de série (VIN)
+Moteur
+Nom de la couleur (carte grise)
+Couleur
+Date d'achat
+Annuler
+Enregistrer
+Choisissez ou saisissez une marque
+Choisissez ou saisissez un modèle
+Blanc
+Argent
+Gris
+Noir
+Bleu
+Bleu clair
+Rouge
+Bordeaux
+Vert
+Jaune
+Orange
+Marron
+ex. 1.6 TDI, 77 kW
+Mon garage
+Ajouter un véhicule
+Ajouter d'autres véhicules
+Modifier
+Kilométrage
+Consommation moyenne
+aux 100 km
+Entretiens
+Attention
+Rien n'expire bientôt. 👍
+Ajoutez les dates d'immatriculation et d'assurance dans « Rappels ».
+Astuce : en ajoutant un entretien, renseignez « Prochain entretien à km » et l'application vous le rappellera.
+Dernier entretien
+Aucun entretien pour l'instant.
+Historique des entretiens
+Aucun entretien. Appuyez sur + pour ajouter le premier.
+Type d'entretien
+Petite révision (huile et filtres)
+Grande révision (courroie de distribution)
+Freins
+Batterie
+Climatisation
+Suspension
+Embrayage
+Électricité
+Carrosserie / peinture
+Autre
+Date *
+Date
+Kilométrage *
+Prix
+Garage / mécanicien
+Travaux effectués
+ex. huile 5W-30, filtres à huile, à air, d'habitacle
+Prochain entretien à km
+ex. actuel + 15 000 km
+Prochain entretien au plus tard
+L'application vous préviendra à l'approche du km ou de la date
+Facture (photo)
+Photographiez la facture
+🔧 Prochain entretien
+bientôt
+en retard
+OK
+Ajoutez immatriculation, assurance, contrôle technique… Appuyez sur +.
+Vert : plus de 30 jours · Jaune : jusqu'à 30 jours · Rouge : expiré.
+Ce qui expire
+Immatriculation
+Assurance obligatoire
+Assurance tous risques
+Contrôle technique
+Entretien
+Changement de pneus (hiver/été)
+Extincteur
+Trousse de secours
+Vignette / péage
+Date d'expiration *
+Payé (prix)
+Compté dans les dépenses
+Date de paiement
+Note
+Facture / police (photo)
+ex. assureur, n° de police…
+Actuellement sur la voiture
+Notez quand vous changez de pneus (hiver/été) et l'application retient ce qui est monté.
+Historique des pneus
+Aucune entrée. Appuyez sur + pour un achat ou un changement.
+Achat de pneus neufs
+Montage des pneus hiver
+Montage des pneus été
+Permutation des pneus
+Réparation
+Équilibrage
+Type de pneus
+Hiver
+Été
+Toutes saisons
+❄️ Hiver
+☀️ Été
+Marque et modèle du pneu
+Dimension
+Date de fabrication (DOT)
+ex. Michelin Alpin 6
+ex. 205/55 R16
+ex. 3824 = semaine 38 de 2024
+ex. garage, lieu de stockage
+l / 100 km
+Total carburant
+Total ravitaillé
+Coût par km
+Pour une consommation exacte : faites le plein à chaque fois et notez le kilométrage.
+Pleins
+Aucun plein. Appuyez sur + pour ajouter.
+Litres *
+Litres
+Total payé
+🔧 Entretien
+📅 Bilan annuel
+Bilan annuel
+Parcouru
+Carburant ravitaillé
+Autre (immat., assur., …)
+Total
+Moyenne mensuelle
+Coût par km
+Dépenses
+Tout
+Autres dépenses
++ Ajouter
+Stationnement, lavage, péages, amendes…
+Documents et photos
+Photographiez la carte grise, la police, les factures…
+Données du véhicule
+Modifier le véhicule
+🖨️ Imprimer / PDF
+Créez un rapport clair avec toutes les données de votre voiture : entretiens, pneus, carburant, rappels, dépenses et factures. Imprimez-le ou enregistrez-le en PDF.
+Imprimer / enregistrer en PDF
+⚙️ Ouvrir
+Langue, devise, notifications et sauvegarde.
+⚙️ Paramètres
+Langue
+Devise
+Notifications
+Rappels sur le téléphone (immatriculation, assurance, entretien)
+Les rappels arrivent un mois, 7 jours et 1 jour avant l'échéance, ainsi que le jour même, à 9 h.
+Sauvegarde
+Vos données sont uniquement sur cet appareil. Faites une sauvegarde de temps en temps pour ne pas les perdre ou pour les transférer sur un autre téléphone.
+Enregistrer une sauvegarde
+Restaurer une sauvegarde
+Version
+Version gratuite
+PRO bientôt
+Supprimer
+Type
+Stationnement
+Lavage
+Péage
+Amende
+Équipement
+Montant *
+Montant
+Que voulez-vous ajouter ?
+⛽ Plein de carburant
+🛞 Pneus (achat / changement)
+⏰ Rappel (immatriculation, assurance…)
+💶 Autre dépense
+📄 Document / photo
+Nouveau document / photo
+Carte grise
+Police d'assurance
+Facture
+Procès-verbal de contrôle technique
+Photo de la voiture
+Titre
+Photo *
+Photo
+ex. Facture – petite révision 2026
+Imprimer le rapport
+Choisissez ce qui figure dans le rapport.
+Rappels (immatriculation, assurance…)
+Résumé des dépenses
+Photos des factures et documents
+Période
+Toutes les années
+Sur le téléphone, choisissez « Enregistrer en PDF » dans la fenêtre d'impression si vous voulez un fichier.
+Imprimer
+OK
+CAR SERVICE BOOK · CARNET D'ENTRETIEN
+Donnée
+Valeur
+Marque et modèle
+Prochain entretien :
+Km
+Quoi
+Immatriculation, assurance et autres échéances
+Valable jusqu'au
+Statut
+Payé
+Total ravitaillé :
+· Payé :
+· Consommation moyenne :
+Prix/l
+Catégorie
+TOTAL
+Année
+Km parcourus
+Factures et documents
+Voulez-vous vraiment supprimer ?
+Choisissez une photo.
+Supprimer le document ?
+Cela remplacera toutes les données actuelles par la sauvegarde. Continuer ?
+Sauvegarde restaurée.
+Ce n'est pas un fichier de sauvegarde valide.
+Supprimer la photo
+🧾 facture
+Choisir le véhicule
+Supprimer cette facture
+🔧 Entretien en retard
+🔧 Entretien bientôt
+Fermer
+Car Service Book - sauvegarde
+Enregistrer la sauvegarde (ex. sur Google Drive ou envoyez-la-vous)
+Traitement…
+Photo de votre voiture
+Photographiez toute la voiture de côté ou de trois quarts. L'application supprime l'arrière-plan, rend la photo plus nette et centre la voiture.
+📷 Ajouter une photo de votre voiture
+dans $1 j
+expiré depuis $1 j
+expire aujourd'hui
+Dépenses $1 ›
+total $1
+$1 pleins
+$1 / km, $2 km
+$1 / km
+encore $1 km (à $2 km)
+dépassé de $1 km
+au plus tard le $1
+montés le $1 à $2 km
+montés le $1
+$1 km parcourus depuis
+Dernier achat : $1
+Rapport du $1
+Période : $1
+jusqu'à $1 véhicules
+La version gratuite enregistre jusqu'à $1 véhicules. La version Pro (bientôt) permet un nombre illimité de véhicules pour la famille ou l'entreprise.
+Nouveau
+Modifier
+entretien
+rappel
+plein
+pneus
+dépense
+expire dans un mois
+expire dans 7 jours
+expire demain
+expire aujourd'hui
+🔧 Entretien dans un mois
+🔧 Entretien dans 7 jours
+🔧 Entretien demain
+🔧 Entretien aujourd'hui
+entretien dans un mois
+entretien dans 7 jours
+entretien demain
+entretien aujourd'hui
+Échec de l'impression
+Sauvegarde non enregistrée

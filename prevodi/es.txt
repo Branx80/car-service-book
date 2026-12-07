@@ -1,0 +1,304 @@
+es|Español|es-ES
++ Añadir vehículo nuevo
+Bienvenido a Car Service Book
+Guarda aquí todo sobre tu coche: mantenimientos, kilometraje, gastos, matriculación, seguro y documentos. Los datos se quedan solo en este dispositivo.
+Añadir tu vehículo
+Garaje
+Mantenimientos
+Recordatorios
+Neumáticos
+Combustible
+Más
+Ajustes
+Añadir
+Vehículo nuevo
+Marca *
+Modelo *
+Marca
+Modelo
+Compacto
+Berlina
+Familiar
+SUV
+Monovolumen
+Cupé
+Furgoneta
+Pick-up
+Color del coche
+Año
+Gasolina
+Diésel
+GLP
+GNC
+Híbrido
+Eléctrico
+Matrícula
+Kilometraje actual
+Número de bastidor (VIN)
+Motor
+Nombre del color (permiso de circulación)
+Color
+Fecha de compra
+Cancelar
+Guardar
+Elige o escribe la marca
+Elige o escribe el modelo
+Blanco
+Plata
+Gris
+Negro
+Azul
+Azul claro
+Rojo
+Granate
+Verde
+Amarillo
+Naranja
+Marrón
+p. ej. 1.6 TDI, 77 kW
+Mi garaje
+Añadir vehículo
+Añadir más vehículos
+Editar
+Kilometraje
+Consumo medio
+cada 100 km
+Mantenimientos
+Atención
+Nada caduca pronto. 👍
+Añade las fechas de matriculación y seguro en «Recordatorios».
+Consejo: al añadir un mantenimiento, rellena «Próximo mantenimiento a los km» y la app te avisará.
+Último mantenimiento
+Aún no hay mantenimientos.
+Historial de mantenimiento
+No hay mantenimientos. Pulsa + para añadir el primero.
+Tipo de mantenimiento
+Revisión pequeña (aceite y filtros)
+Revisión grande (correa de distribución)
+Frenos
+Batería
+Aire acondicionado
+Suspensión
+Embrague
+Electricidad
+Chapa / pintura
+Otro
+Fecha *
+Fecha
+Kilometraje *
+Precio
+Taller / mecánico
+Qué se hizo
+p. ej. aceite 5W-30, filtro de aceite, aire, habitáculo
+Próximo mantenimiento a los km
+p. ej. actual + 15.000 km
+Próximo mantenimiento como muy tarde
+La app te avisará cuando se acerquen los km o la fecha
+Factura (foto)
+Haz una foto de la factura
+🔧 Próximo mantenimiento
+pronto
+atrasado
+bien
+Añade matriculación, seguro, ITV… Pulsa +.
+Verde: más de 30 días · Amarillo: hasta 30 días · Rojo: caducado.
+Qué caduca
+Matriculación / impuesto
+Seguro obligatorio
+Seguro a todo riesgo
+ITV / inspección técnica
+Mantenimiento
+Cambio de neumáticos (invierno/verano)
+Extintor
+Botiquín
+Viñeta / peaje
+Fecha de caducidad *
+Pagado (precio)
+Cuenta en los gastos
+Fecha de pago
+Nota
+Factura / póliza (foto)
+p. ej. aseguradora, n.º de póliza…
+Montados ahora
+Anota cuándo cambias los neumáticos (invierno/verano) y la app recordará cuáles están montados.
+Historial de neumáticos
+Sin registros. Pulsa + para una compra o un cambio.
+Compra de neumáticos nuevos
+Montaje de invierno
+Montaje de verano
+Rotación de neumáticos
+Reparación / parche
+Equilibrado
+Tipo de neumáticos
+Invierno
+Verano
+Todo tiempo
+❄️ Invierno
+☀️ Verano
+Marca y modelo del neumático
+Medida
+Fecha de fabricación (DOT)
+p. ej. Michelin Alpin 6
+p. ej. 205/55 R16
+p. ej. 3824 = semana 38 de 2024
+p. ej. taller, dónde están guardados
+l / 100 km
+Total en combustible
+Total repostado
+Coste por km
+Para un consumo exacto: llena el depósito cada vez y anota el kilometraje.
+Repostajes
+Sin repostajes. Pulsa + para añadir.
+Litros *
+Litros
+Total pagado
+🔧 Mantenimiento
+📅 Resumen anual
+Resumen anual
+Recorrido
+Combustible repostado
+Otros (matr., seguro, …)
+Total
+Media mensual
+Coste por km
+Gastos
+Todo
+Otros gastos
++ Añadir
+Aparcamiento, lavado, peajes, multas…
+Documentos y fotos
+Fotografía el permiso de circulación, la póliza, facturas del taller…
+Datos del vehículo
+Editar vehículo
+🖨️ Imprimir / PDF
+Crea un informe ordenado con todos los datos del coche: mantenimientos, neumáticos, combustible, recordatorios, gastos y facturas. Imprímelo o guárdalo como PDF.
+Imprimir / guardar PDF
+⚙️ Abrir
+Idioma, moneda, notificaciones y copia de seguridad.
+⚙️ Ajustes
+Idioma
+Moneda
+Notificaciones
+Recordatorios en el móvil (matriculación, seguro, mantenimiento)
+Los avisos llegan un mes, 7 días y 1 día antes del vencimiento, y el mismo día, a las 9.
+Copia de seguridad
+Los datos están solo en este dispositivo. Haz una copia de vez en cuando para no perderlos o para pasarlos a otro móvil.
+Guardar copia
+Restaurar copia
+Versión
+Versión gratuita
+PRO pronto
+Eliminar
+Tipo
+Aparcamiento
+Lavado
+Peaje
+Multa
+Accesorios
+Importe *
+Importe
+¿Qué quieres añadir?
+⛽ Repostaje
+🛞 Neumáticos (compra / cambio)
+⏰ Recordatorio (matriculación, seguro…)
+💶 Otro gasto
+📄 Documento / foto
+Nuevo documento / foto
+Permiso de circulación
+Póliza de seguro
+Factura
+Informe de ITV
+Foto del coche
+Título
+Foto *
+Foto
+p. ej. Factura – revisión 2026
+Imprimir informe
+Elige qué incluir en el informe.
+Recordatorios (matriculación, seguro…)
+Resumen de gastos
+Fotos de facturas y documentos
+Periodo
+Todos los años
+En el móvil, elige «Guardar como PDF» en la ventana de impresión si quieres un archivo.
+Imprimir
+Aceptar
+CAR SERVICE BOOK · LIBRO DE MANTENIMIENTO
+Dato
+Valor
+Marca y modelo
+Próximo mantenimiento:
+Km
+Qué
+Matriculación, seguro y otros plazos
+Válido hasta
+Estado
+Pagado
+Total repostado:
+· Pagado:
+· Consumo medio:
+Precio/l
+Categoría
+TOTAL
+Año
+Km recorridos
+Facturas y documentos
+¿Seguro que quieres eliminarlo?
+Elige una foto.
+¿Eliminar el documento?
+Esto sustituirá todos los datos actuales por la copia. ¿Continuar?
+Copia restaurada.
+No es un archivo de copia válido.
+Quitar foto
+🧾 factura
+Elegir vehículo
+Quitar esta factura
+🔧 Mantenimiento atrasado
+🔧 Mantenimiento pronto
+Cerrar
+Car Service Book - copia
+Guardar copia (p. ej. en Google Drive o envíatela)
+Procesando…
+Foto de tu coche
+Fotografía el coche entero de lado o en diagonal. La app quita el fondo, enfoca la foto y centra el coche.
+📷 Añadir una foto de tu coche
+en $1 d
+caducado hace $1 d
+caduca hoy
+Gastos $1 ›
+total $1
+$1 repostajes
+$1 / km, $2 km
+$1 / km
+faltan $1 km (a los $2 km)
+superado en $1 km
+como muy tarde $1
+montados el $1 a los $2 km
+montados el $1
+$1 km recorridos desde entonces
+Última compra: $1
+Informe del $1
+Periodo: $1
+hasta $1 vehículos
+La versión gratuita guarda hasta $1 vehículos. La versión Pro (pronto) permite vehículos ilimitados para la familia o la empresa.
+Nuevo
+Editar
+mantenimiento
+recordatorio
+repostaje
+neumáticos
+gasto
+caduca dentro de un mes
+caduca dentro de 7 días
+caduca mañana
+caduca hoy
+🔧 Mantenimiento dentro de un mes
+🔧 Mantenimiento dentro de 7 días
+🔧 Mantenimiento mañana
+🔧 Mantenimiento hoy
+mantenimiento dentro de un mes
+mantenimiento dentro de 7 días
+mantenimiento mañana
+mantenimiento hoy
+Error al imprimir
+Copia no guardada

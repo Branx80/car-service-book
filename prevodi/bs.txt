@@ -1,0 +1,304 @@
+bs|Bosanski|bs-BA
++ Dodaj novo vozilo
+Dobro došli u Car Service Book
+Ovdje čuvaš sve o svom autu: servise, kilometražu, troškove, registraciju, osiguranje i dokumente. Podaci ostaju samo na ovom uređaju.
+Dodaj svoje vozilo
+Garaža
+Servisi
+Podsjetnici
+Gume
+Gorivo
+Više
+Postavke
+Dodaj
+Novo vozilo
+Marka *
+Model *
+Marka
+Model
+Hatchback
+Limuzina
+Karavan
+SUV
+Monovolumen
+Coupé
+Kombi
+Pick-up
+Boja auta
+Godište
+Benzin
+Dizel
+TNG (plin)
+Metan (CNG)
+Hibrid
+Električni
+Registarska oznaka
+Trenutna kilometraža
+Broj šasije (VIN)
+Motor
+Naziv boje (iz saobraćajne)
+Boja
+Datum kupnje
+Odustani
+Sačuvaj
+Izaberi ili upiši marku
+Izaberi ili upiši model
+Bijela
+Srebrna
+Siva
+Crna
+Plava
+Svijetloplava
+Crvena
+Bordo
+Zelena
+Žuta
+Narančasta
+Smeđa
+npr. 1.6 TDI, 77 kW
+Moja garaža
+Dodaj vozilo
+Dodaj još vozila
+Uredi
+Kilometraža
+Prosječna potrošnja
+na 100 km
+Broj servisa
+Pažnja
+Ništa uskoro ne istječe. 👍
+Dodaj datume registracije i osiguranja u „Podsjetnici”.
+Savjet: kad upisuješ servis, ispuni „Sljedeći servis na km” i aplikacija će te podsjetiti.
+Zadnji servis
+Još nema upisanih servisa.
+Povijest servisa
+Nema servisa. Pritisni + za prvi.
+Vrsta servisa
+Mali servis (ulje i filtri)
+Veliki servis (zupčasti remen)
+Kočnice
+Akumulator
+Klima
+Ovjes
+Spojka
+Elektrika
+Limarija / lakiranje
+Ostalo
+Datum *
+Datum
+Kilometraža *
+Cijena
+Servis / majstor
+Što je napravljeno
+npr. ulje 5W-30, filtar ulja, zraka, kabine
+Sljedeći servis na km
+npr. trenutna + 15.000 km
+Sljedeći servis najkasnije
+Aplikacija će te podsjetiti kad se približe km ili datum
+Račun (slika)
+Slikaj račun mobitelom
+🔧 Sljedeći servis
+uskoro
+kasni
+u redu
+Dodaj registraciju, osiguranje, tehnički… Pritisni +.
+Zeleno: više od 30 dana · Žuto: do 30 dana · Crveno: isteklo.
+Što istječe
+Registracija
+Obvezno osiguranje
+Kasko osiguranje
+Tehnički pregled
+Servis
+Zamjena guma (zimske/ljetne)
+Protupožarni aparat
+Prva pomoć (kutija)
+Vinjeta / cestarina
+Datum isteka *
+Plaćeno (cijena)
+Ulazi u troškove
+Datum plaćanja
+Napomena
+Račun / polica (slika)
+npr. osiguravatelj, broj police…
+Trenutno na autu
+Upiši kad mijenjaš gume (zimske/ljetne) i aplikacija će pamtiti što je na autu.
+Povijest guma
+Nema unosa. Pritisni + za kupovinu ili zamjenu guma.
+Kupovina novih guma
+Montaža zimskih
+Montaža ljetnih
+Rotacija guma
+Popravak / krpanje
+Balansiranje
+Vrsta guma
+Zimske
+Ljetne
+Cjelogodišnje
+❄️ Zimske
+☀️ Ljetne
+Marka i model gume
+Dimenzija
+Datum proizvodnje (DOT)
+npr. Michelin Alpin 6
+npr. 205/55 R16
+npr. 3824 = 38. sedmica 2024.
+npr. vulkanizer, gdje su uskladištene
+l / 100 km
+Ukupno za gorivo
+Ukupno natočeno
+Cijena po km
+Za točnu potrošnju: svaki put natoči pun spremnik i upiši kilometražu.
+Točenja
+Nema točenja. Pritisni + za dodavanje.
+Litara *
+Litara
+Ukupno plaćeno
+🔧 Servis
+📅 Godišnji pregled
+Godišnji pregled
+Prijeđeno
+Natočeno goriva
+Ostalo (reg., osig., …)
+Ukupno
+Mjesečno u prosjeku
+Trošak po km
+Troškovi
+Sve
+Ostali troškovi
++ Dodaj
+Parking, pranje, cestarina, kazne…
+Dokumenti i slike
+Slikaj saobraćajnu, policu, račune sa servisa…
+Podaci o vozilu
+Uredi vozilo
+🖨️ Štampa / PDF
+Napravi uredan izvještaj sa svim podacima o autu: servisi, gume, gorivo, podsjetnici, troškovi i računi. Možeš ga odštampati ili sačuvati kao PDF.
+Štampaj / sačuvaj PDF
+⚙️ Otvori
+Jezik, valuta, obavijesti i sigurnosna kopija.
+⚙️ Postavke
+Jezik
+Valuta
+Obavijesti
+Podsjetnici na mobitelu (registracija, osiguranje, servis)
+Obavijesti stižu mjesec dana, 7 dana i dan prije isteka te na sam dan, u 9 sati.
+Sigurnosna kopija
+Podaci su samo na ovom uređaju. Povremeno sačuvaj kopiju da ih ne izgubiš ili da ih preneseš na drugi mobitel.
+Sačuvaj kopiju
+Učitaj kopiju
+Verzija
+Besplatna verzija
+PRO uskoro
+Obriši
+Vrsta
+Parking
+Pranje
+Cestarina
+Kazna
+Oprema
+Iznos *
+Iznos
+Što dodaješ?
+⛽ Točenje goriva
+🛞 Gume (kupovina / zamjena)
+⏰ Podsjetnik (registracija, osiguranje…)
+💶 Ostali trošak
+📄 Dokument / slika
+Novi dokument / slika
+Saobraćajna dozvola
+Polica osiguranja
+Račun
+Zapisnik tehničkog
+Fotografija auta
+Naziv
+Slika *
+Slika
+npr. Račun – mali servis 2026
+Štampa izvještaja
+Izaberi šta ulazi u izvještaj.
+Podsjetnici (registracija, osiguranje…)
+Pregled troškova
+Slike računa i dokumenata
+Period
+Sve godine
+Na mobitelu u prozoru za ispis izaberi „Sačuvaj kao PDF” ako želiš fajl.
+Štampaj
+U redu
+CAR SERVICE BOOK · SERVISNA KNJIŽICA
+Podatak
+Vrijednost
+Marka i model
+Sljedeći servis:
+Km
+Što
+Registracija, osiguranje i ostali rokovi
+Vrijedi do
+Status
+Plaćeno
+Ukupno natočeno:
+· Plaćeno:
+· Prosječna potrošnja:
+Cijena/l
+Kategorija
+UKUPNO
+Godina
+Prijeđeno km
+Računi i dokumenti
+Sigurno želiš obrisati?
+Izaberi sliku.
+Obrisati dokument?
+Ovo će zamijeniti sve trenutne podatke podacima iz kopije. Nastaviti?
+Kopija je učitana.
+Ovo nije ispravna fajl kopije.
+Ukloni sliku
+🧾 račun
+Izaberi vozilo
+Ukloni ovaj račun
+🔧 Servis kasni
+🔧 Servis je uskoro
+Zatvori
+Car Service Book - kopija
+Sačuvaj kopiju (npr. na Google Drive ili pošalji sebi)
+Obrađujem…
+Slika tvog auta
+Slikaj cijeli auto sa strane ili ukoso. Aplikacija sama ukloni pozadinu, izoštri sliku i postavi auto u sredinu.
+📷 Dodaj sliku svog auta
+za $1 d
+isteklo prije $1 d
+istječe danas
+Troškovi $1 ›
+ukupno $1
+$1 točenja
+$1 / km, $2 km
+$1 / km
+još $1 km (na $2 km)
+prekoračeno $1 km
+najkasnije $1
+montirane $1 na $2 km
+montirane $1
+prijeđeno od tada $1 km
+Zadnja kupovina: $1
+Izvještaj od $1
+Period: $1
+do $1 vozila
+Besplatna verzija čuva do $1 vozila. Pro verzija (uskoro) donosi neograničen broj vozila za porodicu ili firmu.
+Novo
+Uredi
+servis
+podsjetnik
+točenje goriva
+gume
+trošak
+istječe za mjesec dana
+istječe za 7 dana
+istječe sutra
+istječe danas
+🔧 Servis za mjesec dana
+🔧 Servis za 7 dana
+🔧 Servis sutra
+🔧 Servis danas
+servis za mjesec dana
+servis za 7 dana
+servis sutra
+servis danas
+Štampanje nije uspjelo
+Kopija nije sačuvana

@@ -1,0 +1,304 @@
+nb|Norsk|nb-NO
++ Legg til nytt kjøretøy
+Velkommen til Car Service Book
+Ta vare på alt om bilen din her: service, kilometerstand, kostnader, registrering, forsikring og dokumenter. Dataene blir bare på denne enheten.
+Legg til kjøretøyet ditt
+Garasje
+Service
+Påminnelser
+Dekk
+Drivstoff
+Mer
+Innstillinger
+Legg til
+Nytt kjøretøy
+Merke *
+Modell *
+Merke
+Modell
+Kombikupé
+Sedan
+Stasjonsvogn
+SUV
+Flerbruksbil
+Coupé
+Varebil
+Pickup
+Bilens farge
+År
+Bensin
+Diesel
+LPG
+CNG
+Hybrid
+Elektrisk
+Registreringsnummer
+Nåværende kilometerstand
+Understellsnummer (VIN)
+Motor
+Fargenavn (fra vognkortet)
+Farge
+Kjøpsdato
+Avbryt
+Lagre
+Velg eller skriv et merke
+Velg eller skriv en modell
+Hvit
+Sølv
+Grå
+Svart
+Blå
+Lyseblå
+Rød
+Vinrød
+Grønn
+Gul
+Oransje
+Brun
+f.eks. 1.6 TDI, 77 kW
+Min garasje
+Legg til kjøretøy
+Legg til flere kjøretøy
+Rediger
+Kilometerstand
+Gjennomsnittlig forbruk
+per 100 km
+Service
+Obs
+Ingenting utløper snart. 👍
+Legg til datoer for registrering og forsikring under «Påminnelser».
+Tips: når du legger til en service, fyll inn «Neste service ved km», så minner appen deg på det.
+Siste service
+Ingen service ennå.
+Servicehistorikk
+Ingen service. Trykk på + for å legge til den første.
+Type service
+Liten service (olje og filtre)
+Stor service (registerreim)
+Bremser
+Batteri
+Klimaanlegg
+Understell
+Clutch
+Elektrisk
+Karosseri / lakk
+Annet
+Dato *
+Dato
+Kilometerstand *
+Pris
+Verksted / mekaniker
+Hva ble gjort
+f.eks. olje 5W-30, olje-, luft- og kupéfilter
+Neste service ved km
+f.eks. nåværende + 15 000 km
+Neste service senest
+Appen minner deg når km eller dato nærmer seg
+Kvittering (bilde)
+Ta bilde av kvitteringen
+🔧 Neste service
+snart
+forfalt
+OK
+Legg til registrering, forsikring, EU-kontroll… Trykk på +.
+Grønn: mer enn 30 dager · Gul: opptil 30 dager · Rød: utløpt.
+Hva utløper
+Registrering
+Ansvarsforsikring
+Kaskoforsikring
+EU-kontroll
+Service
+Dekkskift (vinter/sommer)
+Brannslukker
+Førstehjelpsskrin
+Bompenger / vignett
+Utløpsdato *
+Betalt (pris)
+Tas med i kostnader
+Betalingsdato
+Merknad
+Kvittering / polise (bilde)
+f.eks. forsikringsselskap, polisenr…
+På bilen nå
+Noter når du skifter dekk (vinter/sommer), så husker appen hva som står på bilen.
+Dekkhistorikk
+Ingen oppføringer. Trykk på + for å notere et kjøp eller skifte.
+Nye dekk kjøpt
+Vinterdekk montert
+Sommerdekk montert
+Dekkrotasjon
+Reparasjon / lapping
+Balansering
+Dekktype
+Vinter
+Sommer
+Helårs
+❄️ Vinter
+☀️ Sommer
+Dekkmerke og modell
+Størrelse
+Produksjonsdato (DOT)
+f.eks. Michelin Alpin 6
+f.eks. 205/55 R16
+f.eks. 3824 = uke 38 i 2024
+f.eks. dekkhotell, hvor de lagres
+l / 100 km
+Total drivstoffkostnad
+Totalt fylt
+Kostnad per km
+For nøyaktig forbruk: fyll tanken hver gang og skriv inn kilometerstanden.
+Fyllinger
+Ingen fyllinger. Trykk på + for å legge til.
+Liter *
+Liter
+Totalt betalt
+🔧 Service
+📅 Årsoversikt
+Årsoversikt
+Kjørt
+Fylt drivstoff
+Annet (reg., forsikring, …)
+Totalt
+Månedlig gjennomsnitt
+Kostnad per km
+Kostnader
+Alle
+Andre kostnader
++ Legg til
+Parkering, bilvask, bompenger, bøter…
+Dokumenter og bilder
+Ta bilde av vognkort, polise, servicekvitteringer…
+Kjøretøydata
+Rediger kjøretøy
+🖨️ Skriv ut / PDF
+Lag en ryddig rapport med alle bildataene: service, dekk, drivstoff, påminnelser, kostnader og kvitteringer. Skriv den ut eller lagre som PDF.
+Skriv ut / lagre PDF
+⚙️ Åpne
+Språk, valuta, varsler og sikkerhetskopi.
+⚙️ Innstillinger
+Språk
+Valuta
+Varsler
+Påminnelser på telefonen (registrering, forsikring, service)
+Påminnelser kommer en måned, 7 dager og 1 dag før, og på selve dagen, kl. 9.
+Sikkerhetskopi
+Dataene dine finnes bare på denne enheten. Lagre en sikkerhetskopi av og til så du ikke mister dem, eller for å flytte dem til en annen telefon.
+Lagre sikkerhetskopi
+Gjenopprett sikkerhetskopi
+Versjon
+Gratisversjon
+PRO kommer snart
+Slett
+Type
+Parkering
+Bilvask
+Bompenger
+Bot
+Utstyr
+Beløp *
+Beløp
+Hva legger du til?
+⛽ Fylling
+🛞 Dekk (kjøp / skifte)
+⏰ Påminnelse (registrering, forsikring…)
+💶 Annen kostnad
+📄 Dokument / bilde
+Nytt dokument / bilde
+Vognkort
+Forsikringspolise
+Kvittering
+EU-kontrollrapport
+Bilde av bilen
+Tittel
+Bilde *
+Bilde
+f.eks. Kvittering – liten service 2026
+Skriv ut rapport
+Velg hva som skal med i rapporten.
+Påminnelser (registrering, forsikring…)
+Kostnadsoversikt
+Bilder av kvitteringer og dokumenter
+Periode
+Alle år
+På telefonen: velg «Lagre som PDF» i utskriftsvinduet hvis du vil ha en fil.
+Skriv ut
+OK
+BILENS SERVICEBOK
+Post
+Verdi
+Merke og modell
+Neste service:
+Km
+Hva
+Registrering, forsikring og andre frister
+Gyldig til
+Status
+Betalt
+Totalt fylt:
+· Betalt:
+· Gjennomsnittlig forbruk:
+Pris/l
+Kategori
+TOTALT
+År
+Kjørte km
+Kvitteringer og dokumenter
+Er du sikker på at du vil slette dette?
+Velg et bilde.
+Slette dokumentet?
+Dette erstatter alle nåværende data med sikkerhetskopien. Fortsette?
+Sikkerhetskopi gjenopprettet.
+Dette er ikke en gyldig sikkerhetskopifil.
+Fjern bilde
+🧾 kvittering
+Velg kjøretøy
+Fjern denne kvitteringen
+🔧 Service forfalt
+🔧 Service snart
+Lukk
+Car Service Book - sikkerhetskopi
+Lagre sikkerhetskopi (f.eks. på Google Drive eller send til deg selv)
+Behandler…
+Bilde av bilen din
+Ta bilde av hele bilen fra siden eller på skrå. Appen fjerner bakgrunnen, gjør bildet skarpere og sentrerer bilen.
+📷 Legg til et bilde av bilen din
+om $1 d
+utløp for $1 d siden
+utløper i dag
+Kostnader $1 ›
+totalt $1
+$1 fyllinger
+$1 / km, $2 km
+$1 / km
+$1 km igjen (ved $2 km)
+forfalt med $1 km
+senest $1
+montert $1 ved $2 km
+montert $1
+$1 km kjørt siden
+Siste kjøp: $1
+Rapport fra $1
+Periode: $1
+opptil $1 kjøretøy
+Gratisversjonen lagrer opptil $1 kjøretøy. Pro-versjonen (kommer snart) gir ubegrenset antall kjøretøy for familien eller firmaet.
+Ny
+Rediger
+service
+påminnelse
+fylling
+dekk
+kostnad
+utløper om en måned
+utløper om 7 dager
+utløper i morgen
+utløper i dag
+🔧 Service om en måned
+🔧 Service om 7 dager
+🔧 Service i morgen
+🔧 Service i dag
+service om en måned
+service om 7 dager
+service i morgen
+service i dag
+Utskrift mislyktes
+Sikkerhetskopien ble ikke lagret

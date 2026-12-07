@@ -1,0 +1,304 @@
+nl|Nederlands|nl-NL
++ Nieuw voertuig toevoegen
+Welkom bij Car Service Book
+Bewaar hier alles over je auto: onderhoud, kilometerstand, kosten, registratie, verzekering en documenten. Je gegevens blijven alleen op dit apparaat.
+Voeg je voertuig toe
+Garage
+Onderhoud
+Herinneringen
+Banden
+Brandstof
+Meer
+Instellingen
+Toevoegen
+Nieuw voertuig
+Merk *
+Model *
+Merk
+Model
+Hatchback
+Sedan
+Stationwagen
+SUV
+MPV
+Coupé
+Bestelwagen
+Pick-up
+Kleur van de auto
+Bouwjaar
+Benzine
+Diesel
+LPG
+CNG
+Hybride
+Elektrisch
+Kenteken
+Huidige kilometerstand
+Chassisnummer (VIN)
+Motor
+Kleurnaam (kentekenbewijs)
+Kleur
+Aankoopdatum
+Annuleren
+Opslaan
+Kies of typ een merk
+Kies of typ een model
+Wit
+Zilver
+Grijs
+Zwart
+Blauw
+Lichtblauw
+Rood
+Bordeaux
+Groen
+Geel
+Oranje
+Bruin
+bijv. 1.6 TDI, 77 kW
+Mijn garage
+Voertuig toevoegen
+Meer voertuigen toevoegen
+Bewerken
+Kilometerstand
+Gemiddeld verbruik
+per 100 km
+Onderhoudsbeurten
+Let op
+Er verloopt binnenkort niets. 👍
+Voeg registratie- en verzekeringsdata toe onder „Herinneringen”.
+Tip: vul bij een onderhoudsbeurt „Volgende beurt bij km” in, dan herinnert de app je eraan.
+Laatste onderhoud
+Nog geen onderhoud.
+Onderhoudsgeschiedenis
+Geen onderhoud. Tik op + om het eerste toe te voegen.
+Soort onderhoud
+Kleine beurt (olie en filters)
+Grote beurt (distributieriem)
+Remmen
+Accu
+Airco
+Vering
+Koppeling
+Elektra
+Carrosserie / lak
+Overig
+Datum *
+Datum
+Kilometerstand *
+Prijs
+Garage / monteur
+Wat er is gedaan
+bijv. olie 5W-30, olie-, lucht-, interieurfilter
+Volgende beurt bij km
+bijv. huidig + 15.000 km
+Volgende beurt uiterlijk
+De app waarschuwt je wanneer de km of datum dichtbij komt
+Bon (foto)
+Fotografeer de bon
+🔧 Volgende beurt
+binnenkort
+te laat
+ok
+Voeg registratie, verzekering, keuring… toe. Tik op +.
+Groen: meer dan 30 dagen · Geel: tot 30 dagen · Rood: verlopen.
+Wat verloopt
+Registratie / wegenbelasting
+WA-verzekering
+Allriskverzekering
+APK / keuring
+Onderhoud
+Bandenwissel (winter/zomer)
+Brandblusser
+EHBO-doos
+Vignet / tol
+Vervaldatum *
+Betaald (prijs)
+Telt mee in de kosten
+Betaaldatum
+Notitie
+Bon / polis (foto)
+bijv. verzekeraar, polisnummer…
+Nu op de auto
+Noteer wanneer je banden wisselt (winter/zomer) en de app onthoudt wat er op de auto zit.
+Bandengeschiedenis
+Geen items. Tik op + voor een aankoop of wissel.
+Nieuwe banden gekocht
+Winterbanden gemonteerd
+Zomerbanden gemonteerd
+Banden gewisseld (assen)
+Reparatie
+Balanceren
+Soort banden
+Winter
+Zomer
+All-season
+❄️ Winter
+☀️ Zomer
+Merk en model band
+Maat
+Productiedatum (DOT)
+bijv. Michelin Alpin 6
+bijv. 205/55 R16
+bijv. 3824 = week 38 van 2024
+bijv. bandenspecialist, waar opgeslagen
+l / 100 km
+Totaal brandstof
+Totaal getankt
+Kosten per km
+Voor een juist verbruik: tank elke keer vol en vul de kilometerstand in.
+Tankbeurten
+Geen tankbeurten. Tik op + om toe te voegen.
+Liter *
+Liter
+Totaal betaald
+🔧 Onderhoud
+📅 Jaaroverzicht
+Jaaroverzicht
+Gereden
+Getankte brandstof
+Overig (reg., verz., …)
+Totaal
+Maandelijks gemiddelde
+Kosten per km
+Kosten
+Alles
+Overige kosten
++ Toevoegen
+Parkeren, wassen, tol, boetes…
+Documenten en foto's
+Fotografeer het kentekenbewijs, de polis, garagebonnen…
+Voertuiggegevens
+Voertuig bewerken
+🖨️ Afdrukken / PDF
+Maak een overzichtelijk rapport met alle gegevens van je auto: onderhoud, banden, brandstof, herinneringen, kosten en bonnen. Druk het af of sla het op als PDF.
+Afdrukken / PDF opslaan
+⚙️ Openen
+Taal, valuta, meldingen en back-up.
+⚙️ Instellingen
+Taal
+Valuta
+Meldingen
+Herinneringen op je telefoon (registratie, verzekering, onderhoud)
+Meldingen komen een maand, 7 dagen en 1 dag van tevoren en op de dag zelf, om 9 uur.
+Back-up
+Je gegevens staan alleen op dit apparaat. Maak af en toe een back-up zodat je niets kwijtraakt of om ze naar een andere telefoon te zetten.
+Back-up opslaan
+Back-up laden
+Versie
+Gratis versie
+PRO binnenkort
+Verwijderen
+Soort
+Parkeren
+Wassen
+Tol
+Boete
+Accessoires
+Bedrag *
+Bedrag
+Wat wil je toevoegen?
+⛽ Tankbeurt
+🛞 Banden (aankoop / wissel)
+⏰ Herinnering (registratie, verzekering…)
+💶 Overige kosten
+📄 Document / foto
+Nieuw document / foto
+Kentekenbewijs
+Verzekeringspolis
+Bon
+Keuringsrapport
+Foto van de auto
+Titel
+Foto *
+Foto
+bijv. Bon – kleine beurt 2026
+Rapport afdrukken
+Kies wat in het rapport komt.
+Herinneringen (registratie, verzekering…)
+Kostenoverzicht
+Foto's van bonnen en documenten
+Periode
+Alle jaren
+Kies op je telefoon „Opslaan als PDF” in het afdrukvenster als je een bestand wilt.
+Afdrukken
+OK
+CAR SERVICE BOOK · ONDERHOUDSBOEKJE
+Gegeven
+Waarde
+Merk en model
+Volgende beurt:
+Km
+Wat
+Registratie, verzekering en andere termijnen
+Geldig tot
+Status
+Betaald
+Totaal getankt:
+· Betaald:
+· Gemiddeld verbruik:
+Prijs/l
+Categorie
+TOTAAL
+Jaar
+Gereden km
+Bonnen en documenten
+Weet je zeker dat je dit wilt verwijderen?
+Kies een foto.
+Document verwijderen?
+Hiermee worden alle huidige gegevens vervangen door de back-up. Doorgaan?
+Back-up geladen.
+Dit is geen geldig back-upbestand.
+Foto verwijderen
+🧾 bon
+Kies voertuig
+Deze bon verwijderen
+🔧 Onderhoud te laat
+🔧 Onderhoud binnenkort
+Sluiten
+Car Service Book - back-up
+Back-up opslaan (bijv. op Google Drive of stuur naar jezelf)
+Bezig…
+Foto van je auto
+Fotografeer de hele auto van opzij of schuin. De app verwijdert de achtergrond, maakt de foto scherper en zet de auto in het midden.
+📷 Voeg een foto van je auto toe
+over $1 d
+$1 d geleden verlopen
+verloopt vandaag
+Kosten $1 ›
+totaal $1
+$1 tankbeurten
+$1 / km, $2 km
+$1 / km
+nog $1 km (bij $2 km)
+$1 km overschreden
+uiterlijk $1
+gemonteerd $1 bij $2 km
+gemonteerd $1
+sindsdien $1 km gereden
+Laatste aankoop: $1
+Rapport van $1
+Periode: $1
+tot $1 voertuigen
+De gratis versie bewaart tot $1 voertuigen. De Pro-versie (binnenkort) staat onbeperkt veel voertuigen toe voor gezin of bedrijf.
+Nieuw
+Bewerken
+onderhoud
+herinnering
+tankbeurt
+banden
+kosten
+verloopt over een maand
+verloopt over 7 dagen
+verloopt morgen
+verloopt vandaag
+🔧 Onderhoud over een maand
+🔧 Onderhoud over 7 dagen
+🔧 Onderhoud morgen
+🔧 Onderhoud vandaag
+onderhoud over een maand
+onderhoud over 7 dagen
+onderhoud morgen
+onderhoud vandaag
+Afdrukken mislukt
+Back-up niet opgeslagen

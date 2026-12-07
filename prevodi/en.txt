@@ -1,0 +1,304 @@
+en|English|en-GB
++ Add new vehicle
+Welcome to Car Service Book
+Keep everything about your car here: services, mileage, costs, registration, insurance and documents. Your data stays only on this device.
+Add your vehicle
+Garage
+Services
+Reminders
+Tires
+Fuel
+More
+Settings
+Add
+New vehicle
+Make *
+Model *
+Make
+Model
+Hatchback
+Sedan
+Estate
+SUV
+MPV
+Coupé
+Van
+Pickup
+Car color
+Year
+Petrol
+Diesel
+LPG
+CNG
+Hybrid
+Electric
+License plate
+Current mileage
+VIN
+Engine
+Color name (from registration)
+Color
+Purchase date
+Cancel
+Save
+Choose or type a make
+Choose or type a model
+White
+Silver
+Grey
+Black
+Blue
+Light blue
+Red
+Burgundy
+Green
+Yellow
+Orange
+Brown
+e.g. 1.6 TDI, 77 kW
+My garage
+Add vehicle
+Add more vehicles
+Edit
+Mileage
+Average consumption
+per 100 km
+Services
+Attention
+Nothing is expiring soon. 👍
+Add registration and insurance dates under “Reminders”.
+Tip: when you add a service, fill in “Next service at km” and the app will remind you.
+Last service
+No services yet.
+Service history
+No services. Tap + to add the first one.
+Service type
+Minor service (oil & filters)
+Major service (timing belt)
+Brakes
+Battery
+Air conditioning
+Suspension
+Clutch
+Electrics
+Bodywork / paint
+Other
+Date *
+Date
+Mileage *
+Price
+Garage / mechanic
+What was done
+e.g. 5W-30 oil, oil, air and cabin filter
+Next service at km
+e.g. current + 15,000 km
+Next service no later than
+The app will remind you when the km or date gets close
+Receipt (photo)
+Take a photo of the receipt
+🔧 Next service
+soon
+overdue
+OK
+Add registration, insurance, inspection… Tap +.
+Green: more than 30 days · Yellow: up to 30 days · Red: expired.
+What expires
+Registration
+Liability insurance
+Comprehensive insurance
+Technical inspection
+Service
+Tire change (winter/summer)
+Fire extinguisher
+First aid kit
+Vignette / toll
+Expiry date *
+Paid (price)
+Counted in costs
+Payment date
+Note
+Receipt / policy (photo)
+e.g. insurer, policy no…
+Currently on the car
+Log when you swap tires (winter/summer) and the app remembers what is on the car.
+Tire history
+No entries. Tap + to log a purchase or swap.
+New tires bought
+Winter tires mounted
+Summer tires mounted
+Tire rotation
+Repair / patch
+Balancing
+Tire type
+Winter
+Summer
+All-season
+❄️ Winter
+☀️ Summer
+Tire brand and model
+Size
+Production date (DOT)
+e.g. Michelin Alpin 6
+e.g. 205/55 R16
+e.g. 3824 = week 38 of 2024
+e.g. tire shop, where they are stored
+l / 100 km
+Total fuel cost
+Total refuelled
+Cost per km
+For accurate consumption: fill the tank every time and enter the mileage.
+Fill-ups
+No fill-ups. Tap + to add.
+Litres *
+Litres
+Total paid
+🔧 Service
+📅 Yearly overview
+Yearly overview
+Driven
+Fuel refuelled
+Other (reg., insurance, …)
+Total
+Monthly average
+Cost per km
+Costs
+All
+Other costs
++ Add
+Parking, car wash, tolls, fines…
+Documents and photos
+Photograph your registration, policy, service receipts…
+Vehicle details
+Edit vehicle
+🖨️ Print / PDF
+Create a neat report with all your car data: services, tires, fuel, reminders, costs and receipts. Print it or save it as PDF.
+Print / save PDF
+⚙️ Open
+Language, currency, notifications and backup.
+⚙️ Settings
+Language
+Currency
+Notifications
+Phone reminders (registration, insurance, service)
+Reminders arrive a month, 7 days and 1 day before, and on the day itself, at 9 am.
+Backup
+Your data is only on this device. Save a backup now and then so you don't lose it or to move it to another phone.
+Save backup
+Restore backup
+Version
+Free version
+PRO coming soon
+Delete
+Type
+Parking
+Car wash
+Toll
+Fine
+Equipment
+Amount *
+Amount
+What are you adding?
+⛽ Fill-up
+🛞 Tires (purchase / swap)
+⏰ Reminder (registration, insurance…)
+💶 Other cost
+📄 Document / photo
+New document / photo
+Vehicle registration
+Insurance policy
+Receipt
+Inspection report
+Car photo
+Title
+Photo *
+Photo
+e.g. Receipt – minor service 2026
+Print report
+Choose what goes into the report.
+Reminders (registration, insurance…)
+Cost overview
+Receipt and document photos
+Period
+All years
+On your phone, choose “Save as PDF” in the print window if you want a file.
+Print
+OK
+CAR SERVICE BOOK
+Item
+Value
+Make and model
+Next service:
+Km
+What
+Registration, insurance and other deadlines
+Valid until
+Status
+Paid
+Total refuelled:
+· Paid:
+· Average consumption:
+Price/l
+Category
+TOTAL
+Year
+Km driven
+Receipts and documents
+Are you sure you want to delete this?
+Choose a photo.
+Delete document?
+This will replace all current data with the backup. Continue?
+Backup restored.
+This is not a valid backup file.
+Remove photo
+🧾 receipt
+Choose vehicle
+Remove this receipt
+🔧 Service overdue
+🔧 Service due soon
+Close
+Car Service Book - backup
+Save backup (e.g. to Google Drive or send to yourself)
+Processing…
+Photo of your car
+Photograph the whole car from the side or at an angle. The app removes the background, sharpens the photo and centres the car.
+📷 Add a photo of your car
+in $1 d
+expired $1 d ago
+expires today
+Costs $1 ›
+total $1
+$1 fill-ups
+$1 / km, $2 km
+$1 / km
+$1 km left (at $2 km)
+overdue by $1 km
+by $1
+mounted $1 at $2 km
+mounted $1
+$1 km driven since
+Last purchase: $1
+Report from $1
+Period: $1
+up to $1 vehicles
+The free version stores up to $1 vehicles. The Pro version (coming soon) allows unlimited vehicles for your family or business.
+New
+Edit
+service
+reminder
+fill-up
+tires
+cost
+expires in a month
+expires in 7 days
+expires tomorrow
+expires today
+🔧 Service in a month
+🔧 Service in 7 days
+🔧 Service tomorrow
+🔧 Service today
+service due in a month
+service due in 7 days
+service due tomorrow
+service due today
+Printing failed
+Backup not saved

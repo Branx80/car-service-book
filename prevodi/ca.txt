@@ -1,0 +1,304 @@
+ca|Català|ca-ES
++ Afegeix un vehicle nou
+Benvingut a Car Service Book
+Guarda aquí tot el que fa referència al teu cotxe: revisions, quilometratge, despeses, matrícula, assegurança i documents. Les dades només es queden en aquest dispositiu.
+Afegeix el teu vehicle
+Garatge
+Revisions
+Recordatoris
+Pneumàtics
+Combustible
+Més
+Configuració
+Afegeix
+Vehicle nou
+Marca *
+Model *
+Marca
+Model
+Compacte
+Berlina
+Familiar
+SUV
+Monovolum
+Coupé
+Furgoneta
+Pick-up
+Color del cotxe
+Any
+Gasolina
+Dièsel
+GLP
+GNC
+Híbrid
+Elèctric
+Matrícula
+Quilometratge actual
+Número de bastidor (VIN)
+Motor
+Nom del color (del permís de circulació)
+Color
+Data de compra
+Cancel·la
+Desa
+Tria o escriu una marca
+Tria o escriu un model
+Blanc
+Plata
+Gris
+Negre
+Blau
+Blau clar
+Vermell
+Granat
+Verd
+Groc
+Taronja
+Marró
+p. ex. 1.6 TDI, 77 kW
+El meu garatge
+Afegeix vehicle
+Afegeix més vehicles
+Edita
+Quilometratge
+Consum mitjà
+per 100 km
+Revisions
+Atenció
+No caduca res aviat. 👍
+Afegeix les dates de matrícula i assegurança a «Recordatoris».
+Consell: quan afegeixis una revisió, omple «Propera revisió als km» i l'app t'ho recordarà.
+Última revisió
+Encara no hi ha revisions.
+Historial de revisions
+No hi ha revisions. Toca + per afegir la primera.
+Tipus de revisió
+Revisió petita (oli i filtres)
+Revisió gran (corretja de distribució)
+Frens
+Bateria
+Aire condicionat
+Suspensió
+Embragatge
+Electricitat
+Carrosseria / pintura
+Altres
+Data *
+Data
+Quilometratge *
+Preu
+Taller / mecànic
+Què s'ha fet
+p. ex. oli 5W-30, filtre d'oli, d'aire i d'habitacle
+Propera revisió als km
+p. ex. actual + 15.000 km
+Propera revisió com a molt tard
+L'app t'avisarà quan s'acostin els km o la data
+Factura (foto)
+Fes una foto de la factura
+🔧 Propera revisió
+aviat
+endarrerida
+D'acord
+Afegeix matrícula, assegurança, ITV… Toca +.
+Verd: més de 30 dies · Groc: fins a 30 dies · Vermell: caducat.
+Què caduca
+Matrícula
+Assegurança obligatòria
+Assegurança a tot risc
+ITV
+Revisió
+Canvi de pneumàtics (hivern/estiu)
+Extintor
+Farmaciola
+Vinyeta / peatge
+Data de caducitat *
+Pagat (preu)
+Comptat a les despeses
+Data de pagament
+Nota
+Factura / pòlissa (foto)
+p. ex. asseguradora, núm. de pòlissa…
+Ara al cotxe
+Anota quan canviïs els pneumàtics (hivern/estiu) i l'app recordarà què porta el cotxe.
+Historial de pneumàtics
+No hi ha entrades. Toca + per anotar una compra o un canvi.
+Pneumàtics nous comprats
+Pneumàtics d'hivern muntats
+Pneumàtics d'estiu muntats
+Rotació de pneumàtics
+Reparació / pedaç
+Equilibratge
+Tipus de pneumàtic
+Hivern
+Estiu
+Totes les estacions
+❄️ Hivern
+☀️ Estiu
+Marca i model del pneumàtic
+Mida
+Data de fabricació (DOT)
+p. ex. Michelin Alpin 6
+p. ex. 205/55 R16
+p. ex. 3824 = setmana 38 del 2024
+p. ex. taller de pneumàtics, on es guarden
+l / 100 km
+Cost total de combustible
+Total repostat
+Cost per km
+Per a un consum exacte: omple el dipòsit cada vegada i introdueix el quilometratge.
+Repostatges
+No hi ha repostatges. Toca + per afegir-ne.
+Litres *
+Litres
+Total pagat
+🔧 Revisió
+📅 Resum anual
+Resum anual
+Recorregut
+Combustible repostat
+Altres (matr., assegurança, …)
+Total
+Mitjana mensual
+Cost per km
+Despeses
+Totes
+Altres despeses
++ Afegeix
+Aparcament, rentat, peatges, multes…
+Documents i fotos
+Fotografia el permís de circulació, la pòlissa, les factures del taller…
+Dades del vehicle
+Edita el vehicle
+🖨️ Imprimeix / PDF
+Crea un informe endreçat amb totes les dades del cotxe: revisions, pneumàtics, combustible, recordatoris, despeses i factures. Imprimeix-lo o desa'l com a PDF.
+Imprimeix / desa PDF
+⚙️ Obre
+Idioma, moneda, notificacions i còpia de seguretat.
+⚙️ Configuració
+Idioma
+Moneda
+Notificacions
+Recordatoris al telèfon (matrícula, assegurança, revisió)
+Els recordatoris arriben un mes, 7 dies i 1 dia abans, i el mateix dia, a les 9.
+Còpia de seguretat
+Les teves dades només són en aquest dispositiu. Desa una còpia de tant en tant per no perdre-les o per passar-les a un altre telèfon.
+Desa la còpia
+Restaura la còpia
+Versió
+Versió gratuïta
+PRO aviat
+Suprimeix
+Tipus
+Aparcament
+Rentat
+Peatge
+Multa
+Equipament
+Import *
+Import
+Què afegeixes?
+⛽ Repostatge
+🛞 Pneumàtics (compra / canvi)
+⏰ Recordatori (matrícula, assegurança…)
+💶 Altra despesa
+📄 Document / foto
+Document / foto nou
+Permís de circulació
+Pòlissa d'assegurança
+Factura
+Informe de l'ITV
+Foto del cotxe
+Títol
+Foto *
+Foto
+p. ex. Factura – revisió petita 2026
+Imprimeix l'informe
+Tria què entra a l'informe.
+Recordatoris (matrícula, assegurança…)
+Resum de despeses
+Fotos de factures i documents
+Període
+Tots els anys
+Al telèfon, tria «Desa com a PDF» a la finestra d'impressió si vols un fitxer.
+Imprimeix
+D'acord
+LLIBRE DE MANTENIMENT DEL COTXE
+Element
+Valor
+Marca i model
+Propera revisió:
+Km
+Què
+Matrícula, assegurança i altres terminis
+Vàlid fins a
+Estat
+Pagat
+Total repostat:
+· Pagat:
+· Consum mitjà:
+Preu/l
+Categoria
+TOTAL
+Any
+Km recorreguts
+Factures i documents
+Segur que vols suprimir-ho?
+Tria una foto.
+Vols suprimir el document?
+Això substituirà totes les dades actuals per la còpia. Vols continuar?
+Còpia restaurada.
+Aquest no és un fitxer de còpia vàlid.
+Treu la foto
+🧾 factura
+Tria el vehicle
+Treu aquesta factura
+🔧 Revisió endarrerida
+🔧 Revisió aviat
+Tanca
+Car Service Book - còpia de seguretat
+Desa la còpia (p. ex. a Google Drive o envia-te-la)
+Processant…
+Foto del teu cotxe
+Fotografia tot el cotxe de costat o en diagonal. L'app elimina el fons, millora la nitidesa i centra el cotxe.
+📷 Afegeix una foto del teu cotxe
+d'aquí a $1 d
+va caducar fa $1 d
+caduca avui
+Despeses $1 ›
+total $1
+$1 repostatges
+$1 / km, $2 km
+$1 / km
+falten $1 km (als $2 km)
+endarrerida $1 km
+com a molt tard $1
+muntats $1 als $2 km
+muntats $1
+$1 km recorreguts des de llavors
+Última compra: $1
+Informe del $1
+Període: $1
+fins a $1 vehicles
+La versió gratuïta desa fins a $1 vehicles. La versió Pro (aviat) permet vehicles il·limitats per a la família o l'empresa.
+Nou
+Edita
+revisió
+recordatori
+repostatge
+pneumàtics
+despesa
+caduca d'aquí a un mes
+caduca d'aquí a 7 dies
+caduca demà
+caduca avui
+🔧 Revisió d'aquí a un mes
+🔧 Revisió d'aquí a 7 dies
+🔧 Revisió demà
+🔧 Revisió avui
+revisió d'aquí a un mes
+revisió d'aquí a 7 dies
+revisió demà
+revisió avui
+La impressió ha fallat
+La còpia no s'ha desat

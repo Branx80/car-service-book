@@ -1,0 +1,304 @@
+tr|Türkçe|tr-TR
++ Yeni araç ekle
+Car Service Book'a hoş geldin
+Aracınla ilgili her şeyi burada sakla: bakımlar, kilometre, masraflar, ruhsat, sigorta ve belgeler. Veriler yalnızca bu cihazda kalır.
+Aracını ekle
+Garaj
+Bakımlar
+Hatırlatıcılar
+Lastikler
+Yakıt
+Daha fazla
+Ayarlar
+Ekle
+Yeni araç
+Marka *
+Model *
+Marka
+Model
+Hatchback
+Sedan
+Station wagon
+SUV
+MPV
+Coupé
+Panelvan
+Pikap
+Araç rengi
+Model yılı
+Benzin
+Dizel
+LPG
+CNG
+Hibrit
+Elektrikli
+Plaka
+Güncel kilometre
+Şasi numarası (VIN)
+Motor
+Renk adı (ruhsattan)
+Renk
+Satın alma tarihi
+İptal
+Kaydet
+Marka seç veya yaz
+Model seç veya yaz
+Beyaz
+Gümüş
+Gri
+Siyah
+Mavi
+Açık mavi
+Kırmızı
+Bordo
+Yeşil
+Sarı
+Turuncu
+Kahverengi
+ör. 1.6 TDI, 77 kW
+Garajım
+Araç ekle
+Daha fazla araç ekle
+Düzenle
+Kilometre
+Ortalama tüketim
+100 km'de
+Bakım sayısı
+Dikkat
+Yakında süresi dolan bir şey yok. 👍
+Ruhsat ve sigorta tarihlerini „Hatırlatıcılar” bölümüne ekle.
+İpucu: bakım eklerken „Sonraki bakım km” alanını doldur, uygulama sana hatırlatsın.
+Son bakım
+Henüz bakım yok.
+Bakım geçmişi
+Bakım yok. İlkini eklemek için + simgesine dokun.
+Bakım türü
+Küçük bakım (yağ ve filtreler)
+Büyük bakım (triger kayışı)
+Frenler
+Akü
+Klima
+Süspansiyon
+Debriyaj
+Elektrik
+Kaporta / boya
+Diğer
+Tarih *
+Tarih
+Kilometre *
+Fiyat
+Servis / usta
+Yapılan işlemler
+ör. 5W-30 yağ, yağ, hava, polen filtresi
+Sonraki bakım km
+ör. güncel + 15.000 km
+Sonraki bakım en geç
+Km veya tarih yaklaşınca uygulama seni uyarır
+Fiş (fotoğraf)
+Fişin fotoğrafını çek
+🔧 Sonraki bakım
+yakında
+gecikti
+tamam
+Ruhsat, sigorta, muayene ekle… + simgesine dokun.
+Yeşil: 30 günden fazla · Sarı: 30 güne kadar · Kırmızı: süresi doldu.
+Ne sona eriyor
+Ruhsat / MTV
+Zorunlu trafik sigortası
+Kasko
+Araç muayenesi
+Bakım
+Lastik değişimi (kış/yaz)
+Yangın söndürücü
+İlk yardım çantası
+Vinyet / otoyol ücreti
+Bitiş tarihi *
+Ödendi (fiyat)
+Masraflara eklenir
+Ödeme tarihi
+Not
+Fiş / poliçe (fotoğraf)
+ör. sigorta şirketi, poliçe no…
+Şu an araçta
+Lastik değiştirdiğinde (kış/yaz) kaydet, uygulama araçta ne olduğunu hatırlasın.
+Lastik geçmişi
+Kayıt yok. Satın alma veya değişim için + simgesine dokun.
+Yeni lastik alındı
+Kış lastikleri takıldı
+Yaz lastikleri takıldı
+Lastik rotasyonu
+Tamir / yama
+Balans
+Lastik tipi
+Kış
+Yaz
+Dört mevsim
+❄️ Kış
+☀️ Yaz
+Lastik markası ve modeli
+Ebat
+Üretim tarihi (DOT)
+ör. Michelin Alpin 6
+ör. 205/55 R16
+ör. 3824 = 2024'ün 38. haftası
+ör. lastikçi, nerede saklanıyor
+l / 100 km
+Toplam yakıt
+Toplam alınan yakıt
+Km başına maliyet
+Doğru tüketim için: her seferinde depoyu doldur ve kilometreyi gir.
+Yakıt alımları
+Yakıt alımı yok. Eklemek için + simgesine dokun.
+Litre *
+Litre
+Toplam ödenen
+🔧 Bakım
+📅 Yıllık özet
+Yıllık özet
+Gidilen
+Alınan yakıt
+Diğer (ruhsat, sigorta, …)
+Toplam
+Aylık ortalama
+Km başına maliyet
+Masraflar
+Tümü
+Diğer masraflar
++ Ekle
+Otopark, yıkama, otoyol, cezalar…
+Belgeler ve fotoğraflar
+Ruhsatın, poliçenin, servis fişlerinin fotoğrafını çek…
+Araç bilgileri
+Aracı düzenle
+🖨️ Yazdır / PDF
+Aracının tüm bilgileriyle düzenli bir rapor oluştur: bakımlar, lastikler, yakıt, hatırlatıcılar, masraflar ve fişler. Yazdır ya da PDF olarak kaydet.
+Yazdır / PDF kaydet
+⚙️ Aç
+Dil, para birimi, bildirimler ve yedek.
+⚙️ Ayarlar
+Dil
+Para birimi
+Bildirimler
+Telefonda hatırlatıcılar (ruhsat, sigorta, bakım)
+Bildirimler süre dolmadan bir ay, 7 gün ve 1 gün önce ve o gün saat 9'da gelir.
+Yedek
+Veriler yalnızca bu cihazda. Kaybetmemek veya başka telefona taşımak için ara sıra yedek al.
+Yedeği kaydet
+Yedeği yükle
+Sürüm
+Ücretsiz sürüm
+PRO yakında
+Sil
+Tür
+Otopark
+Yıkama
+Otoyol ücreti
+Ceza
+Donanım
+Tutar *
+Tutar
+Ne ekliyorsun?
+⛽ Yakıt alımı
+🛞 Lastikler (alım / değişim)
+⏰ Hatırlatıcı (ruhsat, sigorta…)
+💶 Diğer masraf
+📄 Belge / fotoğraf
+Yeni belge / fotoğraf
+Araç ruhsatı
+Sigorta poliçesi
+Fiş
+Muayene raporu
+Araç fotoğrafı
+Başlık
+Fotoğraf *
+Fotoğraf
+ör. Fiş – küçük bakım 2026
+Raporu yazdır
+Raporda ne olacağını seç.
+Hatırlatıcılar (ruhsat, sigorta…)
+Masraf özeti
+Fiş ve belge fotoğrafları
+Dönem
+Tüm yıllar
+Dosya istiyorsan telefonda yazdırma penceresinde „PDF olarak kaydet” seçeneğini seç.
+Yazdır
+Tamam
+CAR SERVICE BOOK · SERVİS KİTAPÇIĞI
+Bilgi
+Değer
+Marka ve model
+Sonraki bakım:
+Km
+Ne
+Ruhsat, sigorta ve diğer süreler
+Geçerlilik
+Durum
+Ödendi
+Toplam alınan yakıt:
+· Ödendi:
+· Ortalama tüketim:
+Fiyat/l
+Kategori
+TOPLAM
+Yıl
+Gidilen km
+Fişler ve belgeler
+Silmek istediğine emin misin?
+Bir fotoğraf seç.
+Belge silinsin mi?
+Bu, tüm mevcut verileri yedekle değiştirecek. Devam edilsin mi?
+Yedek yüklendi.
+Bu geçerli bir yedek dosyası değil.
+Fotoğrafı kaldır
+🧾 fiş
+Araç seç
+Bu fişi kaldır
+🔧 Bakım gecikti
+🔧 Bakım yakında
+Kapat
+Car Service Book - yedek
+Yedeği kaydet (ör. Google Drive'a ya da kendine gönder)
+İşleniyor…
+Aracının fotoğrafı
+Aracın tamamını yandan veya çaprazdan çek. Uygulama arka planı kaldırır, fotoğrafı netleştirir ve aracı ortalar.
+📷 Aracının fotoğrafını ekle
+$1 gün içinde
+$1 gün önce doldu
+bugün doluyor
+Masraflar $1 ›
+toplam $1
+$1 yakıt alımı
+$1 / km, $2 km
+$1 / km
+$1 km kaldı ($2 km'de)
+$1 km aşıldı
+en geç $1
+$1 tarihinde $2 km'de takıldı
+$1 tarihinde takıldı
+o zamandan beri $1 km
+Son alım: $1
+Rapor tarihi: $1
+Dönem: $1
+en fazla $1 araç
+Ücretsiz sürüm en fazla $1 araç saklar. Pro sürüm (yakında) aile veya şirket için sınırsız araç sunar.
+Yeni
+Düzenle
+bakım
+hatırlatıcı
+yakıt alımı
+lastikler
+masraf
+bir ay sonra doluyor
+7 gün sonra doluyor
+yarın doluyor
+bugün doluyor
+🔧 Bakım bir ay sonra
+🔧 Bakım 7 gün sonra
+🔧 Bakım yarın
+🔧 Bakım bugün
+bakım bir ay sonra
+bakım 7 gün sonra
+bakım yarın
+bakım bugün
+Yazdırma başarısız
+Yedek kaydedilmedi

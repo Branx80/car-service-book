@@ -1,0 +1,304 @@
+hu|Magyar|hu-HU
++ Új jármű hozzáadása
+Üdvözöl a Car Service Book
+Itt tarthatsz mindent az autódról: szervizek, kilométeróra, költségek, forgalmi, biztosítás és dokumentumok. Az adatok csak ezen az eszközön maradnak.
+Jármű hozzáadása
+Garázs
+Szervizek
+Emlékeztetők
+Gumik
+Üzemanyag
+Továbbiak
+Beállítások
+Hozzáadás
+Új jármű
+Márka *
+Modell *
+Márka
+Modell
+Ferdehátú
+Szedán
+Kombi
+SUV
+Egyterű
+Kupé
+Furgon
+Pickup
+Az autó színe
+Évjárat
+Benzin
+Dízel
+LPG
+CNG
+Hibrid
+Elektromos
+Rendszám
+Jelenlegi km-állás
+Alvázszám (VIN)
+Motor
+Szín neve (forgalmiból)
+Szín
+Vásárlás dátuma
+Mégse
+Mentés
+Válassz vagy írj be márkát
+Válassz vagy írj be modellt
+Fehér
+Ezüst
+Szürke
+Fekete
+Kék
+Világoskék
+Piros
+Bordó
+Zöld
+Sárga
+Narancs
+Barna
+pl. 1.6 TDI, 77 kW
+Garázsom
+Jármű hozzáadása
+További járművek
+Szerkesztés
+Km-állás
+Átlagfogyasztás
+100 km-en
+Szervizek száma
+Figyelem
+Hamarosan semmi sem jár le. 👍
+Add meg a forgalmi és a biztosítás dátumait az „Emlékeztetők” alatt.
+Tipp: szerviz rögzítésekor töltsd ki a „Következő szerviz km-nél” mezőt, és az app emlékeztet.
+Utolsó szerviz
+Még nincs szerviz.
+Szerviztörténet
+Nincs szerviz. Koppints a + jelre az elsőhöz.
+Szerviz típusa
+Kis szerviz (olaj és szűrők)
+Nagy szerviz (vezérműszíj)
+Fékek
+Akkumulátor
+Klíma
+Futómű
+Kuplung
+Elektromos rendszer
+Karosszéria / fényezés
+Egyéb
+Dátum *
+Dátum
+Km-állás *
+Ár
+Szerviz / szerelő
+Mit végeztek el
+pl. olaj 5W-30, olaj-, levegő-, utastérszűrő
+Következő szerviz km-nél
+pl. jelenlegi + 15 000 km
+Következő szerviz legkésőbb
+Az app szól, amikor közeleg a km vagy a dátum
+Számla (fotó)
+Fotózd le a számlát
+🔧 Következő szerviz
+hamarosan
+lejárt
+rendben
+Add hozzá a forgalmit, biztosítást, műszakit… Koppints a + jelre.
+Zöld: több mint 30 nap · Sárga: legfeljebb 30 nap · Piros: lejárt.
+Mi jár le
+Forgalmi / regisztráció
+Kötelező biztosítás
+Casco
+Műszaki vizsga
+Szerviz
+Gumicsere (téli/nyári)
+Tűzoltó készülék
+Elsősegélydoboz
+Matrica / útdíj
+Lejárati dátum *
+Fizetve (ár)
+Beleszámít a költségekbe
+Fizetés dátuma
+Megjegyzés
+Számla / kötvény (fotó)
+pl. biztosító, kötvényszám…
+Most az autón
+Jegyezd fel, amikor gumit cserélsz (téli/nyári), és az app megjegyzi, mi van az autón.
+Gumitörténet
+Nincs bejegyzés. Koppints a + jelre vásárláshoz vagy cseréhez.
+Új gumik vásárlása
+Téli gumi felszerelése
+Nyári gumi felszerelése
+Gumik körbecserélése
+Javítás
+Centrírozás
+Gumi típusa
+Téli
+Nyári
+Négyévszakos
+❄️ Téli
+☀️ Nyári
+Gumi márkája és típusa
+Méret
+Gyártási dátum (DOT)
+pl. Michelin Alpin 6
+pl. 205/55 R16
+pl. 3824 = 2024. 38. hét
+pl. gumis, hol tárolják
+l / 100 km
+Üzemanyag összesen
+Összesen tankolva
+Költség km-enként
+A pontos fogyasztáshoz: mindig tankolj tele, és írd be a km-állást.
+Tankolások
+Nincs tankolás. Koppints a + jelre.
+Liter *
+Liter
+Összesen fizetve
+🔧 Szerviz
+📅 Éves áttekintés
+Éves áttekintés
+Megtett út
+Tankolt üzemanyag
+Egyéb (forg., bizt., …)
+Összesen
+Havi átlag
+Költség km-enként
+Költségek
+Mind
+Egyéb költségek
++ Hozzáadás
+Parkolás, mosás, útdíj, bírság…
+Dokumentumok és fotók
+Fotózd le a forgalmit, a kötvényt, a szervizszámlákat…
+Jármű adatai
+Jármű szerkesztése
+🖨️ Nyomtatás / PDF
+Készíts áttekinthető jelentést az autó összes adatával: szervizek, gumik, üzemanyag, emlékeztetők, költségek és számlák. Nyomtasd ki vagy mentsd PDF-ként.
+Nyomtatás / PDF mentése
+⚙️ Megnyitás
+Nyelv, pénznem, értesítések és biztonsági mentés.
+⚙️ Beállítások
+Nyelv
+Pénznem
+Értesítések
+Emlékeztetők a telefonon (forgalmi, biztosítás, szerviz)
+Az értesítések egy hónappal, 7 nappal és 1 nappal előtte, valamint aznap érkeznek, 9 órakor.
+Biztonsági mentés
+Az adatok csak ezen az eszközön vannak. Időnként készíts mentést, hogy ne veszítsd el őket, vagy hogy átvidd másik telefonra.
+Mentés készítése
+Mentés betöltése
+Verzió
+Ingyenes verzió
+PRO hamarosan
+Törlés
+Típus
+Parkolás
+Mosás
+Útdíj
+Bírság
+Felszerelés
+Összeg *
+Összeg
+Mit adsz hozzá?
+⛽ Tankolás
+🛞 Gumik (vásárlás / csere)
+⏰ Emlékeztető (forgalmi, biztosítás…)
+💶 Egyéb költség
+📄 Dokumentum / fotó
+Új dokumentum / fotó
+Forgalmi engedély
+Biztosítási kötvény
+Számla
+Műszaki vizsga jegyzőkönyv
+Fotó az autóról
+Cím
+Fotó *
+Fotó
+pl. Számla – kis szerviz 2026
+Jelentés nyomtatása
+Válaszd ki, mi kerüljön a jelentésbe.
+Emlékeztetők (forgalmi, biztosítás…)
+Költségösszesítő
+Számlák és dokumentumok fotói
+Időszak
+Minden év
+A telefonon a nyomtatási ablakban válaszd a „Mentés PDF-ként” lehetőséget, ha fájlt szeretnél.
+Nyomtatás
+OK
+CAR SERVICE BOOK · SZERVIZKÖNYV
+Adat
+Érték
+Márka és modell
+Következő szerviz:
+Km
+Mi
+Forgalmi, biztosítás és egyéb határidők
+Érvényes
+Állapot
+Fizetve
+Összesen tankolva:
+· Fizetve:
+· Átlagfogyasztás:
+Ár/l
+Kategória
+ÖSSZESEN
+Év
+Megtett km
+Számlák és dokumentumok
+Biztosan törlöd?
+Válassz egy fotót.
+Törlöd a dokumentumot?
+Ez az összes jelenlegi adatot a mentésre cseréli. Folytatod?
+Mentés betöltve.
+Ez nem érvényes mentésfájl.
+Fotó eltávolítása
+🧾 számla
+Jármű kiválasztása
+Számla eltávolítása
+🔧 Szerviz lejárt
+🔧 Szerviz hamarosan
+Bezárás
+Car Service Book - mentés
+Mentés (pl. Google Drive-ra vagy küldd el magadnak)
+Feldolgozás…
+Az autód fotója
+Fotózd le az egész autót oldalról vagy ferdén. Az app eltávolítja a hátteret, élesíti a képet és középre teszi az autót.
+📷 Fotó hozzáadása az autóról
+$1 nap múlva
+$1 napja lejárt
+ma jár le
+Költségek $1 ›
+összesen $1
+$1 tankolás
+$1 / km, $2 km
+$1 / km
+még $1 km ($2 km-nél)
+$1 km-rel túllépve
+legkésőbb $1
+felszerelve $1, $2 km-nél
+felszerelve $1
+azóta $1 km
+Utolsó vásárlás: $1
+Jelentés: $1
+Időszak: $1
+legfeljebb $1 jármű
+Az ingyenes verzió legfeljebb $1 járművet tárol. A Pro verzió (hamarosan) korlátlan számú járművet enged a családnak vagy cégnek.
+Új
+Szerkesztés
+szerviz
+emlékeztető
+tankolás
+gumik
+költség
+egy hónap múlva lejár
+7 nap múlva lejár
+holnap lejár
+ma lejár
+🔧 Szerviz egy hónap múlva
+🔧 Szerviz 7 nap múlva
+🔧 Szerviz holnap
+🔧 Szerviz ma
+szerviz egy hónap múlva
+szerviz 7 nap múlva
+szerviz holnap
+szerviz ma
+A nyomtatás nem sikerült
+A mentés nem készült el

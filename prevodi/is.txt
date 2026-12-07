@@ -1,0 +1,304 @@
+is|Íslenska|is-IS
++ Bæta við nýju ökutæki
+Velkomin í Car Service Book
+Geymdu allt um bílinn þinn hér: þjónustu, kílómetrastöðu, kostnað, skráningu, tryggingar og skjöl. Gögnin þín verða aðeins á þessu tæki.
+Bættu við ökutækinu þínu
+Bílskúr
+Þjónusta
+Áminningar
+Dekk
+Eldsneyti
+Meira
+Stillingar
+Bæta við
+Nýtt ökutæki
+Tegund *
+Gerð *
+Tegund
+Gerð
+Hlaðbakur
+Fólksbíll
+Skutbíll
+Jeppi (SUV)
+Fjölnotabíll
+Sportbíll (coupé)
+Sendibíll
+Pallbíll
+Litur bílsins
+Árgerð
+Bensín
+Dísil
+LPG
+Metan (CNG)
+Tvinnbíll
+Rafmagn
+Bílnúmer
+Núverandi kílómetrastaða
+Verksmiðjunúmer (VIN)
+Vél
+Heiti litar (úr skráningarskírteini)
+Litur
+Kaupdagur
+Hætta við
+Vista
+Veldu eða skrifaðu tegund
+Veldu eða skrifaðu gerð
+Hvítur
+Silfur
+Grár
+Svartur
+Blár
+Ljósblár
+Rauður
+Vínrauður
+Grænn
+Gulur
+Appelsínugulur
+Brúnn
+t.d. 1.6 TDI, 77 kW
+Bílskúrinn minn
+Bæta við ökutæki
+Bæta við fleiri ökutækjum
+Breyta
+Kílómetrastaða
+Meðaleyðsla
+á 100 km
+Þjónusta
+Athugið
+Ekkert rennur út á næstunni. 👍
+Bættu við dagsetningum skráningar og trygginga undir „Áminningar“.
+Ábending: þegar þú bætir við þjónustu, fylltu út „Næsta þjónusta við km“ og appið minnir þig á.
+Síðasta þjónusta
+Engin þjónusta enn.
+Þjónustusaga
+Engin þjónusta. Ýttu á + til að bæta við þeirri fyrstu.
+Tegund þjónustu
+Lítil þjónusta (olía og síur)
+Stór þjónusta (tímareim)
+Bremsur
+Rafgeymir
+Loftkæling
+Fjöðrun
+Kúpling
+Rafkerfi
+Yfirbygging / lakk
+Annað
+Dagsetning *
+Dagsetning
+Kílómetrastaða *
+Verð
+Verkstæði / bifvélavirki
+Hvað var gert
+t.d. olía 5W-30, olíu-, loft- og frjókornasía
+Næsta þjónusta við km
+t.d. núverandi + 15.000 km
+Næsta þjónusta í síðasta lagi
+Appið minnir þig á þegar km eða dagsetning nálgast
+Kvittun (mynd)
+Taktu mynd af kvittuninni
+🔧 Næsta þjónusta
+bráðum
+komin fram yfir
+Í lagi
+Bættu við skráningu, tryggingu, skoðun… Ýttu á +.
+Grænt: meira en 30 dagar · Gult: allt að 30 dagar · Rautt: útrunnið.
+Hvað rennur út
+Skráning
+Ábyrgðartrygging
+Kaskótrygging
+Aðalskoðun
+Þjónusta
+Dekkjaskipti (vetur/sumar)
+Slökkvitæki
+Sjúkrakassi
+Vegtollur
+Gildistími *
+Greitt (verð)
+Talið með í kostnaði
+Greiðsludagur
+Athugasemd
+Kvittun / tryggingaskírteini (mynd)
+t.d. tryggingafélag, skírteinisnr…
+Á bílnum núna
+Skráðu þegar þú skiptir um dekk (vetur/sumar) og appið man hvað er undir bílnum.
+Dekkjasaga
+Engar færslur. Ýttu á + til að skrá kaup eða skipti.
+Ný dekk keypt
+Vetrardekk sett undir
+Sumardekk sett undir
+Dekkjavíxlun
+Viðgerð / bót
+Jafnvægisstilling
+Tegund dekkja
+Vetur
+Sumar
+Heilsárs
+❄️ Vetur
+☀️ Sumar
+Tegund og gerð dekkja
+Stærð
+Framleiðsludagur (DOT)
+t.d. Michelin Alpin 6
+t.d. 205/55 R16
+t.d. 3824 = vika 38 árið 2024
+t.d. dekkjaverkstæði, hvar þau eru geymd
+l / 100 km
+Heildareldsneytiskostnaður
+Samtals tankað
+Kostnaður á km
+Fyrir nákvæma eyðslu: fylltu tankinn í hvert sinn og sláðu inn kílómetrastöðu.
+Áfyllingar
+Engar áfyllingar. Ýttu á + til að bæta við.
+Lítrar *
+Lítrar
+Samtals greitt
+🔧 Þjónusta
+📅 Ársyfirlit
+Ársyfirlit
+Ekið
+Eldsneyti tankað
+Annað (skrán., trygging, …)
+Samtals
+Mánaðarmeðaltal
+Kostnaður á km
+Kostnaður
+Allt
+Annar kostnaður
++ Bæta við
+Bílastæði, bílaþvottur, vegtollar, sektir…
+Skjöl og myndir
+Taktu mynd af skráningarskírteini, tryggingaskírteini, þjónustukvittunum…
+Upplýsingar um ökutæki
+Breyta ökutæki
+🖨️ Prenta / PDF
+Búðu til snyrtilega skýrslu með öllum gögnum bílsins: þjónustu, dekkjum, eldsneyti, áminningum, kostnaði og kvittunum. Prentaðu hana eða vistaðu sem PDF.
+Prenta / vista PDF
+⚙️ Opna
+Tungumál, gjaldmiðill, tilkynningar og afrit.
+⚙️ Stillingar
+Tungumál
+Gjaldmiðill
+Tilkynningar
+Áminningar í símanum (skráning, trygging, þjónusta)
+Áminningar berast mánuði, 7 dögum og 1 degi áður, og á deginum sjálfum, kl. 9.
+Afrit
+Gögnin þín eru aðeins á þessu tæki. Vistaðu afrit af og til svo þú týnir þeim ekki, eða til að færa þau í annan síma.
+Vista afrit
+Endurheimta afrit
+Útgáfa
+Ókeypis útgáfa
+PRO væntanlegt
+Eyða
+Tegund
+Bílastæði
+Bílaþvottur
+Vegtollur
+Sekt
+Búnaður
+Upphæð *
+Upphæð
+Hverju bætir þú við?
+⛽ Áfylling
+🛞 Dekk (kaup / skipti)
+⏰ Áminning (skráning, trygging…)
+💶 Annar kostnaður
+📄 Skjal / mynd
+Nýtt skjal / mynd
+Skráningarskírteini
+Tryggingaskírteini
+Kvittun
+Skoðunarvottorð
+Mynd af bílnum
+Titill
+Mynd *
+Mynd
+t.d. Kvittun – lítil þjónusta 2026
+Prenta skýrslu
+Veldu hvað fer í skýrsluna.
+Áminningar (skráning, trygging…)
+Kostnaðaryfirlit
+Myndir af kvittunum og skjölum
+Tímabil
+Öll ár
+Í símanum: veldu „Vista sem PDF“ í prentglugganum ef þú vilt skrá.
+Prenta
+Í lagi
+ÞJÓNUSTUBÓK BÍLSINS
+Atriði
+Gildi
+Tegund og gerð
+Næsta þjónusta:
+Km
+Hvað
+Skráning, trygging og aðrir frestir
+Gildir til
+Staða
+Greitt
+Samtals tankað:
+· Greitt:
+· Meðaleyðsla:
+Verð/l
+Flokkur
+SAMTALS
+Ár
+Eknir km
+Kvittanir og skjöl
+Ertu viss um að þú viljir eyða þessu?
+Veldu mynd.
+Eyða skjali?
+Þetta kemur í stað allra núverandi gagna með afritinu. Halda áfram?
+Afrit endurheimt.
+Þetta er ekki gild afritsskrá.
+Fjarlægja mynd
+🧾 kvittun
+Veldu ökutæki
+Fjarlægja þessa kvittun
+🔧 Þjónusta komin fram yfir
+🔧 Þjónusta bráðum
+Loka
+Car Service Book - afrit
+Vista afrit (t.d. á Google Drive eða senda sjálfum þér)
+Vinn úr…
+Mynd af bílnum þínum
+Taktu mynd af öllum bílnum frá hlið eða á ská. Appið fjarlægir bakgrunninn, skerpir myndina og setur bílinn í miðjuna.
+📷 Bættu við mynd af bílnum þínum
+eftir $1 d
+rann út fyrir $1 d
+rennur út í dag
+Kostnaður $1 ›
+samtals $1
+$1 áfyllingar
+$1 / km, $2 km
+$1 / km
+$1 km eftir (við $2 km)
+komin $1 km fram yfir
+í síðasta lagi $1
+sett undir $1 við $2 km
+sett undir $1
+$1 km eknir síðan
+Síðustu kaup: $1
+Skýrsla frá $1
+Tímabil: $1
+allt að $1 ökutæki
+Ókeypis útgáfan geymir allt að $1 ökutæki. Pro-útgáfan (væntanleg) leyfir ótakmarkaðan fjölda ökutækja fyrir fjölskylduna eða fyrirtækið.
+Nýtt
+Breyta
+þjónusta
+áminning
+áfylling
+dekk
+kostnaður
+rennur út eftir mánuð
+rennur út eftir 7 daga
+rennur út á morgun
+rennur út í dag
+🔧 Þjónusta eftir mánuð
+🔧 Þjónusta eftir 7 daga
+🔧 Þjónusta á morgun
+🔧 Þjónusta í dag
+þjónusta eftir mánuð
+þjónusta eftir 7 daga
+þjónusta á morgun
+þjónusta í dag
+Prentun mistókst
+Afrit var ekki vistað

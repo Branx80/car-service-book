@@ -1,0 +1,304 @@
+da|Dansk|da-DK
++ Tilføj nyt køretøj
+Velkommen til Car Service Book
+Gem alt om din bil her: service, kilometerstand, udgifter, registrering, forsikring og dokumenter. Dine data bliver kun på denne enhed.
+Tilføj dit køretøj
+Garage
+Service
+Påmindelser
+Dæk
+Brændstof
+Mere
+Indstillinger
+Tilføj
+Nyt køretøj
+Mærke *
+Model *
+Mærke
+Model
+Hatchback
+Sedan
+Stationcar
+SUV
+MPV
+Coupé
+Varevogn
+Pickup
+Bilens farve
+År
+Benzin
+Diesel
+LPG
+CNG
+Hybrid
+El
+Nummerplade
+Aktuel kilometerstand
+Stelnummer (VIN)
+Motor
+Farvenavn (fra registreringsattesten)
+Farve
+Købsdato
+Annuller
+Gem
+Vælg eller skriv et mærke
+Vælg eller skriv en model
+Hvid
+Sølv
+Grå
+Sort
+Blå
+Lyseblå
+Rød
+Bordeaux
+Grøn
+Gul
+Orange
+Brun
+f.eks. 1.6 TDI, 77 kW
+Min garage
+Tilføj køretøj
+Tilføj flere køretøjer
+Rediger
+Kilometerstand
+Gennemsnitligt forbrug
+pr. 100 km
+Service
+Bemærk
+Intet udløber snart. 👍
+Tilføj datoer for registrering og forsikring under “Påmindelser”.
+Tip: når du tilføjer en service, så udfyld “Næste service ved km”, så minder appen dig.
+Seneste service
+Ingen service endnu.
+Servicehistorik
+Ingen service. Tryk på + for at tilføje den første.
+Servicetype
+Lille service (olie og filtre)
+Stor service (tandrem)
+Bremser
+Batteri
+Aircondition
+Undervogn
+Kobling
+Elektrisk
+Karosseri / lak
+Andet
+Dato *
+Dato
+Kilometerstand *
+Pris
+Værksted / mekaniker
+Hvad blev lavet
+f.eks. olie 5W-30, olie-, luft- og kabinefilter
+Næste service ved km
+f.eks. nuværende + 15.000 km
+Næste service senest
+Appen minder dig, når km eller dato nærmer sig
+Kvittering (foto)
+Tag et foto af kvitteringen
+🔧 Næste service
+snart
+overskredet
+OK
+Tilføj registrering, forsikring, syn… Tryk på +.
+Grøn: mere end 30 dage · Gul: op til 30 dage · Rød: udløbet.
+Hvad udløber
+Registrering
+Ansvarsforsikring
+Kaskoforsikring
+Syn
+Service
+Dækskifte (vinter/sommer)
+Ildslukker
+Førstehjælpskasse
+Vignet / vejafgift
+Udløbsdato *
+Betalt (pris)
+Medregnes i udgifter
+Betalingsdato
+Note
+Kvittering / police (foto)
+f.eks. forsikringsselskab, policenr…
+På bilen nu
+Notér, når du skifter dæk (vinter/sommer), så husker appen, hvad der sidder på bilen.
+Dækhistorik
+Ingen poster. Tryk på + for at notere et køb eller skifte.
+Nye dæk købt
+Vinterdæk monteret
+Sommerdæk monteret
+Dækrotation
+Reparation / lapning
+Afbalancering
+Dæktype
+Vinter
+Sommer
+Helårs
+❄️ Vinter
+☀️ Sommer
+Dækmærke og model
+Størrelse
+Produktionsdato (DOT)
+f.eks. Michelin Alpin 6
+f.eks. 205/55 R16
+f.eks. 3824 = uge 38 i 2024
+f.eks. dækcenter, hvor de opbevares
+l / 100 km
+Samlet brændstofudgift
+Tanket i alt
+Pris pr. km
+For præcist forbrug: fyld tanken hver gang og indtast kilometerstanden.
+Tankninger
+Ingen tankninger. Tryk på + for at tilføje.
+Liter *
+Liter
+Betalt i alt
+🔧 Service
+📅 Årsoversigt
+Årsoversigt
+Kørt
+Tanket brændstof
+Andet (reg., forsikring, …)
+I alt
+Månedligt gennemsnit
+Pris pr. km
+Udgifter
+Alle
+Andre udgifter
++ Tilføj
+Parkering, bilvask, bompenge, bøder…
+Dokumenter og fotos
+Fotografér registreringsattest, police, servicekvitteringer…
+Køretøjsdata
+Rediger køretøj
+🖨️ Udskriv / PDF
+Lav en pæn rapport med alle bilens data: service, dæk, brændstof, påmindelser, udgifter og kvitteringer. Udskriv den eller gem som PDF.
+Udskriv / gem PDF
+⚙️ Åbn
+Sprog, valuta, notifikationer og backup.
+⚙️ Indstillinger
+Sprog
+Valuta
+Notifikationer
+Påmindelser på telefonen (registrering, forsikring, service)
+Påmindelser kommer en måned, 7 dage og 1 dag før samt på selve dagen kl. 9.
+Backup
+Dine data findes kun på denne enhed. Gem en backup engang imellem, så du ikke mister dem, eller for at flytte dem til en anden telefon.
+Gem backup
+Gendan backup
+Version
+Gratis version
+PRO kommer snart
+Slet
+Type
+Parkering
+Bilvask
+Bompenge
+Bøde
+Udstyr
+Beløb *
+Beløb
+Hvad tilføjer du?
+⛽ Tankning
+🛞 Dæk (køb / skifte)
+⏰ Påmindelse (registrering, forsikring…)
+💶 Anden udgift
+📄 Dokument / foto
+Nyt dokument / foto
+Registreringsattest
+Forsikringspolice
+Kvittering
+Synsrapport
+Foto af bilen
+Titel
+Foto *
+Foto
+f.eks. Kvittering – lille service 2026
+Udskriv rapport
+Vælg, hvad der skal med i rapporten.
+Påmindelser (registrering, forsikring…)
+Udgiftsoversigt
+Fotos af kvitteringer og dokumenter
+Periode
+Alle år
+På telefonen: vælg “Gem som PDF” i udskriftsvinduet, hvis du vil have en fil.
+Udskriv
+OK
+BILENS SERVICEBOG
+Post
+Værdi
+Mærke og model
+Næste service:
+Km
+Hvad
+Registrering, forsikring og andre frister
+Gyldig til
+Status
+Betalt
+Tanket i alt:
+· Betalt:
+· Gennemsnitligt forbrug:
+Pris/l
+Kategori
+I ALT
+År
+Kørte km
+Kvitteringer og dokumenter
+Er du sikker på, at du vil slette dette?
+Vælg et foto.
+Slet dokument?
+Dette erstatter alle nuværende data med backuppen. Fortsæt?
+Backup gendannet.
+Dette er ikke en gyldig backupfil.
+Fjern foto
+🧾 kvittering
+Vælg køretøj
+Fjern denne kvittering
+🔧 Service overskredet
+🔧 Service snart
+Luk
+Car Service Book - backup
+Gem backup (f.eks. på Google Drive eller send til dig selv)
+Behandler…
+Foto af din bil
+Fotografér hele bilen fra siden eller skråt. Appen fjerner baggrunden, gør billedet skarpere og centrerer bilen.
+📷 Tilføj et foto af din bil
+om $1 d
+udløb for $1 d siden
+udløber i dag
+Udgifter $1 ›
+i alt $1
+$1 tankninger
+$1 / km, $2 km
+$1 / km
+$1 km tilbage (ved $2 km)
+overskredet med $1 km
+senest $1
+monteret $1 ved $2 km
+monteret $1
+$1 km kørt siden
+Seneste køb: $1
+Rapport fra $1
+Periode: $1
+op til $1 køretøjer
+Gratisversionen gemmer op til $1 køretøjer. Pro-versionen (kommer snart) giver ubegrænset antal køretøjer til familien eller firmaet.
+Ny
+Rediger
+service
+påmindelse
+tankning
+dæk
+udgift
+udløber om en måned
+udløber om 7 dage
+udløber i morgen
+udløber i dag
+🔧 Service om en måned
+🔧 Service om 7 dage
+🔧 Service i morgen
+🔧 Service i dag
+service om en måned
+service om 7 dage
+service i morgen
+service i dag
+Udskrivning mislykkedes
+Backup blev ikke gemt

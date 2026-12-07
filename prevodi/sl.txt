@@ -1,0 +1,304 @@
+sl|Slovenščina|sl-SI
++ Dodaj novo vozilo
+Dobrodošli v Car Service Book
+Tu hraniš vse o svojem avtu: servise, kilometrino, stroške, registracijo, zavarovanje in dokumente. Podatki ostanejo samo na tej napravi.
+Dodaj svoje vozilo
+Garaža
+Servisi
+Opomniki
+Pnevmatike
+Gorivo
+Več
+Nastavitve
+Dodaj
+Novo vozilo
+Znamka *
+Model *
+Znamka
+Model
+Kombilimuzina
+Limuzina
+Karavan
+SUV
+Enoprostorec
+Kupe
+Kombi
+Pick-up
+Barva avta
+Letnik
+Bencin
+Dizel
+Avtoplin (LPG)
+Metan (CNG)
+Hibrid
+Električni
+Registrska številka
+Trenutna kilometrina
+Številka šasije (VIN)
+Motor
+Ime barve (iz prometnega dovoljenja)
+Barva
+Datum nakupa
+Prekliči
+Shrani
+Izberi ali vpiši znamko
+Izberi ali vpiši model
+Bela
+Srebrna
+Siva
+Črna
+Modra
+Svetlo modra
+Rdeča
+Bordo
+Zelena
+Rumena
+Oranžna
+Rjava
+npr. 1.6 TDI, 77 kW
+Moja garaža
+Dodaj vozilo
+Dodaj več vozil
+Uredi
+Kilometrina
+Povprečna poraba
+na 100 km
+Število servisov
+Pozor
+Nič ne poteče kmalu. 👍
+Dodaj datume registracije in zavarovanja v „Opomniki”.
+Nasvet: ko vpišeš servis, izpolni „Naslednji servis pri km” in aplikacija te bo opomnila.
+Zadnji servis
+Še ni vpisanih servisov.
+Zgodovina servisov
+Ni servisov. Pritisni + za prvega.
+Vrsta servisa
+Mali servis (olje in filtri)
+Veliki servis (zobati jermen)
+Zavore
+Akumulator
+Klima
+Podvozje / vzmetenje
+Sklopka
+Elektrika
+Kleparstvo / lakiranje
+Drugo
+Datum *
+Datum
+Kilometrina *
+Cena
+Servis / mehanik
+Kaj je bilo narejeno
+npr. olje 5W-30, filter olja, zraka, kabine
+Naslednji servis pri km
+npr. trenutna + 15.000 km
+Naslednji servis najpozneje
+Aplikacija te bo opomnila, ko se približajo km ali datum
+Račun (slika)
+Fotografiraj račun
+🔧 Naslednji servis
+kmalu
+zamuja
+v redu
+Dodaj registracijo, zavarovanje, tehnični… Pritisni +.
+Zeleno: več kot 30 dni · Rumeno: do 30 dni · Rdeče: poteklo.
+Kaj poteče
+Registracija
+Obvezno zavarovanje
+Kasko zavarovanje
+Tehnični pregled
+Servis
+Menjava pnevmatik (zimske/letne)
+Gasilni aparat
+Prva pomoč (torbica)
+Vinjeta / cestnina
+Datum poteka *
+Plačano (cena)
+Šteje v stroške
+Datum plačila
+Opomba
+Račun / polica (slika)
+npr. zavarovalnica, št. police…
+Trenutno na avtu
+Vpiši, ko menjaš pnevmatike (zimske/letne), in aplikacija si bo zapomnila, kaj je na avtu.
+Zgodovina pnevmatik
+Ni vnosov. Pritisni + za nakup ali menjavo.
+Nakup novih pnevmatik
+Montaža zimskih
+Montaža letnih
+Rotacija pnevmatik
+Popravilo / krpanje
+Centriranje
+Vrsta pnevmatik
+Zimske
+Letne
+Celoletne
+❄️ Zimske
+☀️ Letne
+Znamka in model pnevmatike
+Dimenzija
+Datum izdelave (DOT)
+npr. Michelin Alpin 6
+npr. 205/55 R16
+npr. 3824 = 38. teden 2024
+npr. vulkanizer, kje so shranjene
+l / 100 km
+Skupaj za gorivo
+Skupaj natočeno
+Cena na km
+Za točno porabo: vsakič natoči poln rezervoar in vpiši kilometrino.
+Točenja
+Ni točenj. Pritisni + za dodajanje.
+Litrov *
+Litrov
+Skupaj plačano
+🔧 Servis
+📅 Letni pregled
+Letni pregled
+Prevoženo
+Natočeno goriva
+Drugo (reg., zav., …)
+Skupaj
+Mesečno povprečje
+Strošek na km
+Stroški
+Vse
+Drugi stroški
++ Dodaj
+Parkiranje, pranje, cestnina, kazni…
+Dokumenti in slike
+Fotografiraj prometno dovoljenje, polico, račune servisa…
+Podatki o vozilu
+Uredi vozilo
+🖨️ Tiskanje / PDF
+Ustvari pregledno poročilo z vsemi podatki o avtu: servisi, pnevmatike, gorivo, opomniki, stroški in računi. Natisni ga ali shrani kot PDF.
+Natisni / shrani PDF
+⚙️ Odpri
+Jezik, valuta, obvestila in varnostna kopija.
+⚙️ Nastavitve
+Jezik
+Valuta
+Obvestila
+Opomniki na telefonu (registracija, zavarovanje, servis)
+Obvestila pridejo mesec dni, 7 dni in dan pred potekom ter na sam dan, ob 9. uri.
+Varnostna kopija
+Podatki so samo na tej napravi. Občasno shrani kopijo, da jih ne izgubiš ali da jih preneseš na drug telefon.
+Shrani kopijo
+Naloži kopijo
+Različica
+Brezplačna različica
+PRO kmalu
+Izbriši
+Vrsta
+Parkiranje
+Pranje
+Cestnina
+Kazen
+Oprema
+Znesek *
+Znesek
+Kaj dodajaš?
+⛽ Točenje goriva
+🛞 Pnevmatike (nakup / menjava)
+⏰ Opomnik (registracija, zavarovanje…)
+💶 Drug strošek
+📄 Dokument / slika
+Nov dokument / slika
+Prometno dovoljenje
+Zavarovalna polica
+Račun
+Zapisnik tehničnega pregleda
+Fotografija avta
+Naziv
+Slika *
+Slika
+npr. Račun – mali servis 2026
+Tiskanje poročila
+Izberi, kaj gre v poročilo.
+Opomniki (registracija, zavarovanje…)
+Pregled stroškov
+Slike računov in dokumentov
+Obdobje
+Vsa leta
+Na telefonu v oknu za tiskanje izberi „Shrani kot PDF”, če želiš datoteko.
+Natisni
+V redu
+CAR SERVICE BOOK · SERVISNA KNJIŽICA
+Podatek
+Vrednost
+Znamka in model
+Naslednji servis:
+Km
+Kaj
+Registracija, zavarovanje in drugi roki
+Velja do
+Stanje
+Plačano
+Skupaj natočeno:
+· Plačano:
+· Povprečna poraba:
+Cena/l
+Kategorija
+SKUPAJ
+Leto
+Prevoženi km
+Računi in dokumenti
+Ali res želiš izbrisati?
+Izberi sliko.
+Izbrišem dokument?
+To bo zamenjalo vse trenutne podatke s podatki iz kopije. Nadaljujem?
+Kopija je naložena.
+To ni veljavna datoteka kopije.
+Odstrani sliko
+🧾 račun
+Izberi vozilo
+Odstrani ta račun
+🔧 Servis zamuja
+🔧 Servis bo kmalu
+Zapri
+Car Service Book - kopija
+Shrani kopijo (npr. na Google Drive ali pošlji sebi)
+Obdelujem…
+Slika tvojega avta
+Fotografiraj cel avto s strani ali poševno. Aplikacija sama odstrani ozadje, izostri sliko in postavi avto na sredino.
+📷 Dodaj sliko svojega avta
+čez $1 d
+poteklo pred $1 d
+poteče danes
+Stroški $1 ›
+skupaj $1
+$1 točenj
+$1 / km, $2 km
+$1 / km
+še $1 km (pri $2 km)
+prekoračeno za $1 km
+najpozneje $1
+montirane $1 pri $2 km
+montirane $1
+od takrat prevoženo $1 km
+Zadnji nakup: $1
+Poročilo z dne $1
+Obdobje: $1
+do $1 vozil
+Brezplačna različica hrani do $1 vozil. Različica Pro (kmalu) omogoča neomejeno število vozil za družino ali podjetje.
+Novo
+Uredi
+servis
+opomnik
+točenje goriva
+pnevmatike
+strošek
+poteče čez mesec dni
+poteče čez 7 dni
+poteče jutri
+poteče danes
+🔧 Servis čez mesec dni
+🔧 Servis čez 7 dni
+🔧 Servis jutri
+🔧 Servis danes
+servis čez mesec dni
+servis čez 7 dni
+servis jutri
+servis danes
+Tiskanje ni uspelo
+Kopija ni shranjena

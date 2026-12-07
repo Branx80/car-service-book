@@ -1,0 +1,304 @@
+lt|Lietuvių|lt-LT
++ Pridėti naują transporto priemonę
+Sveiki atvykę į Car Service Book
+Laikykite čia viską apie savo automobilį: aptarnavimus, ridą, išlaidas, registraciją, draudimą ir dokumentus. Duomenys lieka tik šiame įrenginyje.
+Pridėkite savo transporto priemonę
+Garažas
+Aptarnavimai
+Priminimai
+Padangos
+Kuras
+Daugiau
+Nustatymai
+Pridėti
+Nauja transporto priemonė
+Markė *
+Modelis *
+Markė
+Modelis
+Hečbekas
+Sedanas
+Universalas
+Visureigis (SUV)
+Vienatūris
+Kupė
+Furgonas
+Pikapas
+Automobilio spalva
+Metai
+Benzinas
+Dyzelinas
+Suskystintos dujos (LPG)
+Suslėgtos dujos (CNG)
+Hibridas
+Elektrinis
+Valstybinis numeris
+Dabartinė rida
+VIN kodas
+Variklis
+Spalvos pavadinimas (iš registracijos liudijimo)
+Spalva
+Pirkimo data
+Atšaukti
+Išsaugoti
+Pasirinkite arba įrašykite markę
+Pasirinkite arba įrašykite modelį
+Balta
+Sidabrinė
+Pilka
+Juoda
+Mėlyna
+Šviesiai mėlyna
+Raudona
+Bordo
+Žalia
+Geltona
+Oranžinė
+Ruda
+pvz. 1.6 TDI, 77 kW
+Mano garažas
+Pridėti transporto priemonę
+Pridėti daugiau transporto priemonių
+Redaguoti
+Rida
+Vidutinės sąnaudos
+100 km
+Aptarnavimai
+Dėmesio
+Niekas greitai nesibaigia. 👍
+Pridėkite registracijos ir draudimo datas skiltyje „Priminimai“.
+Patarimas: pridėdami aptarnavimą, užpildykite „Kitas aptarnavimas ties km“ ir programėlė jums primins.
+Paskutinis aptarnavimas
+Aptarnavimų dar nėra.
+Aptarnavimų istorija
+Aptarnavimų nėra. Bakstelėkite +, kad pridėtumėte pirmą.
+Aptarnavimo tipas
+Mažas aptarnavimas (alyva ir filtrai)
+Didelis aptarnavimas (paskirstymo diržas)
+Stabdžiai
+Akumuliatorius
+Kondicionierius
+Važiuoklė
+Sankaba
+Elektra
+Kėbulas / dažai
+Kita
+Data *
+Data
+Rida *
+Kaina
+Servisas / meistras
+Kas atlikta
+pvz. alyva 5W-30, alyvos, oro ir salono filtrai
+Kitas aptarnavimas ties km
+pvz. dabartinė + 15 000 km
+Kitas aptarnavimas ne vėliau kaip
+Programėlė primins, kai artės km ar data
+Kvitas (nuotrauka)
+Nufotografuokite kvitą
+🔧 Kitas aptarnavimas
+greitai
+vėluoja
+Gerai
+Pridėkite registraciją, draudimą, techninę apžiūrą… Bakstelėkite +.
+Žalia: daugiau nei 30 dienų · Geltona: iki 30 dienų · Raudona: pasibaigė.
+Kas baigiasi
+Registracija
+Civilinės atsakomybės draudimas
+KASKO draudimas
+Techninė apžiūra
+Aptarnavimas
+Padangų keitimas (žiema/vasara)
+Gesintuvas
+Vaistinėlė
+Vinjetė / kelių mokestis
+Pabaigos data *
+Sumokėta (kaina)
+Įskaičiuota į išlaidas
+Mokėjimo data
+Pastaba
+Kvitas / polisas (nuotrauka)
+pvz. draudikas, poliso nr…
+Dabar ant automobilio
+Pažymėkite, kai keičiate padangas (žiema/vasara), ir programėlė atsimins, kas uždėta.
+Padangų istorija
+Įrašų nėra. Bakstelėkite +, kad pažymėtumėte pirkimą ar keitimą.
+Nupirktos naujos padangos
+Uždėtos žieminės padangos
+Uždėtos vasarinės padangos
+Padangų rotacija
+Remontas / lopymas
+Balansavimas
+Padangų tipas
+Žieminės
+Vasarinės
+Universalios
+❄️ Žieminės
+☀️ Vasarinės
+Padangų markė ir modelis
+Dydis
+Pagaminimo data (DOT)
+pvz. Michelin Alpin 6
+pvz. 205/55 R16
+pvz. 3824 = 2024 m. 38 savaitė
+pvz. padangų servisas, kur jos laikomos
+l / 100 km
+Bendros kuro išlaidos
+Iš viso įpilta
+Kaina už km
+Tiksliam suvartojimui: kiekvieną kartą pripilkite pilną baką ir įveskite ridą.
+Pylimai
+Pylimų nėra. Bakstelėkite +, kad pridėtumėte.
+Litrai *
+Litrai
+Iš viso sumokėta
+🔧 Aptarnavimas
+📅 Metų apžvalga
+Metų apžvalga
+Nuvažiuota
+Įpiltas kuras
+Kita (reg., draudimas, …)
+Iš viso
+Mėnesio vidurkis
+Kaina už km
+Išlaidos
+Visos
+Kitos išlaidos
++ Pridėti
+Parkavimas, plovykla, kelių mokesčiai, baudos…
+Dokumentai ir nuotraukos
+Nufotografuokite registracijos liudijimą, polisą, aptarnavimo kvitus…
+Transporto priemonės duomenys
+Redaguoti transporto priemonę
+🖨️ Spausdinti / PDF
+Sukurkite tvarkingą ataskaitą su visais automobilio duomenimis: aptarnavimai, padangos, kuras, priminimai, išlaidos ir kvitai. Išspausdinkite arba išsaugokite PDF.
+Spausdinti / išsaugoti PDF
+⚙️ Atidaryti
+Kalba, valiuta, pranešimai ir atsarginė kopija.
+⚙️ Nustatymai
+Kalba
+Valiuta
+Pranešimai
+Priminimai telefone (registracija, draudimas, aptarnavimas)
+Priminimai ateina prieš mėnesį, 7 dienas ir 1 dieną bei tą pačią dieną 9 val.
+Atsarginė kopija
+Jūsų duomenys yra tik šiame įrenginyje. Kartais išsaugokite atsarginę kopiją, kad jų neprarastumėte arba perkeltumėte į kitą telefoną.
+Išsaugoti atsarginę kopiją
+Atkurti atsarginę kopiją
+Versija
+Nemokama versija
+PRO netrukus
+Ištrinti
+Tipas
+Parkavimas
+Plovykla
+Kelių mokestis
+Bauda
+Įranga
+Suma *
+Suma
+Ką pridedate?
+⛽ Pylimas
+🛞 Padangos (pirkimas / keitimas)
+⏰ Priminimas (registracija, draudimas…)
+💶 Kitos išlaidos
+📄 Dokumentas / nuotrauka
+Naujas dokumentas / nuotrauka
+Registracijos liudijimas
+Draudimo polisas
+Kvitas
+Techninės apžiūros protokolas
+Automobilio nuotrauka
+Pavadinimas
+Nuotrauka *
+Nuotrauka
+pvz. Kvitas – mažas aptarnavimas 2026
+Spausdinti ataskaitą
+Pasirinkite, kas bus ataskaitoje.
+Priminimai (registracija, draudimas…)
+Išlaidų apžvalga
+Kvitų ir dokumentų nuotraukos
+Laikotarpis
+Visi metai
+Telefone spausdinimo lange pasirinkite „Išsaugoti kaip PDF“, jei norite failo.
+Spausdinti
+Gerai
+AUTOMOBILIO SERVISO KNYGELĖ
+Įrašas
+Reikšmė
+Markė ir modelis
+Kitas aptarnavimas:
+Km
+Kas
+Registracija, draudimas ir kiti terminai
+Galioja iki
+Būsena
+Sumokėta
+Iš viso įpilta:
+· Sumokėta:
+· Vidutinės sąnaudos:
+Kaina/l
+Kategorija
+IŠ VISO
+Metai
+Nuvažiuota km
+Kvitai ir dokumentai
+Ar tikrai norite tai ištrinti?
+Pasirinkite nuotrauką.
+Ištrinti dokumentą?
+Tai pakeis visus dabartinius duomenis atsargine kopija. Tęsti?
+Atsarginė kopija atkurta.
+Tai nėra tinkamas atsarginės kopijos failas.
+Pašalinti nuotrauką
+🧾 kvitas
+Pasirinkite transporto priemonę
+Pašalinti šį kvitą
+🔧 Aptarnavimas vėluoja
+🔧 Aptarnavimas greitai
+Uždaryti
+Car Service Book - atsarginė kopija
+Išsaugoti atsarginę kopiją (pvz. į Google Drive arba nusiųsti sau)
+Apdorojama…
+Jūsų automobilio nuotrauka
+Nufotografuokite visą automobilį iš šono arba įstrižai. Programėlė pašalina foną, paryškina nuotrauką ir centruoja automobilį.
+📷 Pridėkite savo automobilio nuotrauką
+po $1 d.
+baigėsi prieš $1 d.
+baigiasi šiandien
+Išlaidos $1 ›
+iš viso $1
+pylimų: $1
+$1 / km, $2 km
+$1 / km
+liko $1 km (ties $2 km)
+vėluoja $1 km
+ne vėliau kaip $1
+uždėtos $1 ties $2 km
+uždėtos $1
+nuo tada nuvažiuota $1 km
+Paskutinis pirkimas: $1
+Ataskaita nuo $1
+Laikotarpis: $1
+iki $1 transporto priemonių
+Nemokama versija saugo iki $1 transporto priemonių. Pro versija (netrukus) leis neribotą skaičių šeimai ar įmonei.
+Naujas
+Redaguoti
+aptarnavimas
+priminimas
+pylimas
+padangos
+išlaidos
+baigiasi po mėnesio
+baigiasi po 7 dienų
+baigiasi rytoj
+baigiasi šiandien
+🔧 Aptarnavimas po mėnesio
+🔧 Aptarnavimas po 7 dienų
+🔧 Aptarnavimas rytoj
+🔧 Aptarnavimas šiandien
+aptarnavimas po mėnesio
+aptarnavimas po 7 dienų
+aptarnavimas rytoj
+aptarnavimas šiandien
+Spausdinti nepavyko
+Atsarginė kopija neišsaugota

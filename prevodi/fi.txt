@@ -1,0 +1,304 @@
+fi|Suomi|fi-FI
++ Lisää uusi ajoneuvo
+Tervetuloa Car Service Bookiin
+Pidä kaikki autoosi liittyvä täällä: huollot, mittarilukema, kulut, rekisteröinti, vakuutus ja asiakirjat. Tietosi pysyvät vain tällä laitteella.
+Lisää ajoneuvosi
+Talli
+Huollot
+Muistutukset
+Renkaat
+Polttoaine
+Lisää
+Asetukset
+Lisää
+Uusi ajoneuvo
+Merkki *
+Malli *
+Merkki
+Malli
+Viistoperä
+Sedan
+Farmari
+Maastoauto (SUV)
+Tila-auto
+Coupé
+Pakettiauto
+Avolava
+Auton väri
+Vuosi
+Bensiini
+Diesel
+Nestekaasu (LPG)
+Maakaasu (CNG)
+Hybridi
+Sähkö
+Rekisterikilpi
+Nykyinen mittarilukema
+Valmistenumero (VIN)
+Moottori
+Värin nimi (rekisteriotteesta)
+Väri
+Ostopäivä
+Peruuta
+Tallenna
+Valitse tai kirjoita merkki
+Valitse tai kirjoita malli
+Valkoinen
+Hopea
+Harmaa
+Musta
+Sininen
+Vaaleansininen
+Punainen
+Viininpunainen
+Vihreä
+Keltainen
+Oranssi
+Ruskea
+esim. 1.6 TDI, 77 kW
+Oma talli
+Lisää ajoneuvo
+Lisää ajoneuvoja
+Muokkaa
+Mittarilukema
+Keskikulutus
+/ 100 km
+Huollot
+Huomio
+Mikään ei ole pian vanhenemassa. 👍
+Lisää rekisteröinnin ja vakuutuksen päivämäärät kohtaan ”Muistutukset”.
+Vinkki: kun lisäät huollon, täytä ”Seuraava huolto km” niin sovellus muistuttaa sinua.
+Viimeisin huolto
+Ei vielä huoltoja.
+Huoltohistoria
+Ei huoltoja. Lisää ensimmäinen napauttamalla +.
+Huollon tyyppi
+Pieni huolto (öljy ja suodattimet)
+Iso huolto (jakohihna)
+Jarrut
+Akku
+Ilmastointi
+Alusta
+Kytkin
+Sähköt
+Kori / maalaus
+Muu
+Päivämäärä *
+Päivämäärä
+Mittarilukema *
+Hinta
+Korjaamo / mekaanikko
+Mitä tehtiin
+esim. öljy 5W-30, öljy-, ilma- ja raitisilmasuodatin
+Seuraava huolto km
+esim. nykyinen + 15 000 km
+Seuraava huolto viimeistään
+Sovellus muistuttaa, kun kilometrit tai päivämäärä lähestyvät
+Kuitti (kuva)
+Ota kuva kuitista
+🔧 Seuraava huolto
+pian
+myöhässä
+OK
+Lisää rekisteröinti, vakuutus, katsastus… Napauta +.
+Vihreä: yli 30 päivää · Keltainen: enintään 30 päivää · Punainen: vanhentunut.
+Mikä vanhenee
+Rekisteröinti
+Liikennevakuutus
+Kaskovakuutus
+Katsastus
+Huolto
+Renkaanvaihto (talvi/kesä)
+Sammutin
+Ensiapulaukku
+Vinjetti / tietulli
+Vanhenemispäivä *
+Maksettu (hinta)
+Lasketaan kuluihin
+Maksupäivä
+Huomautus
+Kuitti / vakuutuskirja (kuva)
+esim. vakuutusyhtiö, vakuutusnro…
+Autossa nyt
+Kirjaa renkaanvaihdot (talvi/kesä), niin sovellus muistaa, mitkä renkaat autossa on.
+Rengashistoria
+Ei merkintöjä. Kirjaa osto tai vaihto napauttamalla +.
+Uudet renkaat ostettu
+Talvirenkaat asennettu
+Kesärenkaat asennettu
+Renkaiden kierrätys
+Korjaus / paikkaus
+Tasapainotus
+Rengastyyppi
+Talvi
+Kesä
+Ympärivuotinen
+❄️ Talvi
+☀️ Kesä
+Renkaan merkki ja malli
+Koko
+Valmistuspäivä (DOT)
+esim. Michelin Alpin 6
+esim. 205/55 R16
+esim. 3824 = viikko 38 vuonna 2024
+esim. rengasliike, missä niitä säilytetään
+l / 100 km
+Polttoainekulut yhteensä
+Tankattu yhteensä
+Kustannus per km
+Tarkkaa kulutusta varten: tankkaa aina täyteen ja syötä mittarilukema.
+Tankkaukset
+Ei tankkauksia. Lisää napauttamalla +.
+Litraa *
+Litraa
+Maksettu yhteensä
+🔧 Huolto
+📅 Vuosikatsaus
+Vuosikatsaus
+Ajettu
+Tankattu polttoaine
+Muut (rek., vakuutus, …)
+Yhteensä
+Kuukausikeskiarvo
+Kustannus per km
+Kulut
+Kaikki
+Muut kulut
++ Lisää
+Pysäköinti, autopesu, tietullit, sakot…
+Asiakirjat ja kuvat
+Kuvaa rekisteriote, vakuutuskirja, huoltokuitit…
+Ajoneuvon tiedot
+Muokkaa ajoneuvoa
+🖨️ Tulosta / PDF
+Luo siisti raportti kaikista auton tiedoista: huollot, renkaat, polttoaine, muistutukset, kulut ja kuitit. Tulosta se tai tallenna PDF:nä.
+Tulosta / tallenna PDF
+⚙️ Avaa
+Kieli, valuutta, ilmoitukset ja varmuuskopio.
+⚙️ Asetukset
+Kieli
+Valuutta
+Ilmoitukset
+Muistutukset puhelimeen (rekisteröinti, vakuutus, huolto)
+Muistutukset tulevat kuukautta, 7 päivää ja 1 päivää ennen sekä samana päivänä klo 9.
+Varmuuskopio
+Tietosi ovat vain tällä laitteella. Tallenna varmuuskopio silloin tällöin, jotta et menetä niitä, tai siirtääksesi ne toiseen puhelimeen.
+Tallenna varmuuskopio
+Palauta varmuuskopio
+Versio
+Ilmainen versio
+PRO tulossa pian
+Poista
+Tyyppi
+Pysäköinti
+Autopesu
+Tietulli
+Sakko
+Varusteet
+Summa *
+Summa
+Mitä lisäät?
+⛽ Tankkaus
+🛞 Renkaat (osto / vaihto)
+⏰ Muistutus (rekisteröinti, vakuutus…)
+💶 Muu kulu
+📄 Asiakirja / kuva
+Uusi asiakirja / kuva
+Rekisteriote
+Vakuutuskirja
+Kuitti
+Katsastuspöytäkirja
+Kuva autosta
+Otsikko
+Kuva *
+Kuva
+esim. Kuitti – pieni huolto 2026
+Tulosta raportti
+Valitse, mitä raporttiin tulee.
+Muistutukset (rekisteröinti, vakuutus…)
+Kulukatsaus
+Kuvat kuiteista ja asiakirjoista
+Ajanjakso
+Kaikki vuodet
+Valitse puhelimessa tulostusikkunasta ”Tallenna PDF:nä”, jos haluat tiedoston.
+Tulosta
+OK
+AUTON HUOLTOKIRJA
+Kohta
+Arvo
+Merkki ja malli
+Seuraava huolto:
+Km
+Mitä
+Rekisteröinti, vakuutus ja muut määräajat
+Voimassa asti
+Tila
+Maksettu
+Tankattu yhteensä:
+· Maksettu:
+· Keskikulutus:
+Hinta/l
+Luokka
+YHTEENSÄ
+Vuosi
+Ajetut km
+Kuitit ja asiakirjat
+Haluatko varmasti poistaa tämän?
+Valitse kuva.
+Poistetaanko asiakirja?
+Tämä korvaa kaikki nykyiset tiedot varmuuskopiolla. Jatketaanko?
+Varmuuskopio palautettu.
+Tämä ei ole kelvollinen varmuuskopiotiedosto.
+Poista kuva
+🧾 kuitti
+Valitse ajoneuvo
+Poista tämä kuitti
+🔧 Huolto myöhässä
+🔧 Huolto pian
+Sulje
+Car Service Book - varmuuskopio
+Tallenna varmuuskopio (esim. Google Driveen tai lähetä itsellesi)
+Käsitellään…
+Kuva autostasi
+Kuvaa koko auto sivulta tai viistosti. Sovellus poistaa taustan, terävöittää kuvan ja keskittää auton.
+📷 Lisää kuva autostasi
+$1 pv päästä
+vanheni $1 pv sitten
+vanhenee tänään
+Kulut $1 ›
+yhteensä $1
+$1 tankkausta
+$1 / km, $2 km
+$1 / km
+vielä $1 km ($2 km kohdalla)
+myöhässä $1 km
+viimeistään $1
+asennettu $1, $2 km
+asennettu $1
+ajettu sen jälkeen $1 km
+Viimeisin osto: $1
+Raportti $1
+Ajanjakso: $1
+enintään $1 ajoneuvoa
+Ilmainen versio tallentaa enintään $1 ajoneuvoa. Pro-versio (tulossa pian) sallii rajattomasti ajoneuvoja perheelle tai yritykselle.
+Uusi
+Muokkaa
+huolto
+muistutus
+tankkaus
+renkaat
+kulu
+vanhenee kuukauden päästä
+vanhenee 7 päivän päästä
+vanhenee huomenna
+vanhenee tänään
+🔧 Huolto kuukauden päästä
+🔧 Huolto 7 päivän päästä
+🔧 Huolto huomenna
+🔧 Huolto tänään
+huolto kuukauden päästä
+huolto 7 päivän päästä
+huolto huomenna
+huolto tänään
+Tulostus epäonnistui
+Varmuuskopiota ei tallennettu

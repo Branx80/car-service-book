@@ -1,0 +1,304 @@
+de|Deutsch|de-DE
++ Neues Fahrzeug
+Willkommen bei Car Service Book
+Hier speicherst du alles rund um dein Auto: Wartungen, Kilometerstand, Kosten, Zulassung, Versicherung und Dokumente. Deine Daten bleiben nur auf diesem Gerät.
+Fahrzeug hinzufügen
+Garage
+Wartungen
+Erinnerungen
+Reifen
+Kraftstoff
+Mehr
+Einstellungen
+Hinzufügen
+Neues Fahrzeug
+Marke *
+Modell *
+Marke
+Modell
+Schrägheck
+Limousine
+Kombi
+SUV
+Van
+Coupé
+Transporter
+Pick-up
+Autofarbe
+Baujahr
+Benzin
+Diesel
+Autogas (LPG)
+Erdgas (CNG)
+Hybrid
+Elektro
+Kennzeichen
+Aktueller Kilometerstand
+Fahrgestellnummer (VIN)
+Motor
+Farbbezeichnung (Fahrzeugschein)
+Farbe
+Kaufdatum
+Abbrechen
+Speichern
+Marke wählen oder eingeben
+Modell wählen oder eingeben
+Weiß
+Silber
+Grau
+Schwarz
+Blau
+Hellblau
+Rot
+Bordeaux
+Grün
+Gelb
+Orange
+Braun
+z. B. 1.6 TDI, 77 kW
+Meine Garage
+Fahrzeug hinzufügen
+Weitere Fahrzeuge
+Bearbeiten
+Kilometerstand
+Durchschnittsverbrauch
+pro 100 km
+Wartungen
+Achtung
+Nichts läuft bald ab. 👍
+Trage Zulassungs- und Versicherungstermine unter „Erinnerungen“ ein.
+Tipp: Trage bei einer Wartung „Nächste Wartung bei km“ ein, dann erinnert dich die App.
+Letzte Wartung
+Noch keine Wartungen.
+Wartungshistorie
+Keine Wartungen. Tippe auf +, um die erste hinzuzufügen.
+Art der Wartung
+Kleine Inspektion (Öl & Filter)
+Große Inspektion (Zahnriemen)
+Bremsen
+Batterie
+Klimaanlage
+Fahrwerk
+Kupplung
+Elektrik
+Karosserie / Lack
+Sonstiges
+Datum *
+Datum
+Kilometerstand *
+Preis
+Werkstatt
+Was gemacht wurde
+z. B. Öl 5W-30, Öl-, Luft-, Innenraumfilter
+Nächste Wartung bei km
+z. B. aktuell + 15.000 km
+Nächste Wartung spätestens
+Die App erinnert dich, wenn km oder Datum näher rücken
+Rechnung (Foto)
+Fotografiere die Rechnung
+🔧 Nächste Wartung
+bald
+überfällig
+OK
+Füge Zulassung, Versicherung, TÜV hinzu… Tippe auf +.
+Grün: mehr als 30 Tage · Gelb: bis 30 Tage · Rot: abgelaufen.
+Was läuft ab
+Zulassung
+Haftpflichtversicherung
+Kaskoversicherung
+Hauptuntersuchung (TÜV)
+Wartung
+Reifenwechsel (Winter/Sommer)
+Feuerlöscher
+Verbandskasten
+Vignette / Maut
+Ablaufdatum *
+Bezahlt (Preis)
+Zählt zu den Kosten
+Zahlungsdatum
+Notiz
+Rechnung / Police (Foto)
+z. B. Versicherer, Policen-Nr…
+Aktuell montiert
+Trage Reifenwechsel ein (Winter/Sommer), die App merkt sich, was montiert ist.
+Reifenhistorie
+Keine Einträge. Tippe auf +, um Kauf oder Wechsel einzutragen.
+Neue Reifen gekauft
+Winterreifen montiert
+Sommerreifen montiert
+Reifen getauscht (Achsen)
+Reparatur / Flicken
+Auswuchten
+Reifenart
+Winter
+Sommer
+Ganzjahres
+❄️ Winter
+☀️ Sommer
+Reifenmarke und -modell
+Größe
+Herstellungsdatum (DOT)
+z. B. Michelin Alpin 6
+z. B. 205/55 R16
+z. B. 3824 = KW 38/2024
+z. B. Reifenhändler, Einlagerungsort
+l / 100 km
+Kraftstoff gesamt
+Insgesamt getankt
+Kosten pro km
+Für genauen Verbrauch: jedes Mal volltanken und Kilometerstand eintragen.
+Tankvorgänge
+Keine Tankvorgänge. Tippe auf +.
+Liter *
+Liter
+Gesamt bezahlt
+🔧 Wartung
+📅 Jahresübersicht
+Jahresübersicht
+Gefahren
+Getankt
+Sonstiges (Zulassung, Vers., …)
+Gesamt
+Monatlicher Durchschnitt
+Kosten pro km
+Kosten
+Alle
+Sonstige Kosten
++ Hinzufügen
+Parken, Waschen, Maut, Strafzettel…
+Dokumente und Fotos
+Fotografiere Fahrzeugschein, Police, Werkstattrechnungen…
+Fahrzeugdaten
+Fahrzeug bearbeiten
+🖨️ Drucken / PDF
+Erstelle einen übersichtlichen Bericht mit allen Fahrzeugdaten: Wartungen, Reifen, Kraftstoff, Erinnerungen, Kosten und Rechnungen. Drucken oder als PDF speichern.
+Drucken / PDF speichern
+⚙️ Öffnen
+Sprache, Währung, Benachrichtigungen und Sicherung.
+⚙️ Einstellungen
+Sprache
+Währung
+Benachrichtigungen
+Erinnerungen am Handy (Zulassung, Versicherung, Wartung)
+Erinnerungen kommen einen Monat, 7 Tage und 1 Tag vorher sowie am Tag selbst, um 9 Uhr.
+Sicherung
+Deine Daten sind nur auf diesem Gerät. Sichere sie ab und zu, damit nichts verloren geht oder um sie aufs neue Handy zu übertragen.
+Sicherung speichern
+Sicherung laden
+Version
+Kostenlose Version
+PRO bald verfügbar
+Löschen
+Art
+Parken
+Autowäsche
+Maut
+Strafzettel
+Zubehör
+Betrag *
+Betrag
+Was möchtest du hinzufügen?
+⛽ Tanken
+🛞 Reifen (Kauf / Wechsel)
+⏰ Erinnerung (Zulassung, Versicherung…)
+💶 Sonstige Kosten
+📄 Dokument / Foto
+Neues Dokument / Foto
+Fahrzeugschein
+Versicherungspolice
+Rechnung
+Prüfbericht
+Autofoto
+Titel
+Foto *
+Foto
+z. B. Rechnung – kleine Inspektion 2026
+Bericht drucken
+Wähle, was in den Bericht soll.
+Erinnerungen (Zulassung, Versicherung…)
+Kostenübersicht
+Fotos von Rechnungen und Dokumenten
+Zeitraum
+Alle Jahre
+Wähle am Handy im Druckfenster „Als PDF speichern“, wenn du eine Datei möchtest.
+Drucken
+OK
+CAR SERVICE BOOK · SERVICEHEFT
+Angabe
+Wert
+Marke und Modell
+Nächste Wartung:
+Km
+Was
+Zulassung, Versicherung und andere Fristen
+Gültig bis
+Status
+Bezahlt
+Insgesamt getankt:
+· Bezahlt:
+· Durchschnittsverbrauch:
+Preis/l
+Kategorie
+GESAMT
+Jahr
+Gefahrene km
+Rechnungen und Dokumente
+Wirklich löschen?
+Wähle ein Foto.
+Dokument löschen?
+Dadurch werden alle aktuellen Daten durch die Sicherung ersetzt. Fortfahren?
+Sicherung geladen.
+Das ist keine gültige Sicherungsdatei.
+Foto entfernen
+🧾 Rechnung
+Fahrzeug wählen
+Diese Rechnung entfernen
+🔧 Wartung überfällig
+🔧 Wartung bald fällig
+Schließen
+Car Service Book - Sicherung
+Sicherung speichern (z. B. Google Drive oder an dich senden)
+Wird verarbeitet…
+Foto deines Autos
+Fotografiere das ganze Auto von der Seite oder schräg. Die App entfernt den Hintergrund, schärft das Foto und zentriert das Auto.
+📷 Foto deines Autos hinzufügen
+in $1 T
+seit $1 T abgelaufen
+läuft heute ab
+Kosten $1 ›
+gesamt $1
+$1 Tankvorgänge
+$1 / km, $2 km
+$1 / km
+noch $1 km (bei $2 km)
+$1 km überfällig
+spätestens $1
+montiert $1 bei $2 km
+montiert $1
+seitdem $1 km gefahren
+Letzter Kauf: $1
+Bericht vom $1
+Zeitraum: $1
+bis zu $1 Fahrzeuge
+Die kostenlose Version speichert bis zu $1 Fahrzeuge. Die Pro-Version (bald) erlaubt unbegrenzt viele Fahrzeuge für Familie oder Firma.
+Neu
+Bearbeiten
+Wartung
+Erinnerung
+Tanken
+Reifen
+Kosten
+läuft in einem Monat ab
+läuft in 7 Tagen ab
+läuft morgen ab
+läuft heute ab
+🔧 Wartung in einem Monat
+🔧 Wartung in 7 Tagen
+🔧 Wartung morgen
+🔧 Wartung heute
+Wartung in einem Monat fällig
+Wartung in 7 Tagen fällig
+Wartung morgen fällig
+Wartung heute fällig
+Drucken fehlgeschlagen
+Sicherung nicht gespeichert
