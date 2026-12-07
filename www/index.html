@@ -17,8 +17,9 @@
   }
   * { box-sizing: border-box; }
   body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-         background: var(--bg); color: var(--text); padding-bottom: 76px; }
-  header { background: var(--primary); color: #fff; padding: 14px 16px 12px;
+         background: var(--bg); color: var(--text); padding-bottom: calc(var(--navh, 64px) + 84px); }
+  :root { --sat: max(env(safe-area-inset-top, 0px), var(--safe-area-inset-top, 0px)); --sab: max(env(safe-area-inset-bottom, 0px), var(--safe-area-inset-bottom, 0px)); }
+  header { background: var(--primary); color: #fff; padding: calc(14px + var(--sat)) 16px 12px;
            position: sticky; top: 0; z-index: 5; }
   header h1 { margin: 0; font-size: 18px; font-weight: 600; }
   header select { margin-top: 8px; width: 100%; padding: 8px; border-radius: 8px; border: 0;
@@ -44,13 +45,15 @@
   button.sec { background: var(--bg); color: var(--text); }
   button.danger { background: var(--bad); }
   button.small { padding: 6px 10px; font-size: 13px; }
-  .fab { position: fixed; right: 18px; bottom: 88px; width: 56px; height: 56px; border-radius: 50%;
+  .fab { position: fixed; right: 18px; bottom: calc(var(--navh, 64px) + 16px); width: 56px; height: 56px; border-radius: 50%;
          font-size: 28px; padding: 0; box-shadow: 0 4px 12px rgba(0,0,0,.25); z-index: 6; }
   nav { position: fixed; bottom: 0; left: 0; right: 0; background: #fff; border-top: 1px solid var(--line);
-        display: flex; z-index: 6; padding-bottom: env(safe-area-inset-bottom); }
-  nav button { flex: 1; background: none; color: var(--muted); border-radius: 0; padding: 8px 2px;
-               font-size: 11px; font-weight: 500; display: flex; flex-direction: column; align-items: center; gap: 2px; }
-  nav button span { font-size: 20px; }
+        display: flex; z-index: 6; padding-bottom: var(--sab); }
+  nav button { flex: 1 1 0; min-width: 0; background: none; color: var(--muted); border-radius: 0; padding: 7px 1px 6px;
+               font-size: 10.5px; font-weight: 500; display: flex; flex-direction: column; align-items: center; gap: 3px;
+               line-height: 1.15; white-space: nowrap; overflow: hidden; }
+  nav button span { font-size: 21px; height: 24px; line-height: 24px; display: block; }
+  nav button i { font-style: normal; display: block; max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
   nav button.active { color: var(--accent); }
   label { display: block; font-size: 13px; color: var(--muted); margin: 10px 0 4px; }
   input, select, textarea { width: 100%; padding: 10px; border: 1px solid var(--line); border-radius: 8px;
@@ -120,12 +123,12 @@
 <main id="view"></main>
 <button class="fab" id="fab" title="Dodaj">+</button>
 <nav id="nav">
-  <button data-tab="garaza" class="active"><span>🏠</span>Garaža</button>
-  <button data-tab="servisi"><span>🔧</span>Servisi</button>
-  <button data-tab="podsetnici"><span>⏰</span>Podsetnici</button>
-  <button data-tab="gume"><span>🛞</span>Gume</button>
-  <button data-tab="gorivo"><span>⛽</span>Gorivo</button>
-  <button data-tab="vise"><span>☰</span>Više</button>
+  <button data-tab="garaza" class="active"><span>🏠</span><i>Garaža</i></button>
+  <button data-tab="servisi"><span>🔧</span><i>Servisi</i></button>
+  <button data-tab="podsetnici"><span>⏰</span><i>Podsetnici</i></button>
+  <button data-tab="gume"><span>🛞</span><i>Gume</i></button>
+  <button data-tab="gorivo"><span>⛽</span><i>Gorivo</i></button>
+  <button data-tab="vise"><span>☰</span><i>Više</i></button>
 </nav>
 <div id="print"></div>
 <dialog id="dlg"><form id="dlgForm" method="dialog"></form></dialog>
@@ -285,6 +288,7 @@ function render() {
     v.innerHTML = ({ pocetna: home, servisi: services, podsetnici: reminders, gorivo: fuel, gume: tires, vise: more })[tab]();
   }
   translateDom(document.body);
+  fitNav();
 }
 
 /* ================== Ekrani ================== */
@@ -967,6 +971,13 @@ function kmCheckNotice(c) {
   LN.schedule({ notifications: [{ id: hashId(key), title: '🔧 Servis ' + (n.cls === 'bad' ? 'kasni' : 'je uskoro'), body: `${c.make} ${c.model}: ${n.text}`, schedule: { at: new Date(Date.now() + 3000) } }] }).catch(() => {});
 }
 
+// natpisi u donjem meniju: smanji slova dok ne stane, pa izmeri visinu menija (da dugme + bude iznad njega)
+function fitNav() {
+  document.querySelectorAll('#nav i').forEach(i => { let f = 10.5; i.style.fontSize = f + 'px';
+    while (i.scrollWidth > i.clientWidth + 1 && f > 8.5) { f -= 0.5; i.style.fontSize = f + 'px'; } });
+  document.documentElement.style.setProperty('--navh', document.getElementById('nav').offsetHeight + 'px');
+}
+addEventListener('resize', fitNav);
 /* ================== Start ================== */
 (async () => {
   let st = null; try { st = await dbGet('state'); if (st) S = st; } catch (e) { console.warn(e); }

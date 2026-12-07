@@ -5,7 +5,7 @@ Hoia siin kõike oma auto kohta: hooldused, läbisõit, kulud, registreerimine, 
 Lisa oma sõiduk
 Garaaž
 Hooldused
-Meeldetuletused
+Tähtajad
 Rehvid
 Kütus
 Veel

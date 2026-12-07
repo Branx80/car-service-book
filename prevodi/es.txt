@@ -4,7 +4,7 @@ Bienvenido a Car Service Book
 Guarda aquí todo sobre tu coche: mantenimientos, kilometraje, gastos, matriculación, seguro y documentos. Los datos se quedan solo en este dispositivo.
 Añadir tu vehículo
 Garaje
-Mantenimientos
+Revisiones
 Recordatorios
 Neumáticos
 Combustible
