@@ -7,7 +7,6 @@
 <title>Car Service Book</title>
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<script src="three.min.js"></script>
 <script src="i18n.js"></script>
 <style>
   :root {
@@ -68,9 +67,6 @@
   .thumbs figcaption { font-size: 12px; padding: 4px 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .bar { height: 8px; background: var(--bg); border-radius: 4px; overflow: hidden; margin-top: 4px; }
   .bar div { height: 100%; background: var(--accent); }
-  #car3d { height: 220px; margin: -4px -14px 4px; position: relative; touch-action: pan-y; cursor: grab; }
-  #car3d canvas { display: block; width: 100% !important; height: 100% !important; }
-  #car3d .hint { position: absolute; bottom: 4px; right: 12px; font-size: 11px; color: var(--muted); }
   .swatches { display: flex; gap: 8px; flex-wrap: wrap; }
   .swatches label { margin: 0; cursor: pointer; }
   .swatches input { display: none; }
@@ -309,10 +305,9 @@ function render() {
   const v = document.getElementById('view');
   if (tab === 'podesavanja') v.innerHTML = settings();
   else if (!S.cars.length) v.innerHTML = welcome();
-  else if (tab === 'garaza' || !car()) { tab = 'garaza'; v.innerHTML = garage(); S.cars.filter(c => !c.photo).forEach(c => mount3D(c, 'v3d-' + c.id, true)); }
+  else if (tab === 'garaza' || !car()) { tab = 'garaza'; v.innerHTML = garage(); }
   else {
     v.innerHTML = ({ pocetna: home, servisi: services, podsetnici: reminders, gorivo: fuel, gume: tires, vise: more })[tab]();
-    if (tab === 'pocetna') mount3D(car(), 'car3d');
   }
   translateDom(document.body);
 }
@@ -337,7 +332,7 @@ function garage() {
   ${alerts.length ? `<div class="card"><h2>Pažnja</h2>${alerts.map(([c, what, txt, cls]) => `<div class="item row" onclick="openCar('${c.id}')" style="cursor:pointer"><div><b>${esc(what)}</b><div class="muted">${esc(c.make)} ${esc(c.model)}</div></div><span class="pill ${cls}">${txt}</span></div>`).join('')}</div>` : ''}
   <div class="garage">
     ${S.cars.map(c => `<div class="gcar" onclick="openCar('${c.id}')">
-      ${c.photo ? `<div class="v3d" style="background:#fff"><img src="${c.photo}" alt="" style="width:100%;height:100%;object-fit:cover;display:block"></div>` : `<div class="v3d" id="v3d-${c.id}"></div>`}
+      <div class="v3d">${carPic(c)}</div>
       <div class="info"><div class="row"><b style="font-size:17px">${esc(c.make)} ${esc(c.model)}</b><span class="muted">${esc(c.plate || '')}</span></div>
         <div class="muted">${fmtNum(currentKm(c))} km${c.year ? ' · ' + esc(c.year) : ''}</div></div></div>`).join('')}
     <div class="gadd" onclick="carForm()">${full ? '<div style="font-size:26px">🔒</div><div>Dodaj još vozila</div><span class="badge-pro">PRO</span>' : '<div style="font-size:30px">＋</div><div>Dodaj vozilo</div>'}
@@ -399,8 +394,8 @@ function home() {
   const nextSvc = nextServiceRow(c);
   return `
   <div class="card">
-    <div id="car3d"></div>
-    ${c.photo ? `<img src="${c.photo}" alt="" style="width:100%;max-height:200px;object-fit:cover;border-radius:10px;margin-bottom:10px">` : `<div class="muted" style="text-align:center;margin-bottom:8px"><a href="#" onclick="carForm('${c.id}');return false">📷 Dodaj sliku svog auta, postaće crtež u garaži</a></div>`}
+    <div style="height:200px;margin:-14px -14px 10px;border-radius:12px 12px 0 0;overflow:hidden;background:linear-gradient(#e9eef5,#f7f9fb)">${carPic(c)}</div>
+    ${c.photo ? '' : `<div class="muted" style="text-align:center;margin-bottom:8px"><a href="#" onclick="carForm('${c.id}');return false">📷 Dodaj sliku svog auta, postaće crtež u garaži</a></div>`}
     <div class="row"><div><div class="big">${esc(c.make)} ${esc(c.model)}</div>
       <div class="muted">${[c.year, c.fuelType, c.plate].filter(Boolean).map(esc).join(' · ')}</div></div>
       <button class="sec small" onclick="carForm('${c.id}')">Izmeni</button></div>
@@ -602,8 +597,7 @@ function openForm(title, fields, onSave, onDelete) {
     dlgForm.insertAdjacentHTML('beforeend', `<datalist id="makesList">${Object.keys(CAR_MAKES).map(m => `<option value="${m}">`).join('')}</datalist><datalist id="modelsList"></datalist>`);
     const fill = () => document.getElementById('modelsList').innerHTML = (CAR_MAKES[mk.value] || []).map(m => `<option value="${esc(m)}">`).join('');
     mk.addEventListener('input', fill); fill();
-    const md = dlgForm.querySelector('[name=model]'), bd = dlgForm.querySelector('[name=body]');
-    md.addEventListener('input', () => { const b = guessBody(mk.value, md.value); if (b && bd) bd.value = b; });
+
   }
   if (onDelete) document.getElementById('delBtn').onclick = () => {
     if (confirm('Da li sigurno želiš da obrišeš?')) { onDelete(); dlg.close(); save(); render(); }
@@ -618,7 +612,6 @@ function carForm(id) {
   openForm(id ? 'Izmeni vozilo' : 'Novo vozilo', [
     { name: 'make', label: 'Marka', value: c.make, required: true, attrs: 'list="makesList" autocomplete="off" placeholder="Izaberi ili upiši marku"' },
     { name: 'model', label: 'Model', value: c.model, required: true, attrs: 'list="modelsList" autocomplete="off" placeholder="Izaberi ili upiši model"' },
-    { name: 'body', label: 'Oblik auta (za 3D prikaz)', value: c.body || 'Hečbek', options: BODY_TYPES },
     { name: 'paint', label: 'Boja auta', value: c.paint || '#b9bec6', type: 'swatch' },
     { name: 'photo', label: 'Slika tvog auta (postaje crtež)', value: c.photo, type: 'receipt', cartoon: true, hint: 'Slikaj auto sa strane ili spreda, na svetlu. Telefon je pretvori u crtež za garažu.' },
     { name: 'year', label: 'Godište', value: c.year, type: 'number' },
@@ -632,7 +625,7 @@ function carForm(id) {
   ], d => {
     if (id) Object.assign(c, d);
     else { const n = { id: uid(), services: [], reminders: [], fuel: [], expenses: [], docs: [], tires: [], ...d };
-           if (!d.body || d.body === 'Hečbek') d.body = n.body = guessBody(d.make, d.model) || 'Hečbek';
+           n.body = guessBody(d.make, d.model) || 'Hečbek';
            S.cars.push(n); S.currentCar = n.id; tab = 'garaza'; }
   }, id ? () => { S.cars = S.cars.filter(x => x.id !== id); S.currentCar = S.cars[0]?.id || null; tab = 'garaza'; } : null);
 }
@@ -841,143 +834,18 @@ function printReport(o) {
   } else setTimeout(() => window.print(), 300);
 }
 
-/* ================== 3D auto (generički model po obliku karoserije) ================== */
-const PROFILES = {
-  //        dužina/2, visina pod, pojas, krov, hauba, vrh šoferšajbne, kraj krova, dno zadnjeg stakla, točak r, zadnji kraj
-  'Hečbek':      { L: 1.95, belt: 0.95, roof: 1.48, hood: 0.85, ws: 0.15, re: -1.45, rw: -1.78, r: 0.32, trunk: 0 },
-  'Limuzina':    { L: 2.30, belt: 0.95, roof: 1.45, hood: 1.05, ws: 0.30, re: -0.85, rw: -1.45, r: 0.33, trunk: 1 },
-  'Karavan':     { L: 2.30, belt: 0.95, roof: 1.47, hood: 1.05, ws: 0.30, re: -1.95, rw: -2.20, r: 0.33, trunk: 0 },
-  'SUV / džip':  { L: 2.20, belt: 1.18, roof: 1.78, hood: 1.10, ws: 0.40, re: -1.80, rw: -2.08, r: 0.39, trunk: 0 },
-  'Monovolumen': { L: 2.20, belt: 1.05, roof: 1.75, hood: 1.55, ws: 0.55, re: -1.85, rw: -2.08, r: 0.33, trunk: 0 },
-  'Kupe':        { L: 2.20, belt: 0.90, roof: 1.30, hood: 0.95, ws: 0.05, re: -0.70, rw: -1.65, r: 0.33, trunk: 1 },
-  'Kombi':       { L: 2.45, belt: 1.15, roof: 2.10, hood: 2.05, ws: 1.55, re: -2.30, rw: -2.40, r: 0.36, trunk: 0 },
-  'Pikap':       { L: 2.55, belt: 1.15, roof: 1.80, hood: 1.30, ws: 0.65, re: -0.55, rw: -0.75, r: 0.39, trunk: 2 },
-};
-const VIEWS = {};
-function mount3D(c, boxId, small) {
-  const box = document.getElementById(boxId);
-  if (!box) return;
-  const fallback = () => box.innerHTML = '<div class="empty" style="font-size:64px;padding-top:40px">🚗</div>';
-  if (!window.THREE) return fallback();
-  try {
-    let V = VIEWS[boxId];
-    if (!V) {
-      const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
-      renderer.setPixelRatio(Math.min(2, devicePixelRatio));
-      const scene = new THREE.Scene(), cam = new THREE.PerspectiveCamera(30, 2, 0.1, 100);
-      scene.add(new THREE.HemisphereLight(0xffffff, 0x8899aa, 1.6));
-      const sun = new THREE.DirectionalLight(0xffffff, 2.2); sun.position.set(4, 6, 5); scene.add(sun);
-      const back = new THREE.DirectionalLight(0xffffff, 0.8); back.position.set(-5, 3, -4); scene.add(back);
-      const shadow = new THREE.Mesh(new THREE.CircleGeometry(1, 48), new THREE.MeshBasicMaterial({ color: 0x000000, transparent: true, opacity: 0.18 }));
-      shadow.rotation.x = -Math.PI / 2; shadow.position.y = 0.005; shadow.scale.set(2.9, 1.35, 1); scene.add(shadow);
-      V = VIEWS[boxId] = { renderer, scene, cam, group: null, key: '', angle: -0.55, drag: null, last: 0, moved: 0 };
-      const el = renderer.domElement;
-      if (!small) {
-        el.addEventListener('pointerdown', e => { V.drag = e.clientX; el.setPointerCapture(e.pointerId); });
-        el.addEventListener('pointermove', e => { if (V.drag != null) { V.angle += (e.clientX - V.drag) * 0.01; V.drag = e.clientX; V.last = performance.now(); } });
-        el.addEventListener('pointerup', () => { V.drag = null; V.last = performance.now(); });
-      }
-      const loop = () => {
-        if (!V.renderer.domElement.isConnected && V.mounted) { V.renderer.dispose(); V.renderer.forceContextLoss(); delete VIEWS[boxId]; return; }
-        requestAnimationFrame(loop);
-        if (!V.renderer.domElement.isConnected) return;
-        if (V.drag == null && performance.now() - V.last > 2500) V.angle += small ? 0.004 : 0.006;
-        V.group.rotation.y = V.angle;
-        V.renderer.render(V.scene, V.cam);
-      };
-      requestAnimationFrame(loop);
-    }
-    const body = c.body || 'Hečbek', key = body + (c.paint || '');
-    if (V.key !== key) {
-      if (V.group) V.scene.remove(V.group);
-      V.group = buildCar(body, c.paint || '#b9bec6'); V.scene.add(V.group); V.key = key;
-      const L = PROFILES[body].L;
-      V.cam.position.set(0, 2.4, (small ? 6.6 : 6.2) + (L - 2) * 2); V.cam.lookAt(0, 0.75, 0);
-    }
-    box.innerHTML = ''; box.appendChild(V.renderer.domElement); V.mounted = true;
-    if (!small) box.insertAdjacentHTML('beforeend', '<div class="hint">prevuci da okreneš</div>');
-    const w = box.clientWidth || 360, h = box.clientHeight || 200;
-    V.renderer.setSize(w, h, false); V.cam.aspect = w / h; V.cam.updateProjectionMatrix();
-  } catch (e) { console.warn(e); fallback(); }
-}
-function buildCar(body, paintHex) {
-  const P = PROFILES[body] || PROFILES['Hečbek'], T = THREE, g = new T.Group();
-  const L = P.L, W = 1.78, r = P.r, bottom = r * 0.62, fw = L - 0.62 - (body === 'Kombi' ? 0.1 : 0), rwX = P.rw + 0.62, ar = r + 0.07;
-  const paint = new T.MeshStandardMaterial({ color: paintHex, metalness: 0.45, roughness: 0.32 });
-  const glass = new T.MeshStandardMaterial({ color: 0x1c2733, metalness: 0.6, roughness: 0.15 });
-  const dark = new T.MeshStandardMaterial({ color: 0x24272b, roughness: 0.8 });
-  const extrude = (pts, depth, mat, bevel = 0.07) => {
-    const sh = new T.Shape(); pts.forEach(([x, y], i) => i ? sh.lineTo(x, y) : sh.moveTo(x, y));
-    const geo = new T.ExtrudeGeometry(sh, { depth, bevelEnabled: true, bevelThickness: bevel, bevelSize: bevel * 0.8, bevelSegments: 4, curveSegments: 16 });
-    geo.translate(0, 0, -depth / 2); return new T.Mesh(geo, mat);
-  };
-  // karoserija: bočni profil sa lukovima za točkove
-  const sh = new T.Shape();
-  const rearEnd = P.rw;
-  sh.moveTo(rearEnd + 0.05, bottom);
-  sh.lineTo(rwX - ar, bottom); sh.lineTo(rwX - ar, r); sh.absarc(rwX, r, ar, Math.PI, 0, true); sh.lineTo(rwX + ar, bottom);
-  sh.lineTo(fw - ar, bottom); sh.lineTo(fw - ar, r); sh.absarc(fw, r, ar, Math.PI, 0, true); sh.lineTo(fw + ar, bottom);
-  sh.lineTo(L - 0.05, bottom);
-  sh.quadraticCurveTo(L + 0.05, bottom + 0.05, L + 0.03, P.belt - 0.22);
-  sh.quadraticCurveTo(L, P.belt - 0.05, L - 0.25, P.belt - 0.02);
-  if (body === 'Kombi') { sh.lineTo(P.ws + 0.2, P.roof - 0.1); sh.quadraticCurveTo(P.ws, P.roof, P.ws - 0.3, P.roof); }
-  else { sh.lineTo(P.hood, P.belt + 0.04); sh.lineTo(P.ws, P.roof - 0.04); sh.quadraticCurveTo(P.ws - 0.15, P.roof, P.ws - 0.35, P.roof); }
-  if (P.trunk === 2) { // pikap: kabina pa sanduk
-    sh.lineTo(P.re + 0.1, P.roof); sh.quadraticCurveTo(P.re, P.roof, P.re, P.roof - 0.1); sh.lineTo(P.re, P.belt + 0.02);
-    sh.lineTo(rearEnd + 0.08, P.belt + 0.02);
-  } else if (P.trunk === 1) { // limuzina / kupe: zadnje staklo pa gepek
-    sh.lineTo(P.re + 0.2, P.roof); sh.quadraticCurveTo(P.re, P.roof - 0.02, P.re - 0.15, P.roof - 0.12);
-    sh.lineTo(P.rw + 0.55, P.belt + 0.08); sh.quadraticCurveTo(P.rw + 0.05, P.belt + 0.08, P.rw + 0.02, P.belt - 0.08);
-  } else { // hečbek / karavan / suv
-    sh.lineTo(P.re + 0.15, P.roof); sh.quadraticCurveTo(P.re - 0.05, P.roof, P.re - 0.1, P.roof - 0.12);
-    sh.lineTo(P.rw + 0.06, P.belt - 0.02);
-  }
-  sh.quadraticCurveTo(rearEnd - 0.04, P.belt - 0.15, rearEnd - 0.02, bottom + 0.25);
-  sh.quadraticCurveTo(rearEnd, bottom, rearEnd + 0.05, bottom);
-  const bodyGeo = new T.ExtrudeGeometry(sh, { depth: W - 0.16, bevelEnabled: true, bevelThickness: 0.08, bevelSize: 0.06, bevelSegments: 5, curveSegments: 20 });
-  bodyGeo.translate(0, 0, -(W - 0.16) / 2);
-  g.add(new T.Mesh(bodyGeo, paint));
-  // stakla: bočna (šira od karoserije) i šoferšajbna
-  const top = P.roof - 0.07, bl = P.belt + 0.1;
-  let side;
-  if (body === 'Kombi') side = [[P.ws + 0.05, bl], [P.ws - 0.15, top], [P.re + 0.15, top], [P.re + 0.1, bl]];
-  else if (P.trunk === 2) side = [[P.hood - 0.15, bl], [P.ws - 0.05, top], [P.re + 0.1, top], [P.re + 0.08, bl]];
-  else if (P.trunk === 1) side = [[P.hood - 0.12, bl], [P.ws - 0.06, top], [P.re + 0.12, top], [P.re - 0.25, bl]];
-  else side = [[P.hood - 0.12, bl], [P.ws - 0.06, top], [P.re + 0.1, top], [P.re - 0.12, bl]];
-  g.add(extrude(side, W - 0.06, glass, 0.04));
-  const wsPts = body === 'Kombi' ? [[P.ws + 0.25, bl], [P.ws + 0.07, top], [P.ws - 0.05, top], [P.ws + 0.13, bl]]
-    : [[P.hood + 0.09, P.belt + 0.1], [P.ws + 0.07, P.roof + 0.0], [P.ws - 0.03, P.roof - 0.02], [P.hood - 0.01, P.belt + 0.1]];
-  g.add(extrude(wsPts, W - 0.42, glass, 0.06));
-  // zadnje staklo
-  if (P.trunk !== 2) {
-    const rx = P.trunk === 1 ? [[P.re + 0.08, P.roof - 0.06], [P.re - 0.15, P.roof - 0.1], [P.rw + 0.55, P.belt + 0.1], [P.rw + 0.65, P.belt + 0.1]]
-      : [[P.re + 0.05, P.roof - 0.06], [P.re - 0.12, P.roof - 0.14], [P.rw + 0.04, P.belt + 0.08], [P.rw + 0.14, P.belt + 0.08]];
-    g.add(extrude(rx, W - 0.42, glass, 0.06));
-  }
-  // točkovi
-  const tire = new T.MeshStandardMaterial({ color: 0x1a1a1a, roughness: 0.9 });
-  const rim = new T.MeshStandardMaterial({ color: 0xc8ccd2, metalness: 0.85, roughness: 0.25 });
-  [fw, rwX].forEach(x => [-1, 1].forEach(sd => {
-    const wg = new T.Group();
-    const t = new T.Mesh(new T.TorusGeometry(r * 0.72, r * 0.28, 16, 32), tire); wg.add(t);
-    const rm = new T.Mesh(new T.CylinderGeometry(r * 0.62, r * 0.62, 0.2, 24), rim); rm.rotation.x = Math.PI / 2; wg.add(rm);
-    for (let i = 0; i < 5; i++) { const sp = new T.Mesh(new T.BoxGeometry(0.06, r * 1.1, 0.04), dark); sp.rotation.z = i * Math.PI * 2 / 5; sp.position.z = sd * 0.1; wg.add(sp); }
-    wg.position.set(x, r, sd * (W / 2 - 0.12)); g.add(wg);
-  }));
-  // svetla, branici, retrovizori
-  const headM = new T.MeshStandardMaterial({ color: 0xfff6d8, emissive: 0x666050, roughness: 0.2 });
-  const tailM = new T.MeshStandardMaterial({ color: 0xc81e1e, emissive: 0x500000, roughness: 0.3 });
-  const hy = P.belt - 0.16;
-  [-1, 1].forEach(sd => {
-    const hl = new T.Mesh(new T.BoxGeometry(0.08, 0.12, 0.38), headM); hl.position.set(L + 0.06, hy, sd * (W / 2 - 0.3)); g.add(hl);
-    const tl = new T.Mesh(new T.BoxGeometry(0.08, 0.14, 0.32), tailM); tl.position.set(rearEnd - 0.06, hy, sd * (W / 2 - 0.27)); g.add(tl);
-    const mir = new T.Mesh(new T.BoxGeometry(0.16, 0.12, 0.16), paint); mir.position.set(P.hood - 0.15, P.belt + 0.12, sd * (W / 2 + 0.04)); g.add(mir);
-  });
-  const fb = new T.Mesh(new T.BoxGeometry(0.12, 0.18, W - 0.1), dark); fb.position.set(L + 0.05, bottom + 0.1, 0); g.add(fb);
-  const rb = new T.Mesh(new T.BoxGeometry(0.12, 0.18, W - 0.1), dark); rb.position.set(rearEnd - 0.05, bottom + 0.1, 0); g.add(rb);
-  const grille = new T.Mesh(new T.BoxGeometry(0.05, 0.14, 0.6), dark); grille.position.set(L + 0.07, hy - 0.02, 0); g.add(grille);
-  g.position.x = -(L + rearEnd) / 2;
-  const wrap = new T.Group(); wrap.add(g); return wrap;
+/* ================== Slika auta u garaži ================== */
+// Tvoja slika (crtež) ili jednostavan crtež auta u tvojoj boji
+function carPic(c) {
+  if (c.photo) return `<img src="${c.photo}" alt="" style="width:100%;height:100%;object-fit:cover;display:block">`;
+  const col = c.paint || '#b9bec6', suv = /SUV|Kombi|Pikap|Monovolumen/.test(c.body || '');
+  const roof = suv ? 'M70 70 L95 32 Q100 26 110 26 L215 26 Q228 26 236 34 L262 70 Z' : 'M75 70 L105 38 Q112 32 122 32 L200 32 Q214 32 224 40 L258 70 Z';
+  return `<svg viewBox="0 0 340 150" style="width:100%;height:100%;display:block"><ellipse cx="170" cy="128" rx="150" ry="10" fill="rgba(0,0,0,.12)"/>
+    <path d="${roof}" fill="${col}" stroke="rgba(0,0,0,.25)" stroke-width="2"/>
+    <path d="M${suv ? 103 : 112} 66 L${suv ? 120 : 126} 38 L166 38 L166 66 Z M176 66 L176 38 L${suv ? 222 : 212} 38 L${suv ? 246 : 240} 66 Z" fill="#2b3642" opacity=".85"/>
+    <path d="M30 108 Q28 78 52 72 L290 70 Q318 72 316 100 L316 108 Z" fill="${col}" stroke="rgba(0,0,0,.25)" stroke-width="2"/>
+    <rect x="300" y="82" width="14" height="8" rx="3" fill="#fff6d8"/><rect x="30" y="82" width="10" height="8" rx="3" fill="#d23"/>
+    ${[95, 250].map(x => `<circle cx="${x}" cy="108" r="22" fill="#1d1f22"/><circle cx="${x}" cy="108" r="11" fill="#c8ccd2"/>`).join('')}</svg>`;
 }
 
 /* ================== Rezervna kopija ================== */
