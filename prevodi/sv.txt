@@ -262,6 +262,33 @@ Bearbetar…
 Foto på din bil
 Fotografera hela bilen från sidan eller snett. Appen tar bort bakgrunden, skärper bilden och centrerar bilen.
 📷 Lägg till ett foto av din bil
+Motorolja
+Oljefilter
+Luftfilter
+Kupéfilter
+Bränslefilter
+Tändstift
+Glödstift
+Kamrem
+Vattenpump
+Drivrem
+Bromsbelägg
+Bromsskivor
+Bromsvätska
+Kylvätska
+Växellådsolja
+Torkarblad
+Glödlampor
+AC-service
+Stötdämpare
+Felsökning
+Antal
+Kostnad för delar
+Arbetskostnad
+Totalpris
+Ange delar och arbete separat, eller bara totalpriset.
+Delar
+Arbete
 om $1 d
 gick ut för $1 d sedan
 går ut i dag

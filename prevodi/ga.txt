@@ -262,6 +262,33 @@ Sábháil cúltaca (m.sh. chuig Google Drive nó seol chugat féin é)
 Grianghraf de do charr
 Glac grianghraf den charr ar fad ón taobh nó ar fiar. Baineann an aip an cúlra, géaraíonn sí an grianghraf agus cuireann sí an carr sa lár.
 📷 Cuir grianghraf de do charr leis
+Ola innill
+Scagaire ola
+Scagaire aeir
+Scagaire cábáin
+Scagaire breosla
+Plocóidí spréiche
+Plocóidí téite
+Crios ama
+Caidéal uisce
+Crios cúnta
+Ceapa coscáin
+Dioscaí coscáin
+Leacht coscáin
+Fuarthán
+Ola giarbhosca
+Lanna cuimilteora
+Bolgáin
+Athluchtú aerchóirithe
+Turraingeoirí
+Diagnóis
+Líon
+Costas páirteanna
+Costas saothair
+Praghas iomlán
+Cuir isteach páirteanna agus saothar ar leith, nó an praghas iomlán amháin.
+Páirteanna
+Saothar
 i gceann $1 l
 chuaigh as feidhm $1 l ó shin
 ag dul as feidhm inniu

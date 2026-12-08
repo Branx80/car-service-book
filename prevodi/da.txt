@@ -262,6 +262,33 @@ Behandler…
 Foto af din bil
 Fotografér hele bilen fra siden eller skråt. Appen fjerner baggrunden, gør billedet skarpere og centrerer bilen.
 📷 Tilføj et foto af din bil
+Motorolie
+Oliefilter
+Luftfilter
+Kabinefilter
+Brændstoffilter
+Tændrør
+Gløderør
+Tandrem
+Vandpumpe
+Multirem
+Bremseklodser
+Bremseskiver
+Bremsevæske
+Kølervæske
+Gearolie
+Viskerblade
+Pærer
+AC-service
+Støddæmpere
+Fejlsøgning
+Antal
+Pris for dele
+Arbejdsløn
+Samlet pris
+Indtast dele og arbejde hver for sig, eller kun den samlede pris.
+Dele
+Arbejde
 om $1 d
 udløb for $1 d siden
 udløber i dag

@@ -262,6 +262,33 @@ Bezig…
 Foto van je auto
 Fotografeer de hele auto van opzij of schuin. De app verwijdert de achtergrond, maakt de foto scherper en zet de auto in het midden.
 📷 Voeg een foto van je auto toe
+Motorolie
+Oliefilter
+Luchtfilter
+Interieurfilter
+Brandstoffilter
+Bougies
+Gloeibougies
+Distributieriem
+Waterpomp
+Multiriem
+Remblokken
+Remschijven
+Remvloeistof
+Koelvloeistof
+Versnellingsbakolie
+Ruitenwissers
+Lampen
+Aircoservice
+Schokdempers
+Diagnose
+Aantal
+Kosten onderdelen
+Arbeidskosten
+Totaalprijs
+Vul onderdelen en arbeid apart in, of alleen de totaalprijs.
+Onderdelen
+Arbeid
 over $1 d
 $1 d geleden verlopen
 verloopt vandaag

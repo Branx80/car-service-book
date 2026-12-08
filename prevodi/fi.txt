@@ -262,6 +262,33 @@ Käsitellään…
 Kuva autostasi
 Kuvaa koko auto sivulta tai viistosti. Sovellus poistaa taustan, terävöittää kuvan ja keskittää auton.
 📷 Lisää kuva autostasi
+Moottoriöljy
+Öljynsuodatin
+Ilmansuodatin
+Raitisilmasuodatin
+Polttoainesuodatin
+Sytytystulpat
+Hehkutulpat
+Jakohihna
+Vesipumppu
+Apulaitehihna
+Jarrupalat
+Jarrulevyt
+Jarruneste
+Jäähdytysneste
+Vaihteistoöljy
+Pyyhkijänsulat
+Polttimot
+Ilmastoinnin huolto
+Iskunvaimentimet
+Vianmääritys
+Määrä
+Osien hinta
+Työn hinta
+Kokonaishinta
+Syötä osat ja työ erikseen tai vain kokonaishinta.
+Osat
+Työ
 $1 pv päästä
 vanheni $1 pv sitten
 vanhenee tänään

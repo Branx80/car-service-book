@@ -262,6 +262,33 @@ Apdorojama…
 Jūsų automobilio nuotrauka
 Nufotografuokite visą automobilį iš šono arba įstrižai. Programėlė pašalina foną, paryškina nuotrauką ir centruoja automobilį.
 📷 Pridėkite savo automobilio nuotrauką
+Variklio alyva
+Alyvos filtras
+Oro filtras
+Salono filtras
+Kuro filtras
+Uždegimo žvakės
+Kaitinimo žvakės
+Paskirstymo diržas
+Vandens siurblys
+Pagalbinis diržas
+Stabdžių kaladėlės
+Stabdžių diskai
+Stabdžių skystis
+Aušinimo skystis
+Pavarų dėžės alyva
+Valytuvai
+Lemputės
+Kondicionieriaus pildymas
+Amortizatoriai
+Diagnostika
+Kiekis
+Detalių kaina
+Darbo kaina
+Bendra kaina
+Įveskite detales ir darbą atskirai arba tik bendrą kainą.
+Detalės
+Darbas
 po $1 d.
 baigėsi prieš $1 d.
 baigiasi šiandien

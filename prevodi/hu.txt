@@ -262,6 +262,33 @@ Feldolgozás…
 Az autód fotója
 Fotózd le az egész autót oldalról vagy ferdén. Az app eltávolítja a hátteret, élesíti a képet és középre teszi az autót.
 📷 Fotó hozzáadása az autóról
+Motorolaj
+Olajszűrő
+Levegőszűrő
+Pollenszűrő
+Üzemanyagszűrő
+Gyújtógyertyák
+Izzítógyertyák
+Vezérműszíj
+Vízpumpa
+Hosszbordás szíj
+Fékbetétek
+Féktárcsák
+Fékfolyadék
+Hűtőfolyadék
+Váltóolaj
+Ablaktörlő lapátok
+Izzók
+Klímatöltés
+Lengéscsillapítók
+Diagnosztika
+Darabszám
+Alkatrészek ára
+Munkadíj
+Teljes ár
+Add meg külön az alkatrészeket és a munkadíjat, vagy csak a teljes árat.
+Alkatrészek
+Munkadíj
 $1 nap múlva
 $1 napja lejárt
 ma jár le

@@ -262,6 +262,33 @@ Vinn úr…
 Mynd af bílnum þínum
 Taktu mynd af öllum bílnum frá hlið eða á ská. Appið fjarlægir bakgrunninn, skerpir myndina og setur bílinn í miðjuna.
 📷 Bættu við mynd af bílnum þínum
+Vélarolía
+Olíusía
+Loftsía
+Frjókornasía
+Eldsneytissía
+Kerti
+Glóðarkerti
+Tímareim
+Vatnsdæla
+Viftureim
+Bremsuklossar
+Bremsudiskar
+Bremsuvökvi
+Kælivökvi
+Gírolía
+Þurrkublöð
+Perur
+Áfylling á loftkælingu
+Demparar
+Bilanagreining
+Fjöldi
+Kostnaður varahluta
+Vinnukostnaður
+Heildarverð
+Sláðu inn varahluti og vinnu sér, eða bara heildarverð.
+Varahlutir
+Vinna
 eftir $1 d
 rann út fyrir $1 d
 rennur út í dag

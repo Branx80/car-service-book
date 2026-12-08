@@ -262,6 +262,33 @@ Apstrādā…
 Tava auto foto
 Nofotografē visu auto no sāniem vai slīpi. Lietotne noņem fonu, uzlabo asumu un novieto auto centrā.
 📷 Pievieno sava auto foto
+Motoreļļa
+Eļļas filtrs
+Gaisa filtrs
+Salona filtrs
+Degvielas filtrs
+Aizdedzes sveces
+Kvēlsveces
+Zobsiksna
+Ūdens sūknis
+Palīgsiksna
+Bremžu kluči
+Bremžu diski
+Bremžu šķidrums
+Dzesēšanas šķidrums
+Pārnesumkārbas eļļa
+Stikla tīrītāji
+Spuldzes
+Kondicioniera uzpilde
+Amortizatori
+Diagnostika
+Daudzums
+Detaļu cena
+Darba cena
+Kopējā cena
+Ievadi detaļas un darbu atsevišķi vai tikai kopējo cenu.
+Detaļas
+Darbs
 pēc $1 d
 beidzās pirms $1 d
 beidzas šodien

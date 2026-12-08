@@ -262,6 +262,33 @@ Obrađujem…
 Slika tvog auta
 Slikaj cijeli auto sa strane ili ukoso. Aplikacija sama ukloni pozadinu, izoštri sliku i postavi auto u sredinu.
 📷 Dodaj sliku svog auta
+Motorno ulje
+Filter ulja
+Filter zraka
+Filter kabine
+Filter goriva
+Svjećice
+Grijači
+Zupčasti kaiš
+Pumpa za vodu
+Pomoćni kaiš
+Kočione pločice
+Kočioni diskovi
+Kočiona tečnost
+Antifriz
+Ulje mjenjača
+Metlice brisača
+Sijalice
+Punjenje klime
+Amortizeri
+Dijagnostika
+Broj komada
+Cijena dijelova
+Cijena rada
+Ukupna cijena
+Upiši dijelove i rad posebno ili samo ukupnu cijenu.
+Dijelovi
+Rad
 za $1 d
 isteklo prije $1 d
 istječe danas

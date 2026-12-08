@@ -262,6 +262,33 @@ Traitement…
 Photo de votre voiture
 Photographiez toute la voiture de côté ou de trois quarts. L'application supprime l'arrière-plan, rend la photo plus nette et centre la voiture.
 📷 Ajouter une photo de votre voiture
+Huile moteur
+Filtre à huile
+Filtre à air
+Filtre d'habitacle
+Filtre à carburant
+Bougies d'allumage
+Bougies de préchauffage
+Courroie de distribution
+Pompe à eau
+Courroie d'accessoires
+Plaquettes de frein
+Disques de frein
+Liquide de frein
+Liquide de refroidissement
+Huile de boîte
+Balais d'essuie-glace
+Ampoules
+Recharge clim
+Amortisseurs
+Diagnostic
+Quantité
+Coût des pièces
+Coût de la main-d'œuvre
+Prix total
+Saisis les pièces et la main-d'œuvre séparément, ou seulement le prix total.
+Pièces
+Main-d'œuvre
 dans $1 j
 expiré depuis $1 j
 expire aujourd'hui

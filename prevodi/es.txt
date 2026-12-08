@@ -262,6 +262,33 @@ Procesando…
 Foto de tu coche
 Fotografía el coche entero de lado o en diagonal. La app quita el fondo, enfoca la foto y centra el coche.
 📷 Añadir una foto de tu coche
+Aceite de motor
+Filtro de aceite
+Filtro de aire
+Filtro de habitáculo
+Filtro de combustible
+Bujías
+Calentadores
+Correa de distribución
+Bomba de agua
+Correa auxiliar
+Pastillas de freno
+Discos de freno
+Líquido de frenos
+Anticongelante
+Aceite de caja de cambios
+Escobillas
+Bombillas
+Carga de aire acondicionado
+Amortiguadores
+Diagnosis
+Cantidad
+Coste de piezas
+Coste de mano de obra
+Precio total
+Introduce piezas y mano de obra por separado, o solo el precio total.
+Piezas
+Mano de obra
 en $1 d
 caducado hace $1 d
 caduca hoy

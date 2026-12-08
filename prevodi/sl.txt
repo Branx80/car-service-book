@@ -262,6 +262,33 @@ Obdelujem…
 Slika tvojega avta
 Fotografiraj cel avto s strani ali poševno. Aplikacija sama odstrani ozadje, izostri sliko in postavi avto na sredino.
 📷 Dodaj sliko svojega avta
+Motorno olje
+Oljni filter
+Zračni filter
+Kabinski filter
+Filter goriva
+Vžigalne svečke
+Grelne svečke
+Zobati jermen
+Vodna črpalka
+Pomožni jermen
+Zavorne ploščice
+Zavorni diski
+Zavorna tekočina
+Hladilna tekočina
+Olje menjalnika
+Brisalci
+Žarnice
+Polnjenje klime
+Amortizerji
+Diagnostika
+Število kosov
+Cena delov
+Cena dela
+Skupna cena
+Vpiši dele in delo ločeno ali samo skupno ceno.
+Deli
+Delo
 čez $1 d
 poteklo pred $1 d
 poteče danes

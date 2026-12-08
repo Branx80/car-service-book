@@ -11,14 +11,14 @@ files={os.path.basename(f)[:-4] for f in glob.glob(D+'*.txt') if not f.endswith(
 assert files==set(ORDER), (files^set(ORDER))
 for L in ORDER:
     lines=open(D+L+'.txt',encoding='utf-8').read().rstrip('\n').split('\n')
-    assert len(lines)==304, (L,len(lines))
+    NK=len(keys); assert len(lines)==1+NK+19+21, (L,len(lines))
     code,name,loc=lines[0].split('|'); assert code==L
     langs.append([code,name,loc])
-    tr=lines[1:264]; assert len(tr)==len(keys)
+    tr=lines[1:1+NK]; assert len(tr)==len(keys)
     d={'🚗 Car Service Book':'🚗 Car Service Book'}; d.update(dict(zip(keys,tr)))
     DICT[L]=d
-    rx[L]=[[p,r] for p,r in zip(SR_RX,lines[264:283])]+[[r"^(\d{4})\.$","$1"]]
-    w[L]=lines[283:304]; assert len(w[L])==21
+    rx[L]=[[p,r] for p,r in zip(SR_RX,lines[1+NK:1+NK+19])]+[[r"^(\d{4})\.$","$1"]]
+    w[L]=lines[1+NK+19:1+NK+40]; assert len(w[L])==21
 FN = r'''
 window.I18N_FN = (() => {
   const W = (L, i) => (window.I18N_DATA.w[L] || [])[i];

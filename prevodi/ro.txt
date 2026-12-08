@@ -262,6 +262,33 @@ Se procesează…
 Fotografia mașinii tale
 Fotografiază toată mașina din lateral sau din unghi. Aplicația elimină fundalul, clarifică poza și centrează mașina.
 📷 Adaugă o fotografie a mașinii
+Ulei motor
+Filtru de ulei
+Filtru de aer
+Filtru de habitaclu
+Filtru de combustibil
+Bujii
+Bujii incandescente
+Curea de distribuție
+Pompă de apă
+Curea accesorii
+Plăcuțe de frână
+Discuri de frână
+Lichid de frână
+Antigel
+Ulei cutie de viteze
+Ștergătoare
+Becuri
+Încărcare AC
+Amortizoare
+Diagnoză
+Număr de bucăți
+Cost piese
+Cost manoperă
+Preț total
+Introdu piesele și manopera separat sau doar prețul total.
+Piese
+Manoperă
 peste $1 z
 expirat acum $1 z
 expiră azi

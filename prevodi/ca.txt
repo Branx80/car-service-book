@@ -262,6 +262,33 @@ Processant…
 Foto del teu cotxe
 Fotografia tot el cotxe de costat o en diagonal. L'app elimina el fons, millora la nitidesa i centra el cotxe.
 📷 Afegeix una foto del teu cotxe
+Oli de motor
+Filtre d'oli
+Filtre d'aire
+Filtre d'habitacle
+Filtre de combustible
+Bugies
+Escalfadors
+Corretja de distribució
+Bomba d'aigua
+Corretja auxiliar
+Pastilles de fre
+Discos de fre
+Líquid de frens
+Anticongelant
+Oli de la caixa de canvis
+Eixugaparabrises
+Bombetes
+Càrrega d'aire condicionat
+Amortidors
+Diagnosi
+Quantitat
+Cost de les peces
+Cost de la mà d'obra
+Preu total
+Introdueix peces i mà d'obra per separat, o només el preu total.
+Peces
+Mà d'obra
 d'aquí a $1 d
 va caducar fa $1 d
 caduca avui

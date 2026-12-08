@@ -262,6 +262,33 @@ Zpracovávám…
 Fotka tvého auta
 Vyfoť celé auto z boku nebo šikmo. Aplikace sama odstraní pozadí, zaostří fotku a umístí auto doprostřed.
 📷 Přidat fotku svého auta
+Motorový olej
+Olejový filtr
+Vzduchový filtr
+Kabinový filtr
+Palivový filtr
+Zapalovací svíčky
+Žhavicí svíčky
+Rozvodový řemen
+Vodní pumpa
+Řemen příslušenství
+Brzdové destičky
+Brzdové kotouče
+Brzdová kapalina
+Chladicí kapalina
+Převodový olej
+Stěrače
+Žárovky
+Plnění klimatizace
+Tlumiče
+Diagnostika
+Počet kusů
+Cena dílů
+Cena práce
+Celková cena
+Zadej díly a práci zvlášť, nebo jen celkovou cenu.
+Díly
+Práce
 za $1 d
 vypršelo před $1 d
 vyprší dnes

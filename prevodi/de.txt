@@ -262,6 +262,33 @@ Wird verarbeitet…
 Foto deines Autos
 Fotografiere das ganze Auto von der Seite oder schräg. Die App entfernt den Hintergrund, schärft das Foto und zentriert das Auto.
 📷 Foto deines Autos hinzufügen
+Motoröl
+Ölfilter
+Luftfilter
+Innenraumfilter
+Kraftstofffilter
+Zündkerzen
+Glühkerzen
+Zahnriemen
+Wasserpumpe
+Keilrippenriemen
+Bremsbeläge
+Bremsscheiben
+Bremsflüssigkeit
+Kühlmittel
+Getriebeöl
+Scheibenwischer
+Glühlampen
+Klimaservice
+Stoßdämpfer
+Diagnose
+Stückzahl
+Teilekosten
+Arbeitskosten
+Gesamtpreis
+Teile und Arbeit getrennt eintragen oder nur den Gesamtpreis.
+Teile
+Arbeit
 in $1 T
 seit $1 T abgelaufen
 läuft heute ab

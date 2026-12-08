@@ -262,6 +262,33 @@ Qed nipproċessa…
 Ritratt tal-karozza tiegħek
 Ħu ritratt tal-karozza kollha mill-ġenb jew mill-ġenb b'angolu. L-app tneħħi l-isfond, tagħmel ir-ritratt aktar ċar u tpoġġi l-karozza fiċ-ċentru.
 📷 Żid ritratt tal-karozza tiegħek
+Żejt tal-magna
+Filtru taż-żejt
+Filtru tal-arja
+Filtru tal-kabina
+Filtru tal-fjuwil
+Spark plugs
+Glow plugs
+Timing belt
+Pompa tal-ilma
+Ċinga awżiljarja
+Brake pads
+Diski tal-brejk
+Fluwidu tal-brejk
+Coolant
+Żejt tal-gearbox
+Wipers
+Bozoz
+Iċċarġjar tal-arja kkundizzjonata
+Shock absorbers
+Dijanjostika
+Kwantità
+Spiża tal-partijiet
+Spiża tax-xogħol
+Prezz totali
+Daħħal il-partijiet u x-xogħol separatament, jew il-prezz totali biss.
+Partijiet
+Xogħol
 fi $1 j
 skada $1 j ilu
 jiskadi llum

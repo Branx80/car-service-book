@@ -262,6 +262,33 @@ Töötlen…
 Sinu auto foto
 Pildista kogu autot küljelt või nurga alt. Rakendus eemaldab tausta, teravdab pilti ja paigutab auto keskele.
 📷 Lisa oma auto foto
+Mootoriõli
+Õlifilter
+Õhufilter
+Salongifilter
+Kütusefilter
+Süüteküünlad
+Hõõgküünlad
+Hammasrihm
+Veepump
+Lisaseadmete rihm
+Piduriklotsid
+Pidurikettad
+Pidurivedelik
+Jahutusvedelik
+Käigukastiõli
+Klaasipuhastid
+Pirnid
+Kliimaseadme täitmine
+Amortisaatorid
+Diagnostika
+Kogus
+Varuosade hind
+Töö hind
+Koguhind
+Sisesta varuosad ja töö eraldi või ainult koguhind.
+Varuosad
+Töö
 $1 p pärast
 aegus $1 p tagasi
 aegub täna

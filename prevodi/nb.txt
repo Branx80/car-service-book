@@ -262,6 +262,33 @@ Behandler…
 Bilde av bilen din
 Ta bilde av hele bilen fra siden eller på skrå. Appen fjerner bakgrunnen, gjør bildet skarpere og sentrerer bilen.
 📷 Legg til et bilde av bilen din
+Motorolje
+Oljefilter
+Luftfilter
+Kupéfilter
+Drivstoffilter
+Tennplugger
+Gløderør
+Registerreim
+Vannpumpe
+Multirem
+Bremseklosser
+Bremseskiver
+Bremsevæske
+Kjølevæske
+Girolje
+Vindusviskere
+Lyspærer
+AC-service
+Støtdempere
+Feilsøking
+Antall
+Pris for deler
+Arbeidskostnad
+Totalpris
+Fyll inn deler og arbeid hver for seg, eller bare totalprisen.
+Deler
+Arbeid
 om $1 d
 utløp for $1 d siden
 utløper i dag

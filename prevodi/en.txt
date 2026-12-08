@@ -262,6 +262,33 @@ Processing…
 Photo of your car
 Photograph the whole car from the side or at an angle. The app removes the background, sharpens the photo and centres the car.
 📷 Add a photo of your car
+Engine oil
+Oil filter
+Air filter
+Cabin filter
+Fuel filter
+Spark plugs
+Glow plugs
+Timing belt
+Water pump
+Auxiliary belt
+Brake pads
+Brake discs
+Brake fluid
+Coolant
+Gearbox oil
+Wiper blades
+Bulbs
+A/C recharge
+Shock absorbers
+Diagnostics
+Quantity
+Parts cost
+Labour cost
+Total price
+Enter parts and labour separately, or just the total price.
+Parts
+Labour
 in $1 d
 expired $1 d ago
 expires today

@@ -262,6 +262,33 @@ Duke përpunuar…
 Foto e makinës tënde
 Fotografo të gjithë makinën nga ana ose pjerrtas. Aplikacioni heq vetë sfondin, e qartëson foton dhe e vendos makinën në qendër.
 📷 Shto foton e makinës
+Vaj motori
+Filtër vaji
+Filtër ajri
+Filtër kabine
+Filtër karburanti
+Kandela
+Kandela ngrohëse
+Rrip distribucioni
+Pompë uji
+Rrip ndihmës
+Pllaka frenash
+Disqe frenash
+Lëng frenash
+Antifriz
+Vaj kambio
+Fshirëse xhamash
+Llamba
+Mbushje kondicioneri
+Amortizatorë
+Diagnostikim
+Sasia
+Kostoja e pjesëve
+Kostoja e punës
+Çmimi total
+Shkruaj pjesët dhe punën veçmas, ose vetëm çmimin total.
+Pjesë
+Punë
 pas $1 d
 skadoi para $1 d
 skadon sot

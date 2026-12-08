@@ -262,6 +262,33 @@ Przetwarzanie…
 Zdjęcie twojego auta
 Sfotografuj całe auto z boku lub pod kątem. Aplikacja sama usunie tło, wyostrzy zdjęcie i ustawi auto na środku.
 📷 Dodaj zdjęcie swojego auta
+Olej silnikowy
+Filtr oleju
+Filtr powietrza
+Filtr kabinowy
+Filtr paliwa
+Świece zapłonowe
+Świece żarowe
+Pasek rozrządu
+Pompa wody
+Pasek osprzętu
+Klocki hamulcowe
+Tarcze hamulcowe
+Płyn hamulcowy
+Płyn chłodniczy
+Olej skrzyni biegów
+Wycieraczki
+Żarówki
+Nabicie klimatyzacji
+Amortyzatory
+Diagnostyka
+Liczba sztuk
+Koszt części
+Koszt robocizny
+Cena całkowita
+Wpisz części i robociznę osobno albo tylko cenę całkowitą.
+Części
+Robocizna
 za $1 d
 wygasło $1 d temu
 wygasa dziś

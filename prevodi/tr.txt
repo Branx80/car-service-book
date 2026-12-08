@@ -262,6 +262,33 @@ Yedeği kaydet (ör. Google Drive'a ya da kendine gönder)
 Aracının fotoğrafı
 Aracın tamamını yandan veya çaprazdan çek. Uygulama arka planı kaldırır, fotoğrafı netleştirir ve aracı ortalar.
 📷 Aracının fotoğrafını ekle
+Motor yağı
+Yağ filtresi
+Hava filtresi
+Polen filtresi
+Yakıt filtresi
+Bujiler
+Kızdırma bujileri
+Triger kayışı
+Su pompası
+V kayışı
+Fren balataları
+Fren diskleri
+Fren hidroliği
+Antifriz
+Şanzıman yağı
+Silecekler
+Ampuller
+Klima gazı dolumu
+Amortisörler
+Arıza tespiti
+Adet
+Parça ücreti
+İşçilik ücreti
+Toplam fiyat
+Parça ve işçiliği ayrı gir ya da sadece toplam fiyatı yaz.
+Parçalar
+İşçilik
 $1 gün içinde
 $1 gün önce doldu
 bugün doluyor

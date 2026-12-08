@@ -262,6 +262,33 @@ A processar…
 Foto do seu carro
 Fotografe o carro inteiro de lado ou na diagonal. A app remove o fundo, torna a foto mais nítida e centra o carro.
 📷 Adicionar foto do seu carro
+Óleo do motor
+Filtro de óleo
+Filtro de ar
+Filtro do habitáculo
+Filtro de combustível
+Velas de ignição
+Velas de incandescência
+Correia de distribuição
+Bomba de água
+Correia de acessórios
+Pastilhas de travão
+Discos de travão
+Líquido de travões
+Líquido de refrigeração
+Óleo da caixa
+Escovas limpa-vidros
+Lâmpadas
+Carga do ar condicionado
+Amortecedores
+Diagnóstico
+Quantidade
+Custo das peças
+Custo da mão de obra
+Preço total
+Indica peças e mão de obra em separado, ou só o preço total.
+Peças
+Mão de obra
 daqui a $1 d
 expirou há $1 d
 expira hoje

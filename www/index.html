@@ -122,6 +122,20 @@
   .seg button { background: none; color: var(--text); flex: 1; padding: 6px 10px; border-radius: 7px; font-weight: 500; font-size: 14px; }
   .seg button.on { background: #fff; color: var(--text); box-shadow: 0 3px 8px rgba(0,0,0,.12), 0 3px 1px rgba(0,0,0,.04); }
   select.pick { width: 100%; font-size: 16px; }
+  .checks { display: flex; flex-wrap: wrap; gap: 7px; }
+  .checks label.chk { display: inline-block; margin: 0; cursor: pointer; }
+  .checks label.chk input { display: none; }
+  .checks label.chk span { display: inline-block; padding: 7px 12px; border-radius: 99px; background: #fff; color: var(--text); font-size: 14px;
+                           box-shadow: inset 0 0 0 1px rgba(60,60,67,.18); }
+  .checks label.chk input:checked + span { background: var(--accent); color: #fff; box-shadow: none; }
+  .checks label.chk input:checked + span::before { content: '✓ '; }
+  .segr { flex-wrap: nowrap; }
+  .segr label { flex: 1; margin: 0; cursor: pointer; text-align: center; }
+  .segr input { display: none; }
+  .segr span { display: block; padding: 7px 0; border-radius: 7px; font-weight: 600; font-size: 15px; color: var(--text); }
+  .segr input:checked + span { background: #fff; box-shadow: 0 3px 8px rgba(0,0,0,.12), 0 3px 1px rgba(0,0,0,.04); }
+  .tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 6px; }
+  .tags span { background: var(--fill); border-radius: 99px; padding: 3px 9px; font-size: 12.5px; color: #3a3a3c; }
   .chips { display: flex; gap: 2px; flex-wrap: wrap; margin-bottom: 12px; background: var(--fill); border-radius: 9px; padding: 2px; }
   .chips button { background: none; color: var(--text); padding: 6px 10px; font-size: 13px; font-weight: 500; border-radius: 7px; flex: 1; }
   .chips button.on { background: #fff; color: var(--text); box-shadow: 0 3px 8px rgba(0,0,0,.12); }
@@ -260,6 +274,9 @@ const EXPENSE_TYPES = ['Parking', 'Pranje', 'Putarina', 'Kazna', 'Oprema', 'Osta
 const DOC_TYPES = ['Saobraćajna dozvola', 'Polisa osiguranja', 'Račun', 'Zapisnik tehničkog', 'Fotografija auta', 'Ostalo'];
 const TIRE_ACTIONS = ['Kupovina novih guma', 'Montaža zimskih', 'Montaža letnjih', 'Rotacija guma', 'Popravka / krpljenje', 'Balansiranje', 'Ostalo'];
 const TIRE_SEASONS = ['Zimske', 'Letnje', 'Celogodišnje'];
+const SERVICE_ITEMS = ['Motorno ulje', 'Filter ulja', 'Filter vazduha', 'Filter kabine', 'Filter goriva', 'Svećice', 'Grejači', 'Zupčasti kaiš', 'Pumpa za vodu', 'Pomoćni kaiš',
+  'Kočione pločice', 'Kočioni diskovi', 'Kočiona tečnost', 'Antifriz', 'Ulje menjača', 'Akumulator', 'Metlice brisača', 'Sijalice', 'Punjenje klime', 'Amortizeri', 'Kvačilo', 'Dijagnostika'];
+const tList = a => (a || []).map(x => t(x)).join(', ');
 const CAR_MAKES = {"Abarth":["500","595","695","124 Spider","Punto Evo","500e"],"Aiways":["U5","U6"],"Alfa Romeo":["33","75","145","146","147","155","156","159","164","166","Brera","Giulia","Giulietta","GT","GTV","Junior","MiTo","Spider","Stelvio","Tonale"],"Alpine":["A110","A290"],"Aston Martin":["DB9","DB11","DB12","DBX","Rapide","Vantage"],"Audi":["80","90","100","A1","A2","A3","A4","A4 Allroad","A5","A6","A6 Allroad","A7","A8","e-tron","e-tron GT","Q2","Q3","Q4 e-tron","Q5","Q6 e-tron","Q7","Q8","R8","RS3","RS4","RS6","S3","S4","TT"],"Bentley":["Bentayga","Continental GT","Flying Spur"],"BMW":["Serija 1","Serija 2","Serija 2 Active Tourer","Serija 3","Serija 4","Serija 5","Serija 6","Serija 7","Serija 8","i3","i4","i5","i7","iX","iX1","iX3","M2","M3","M4","M5","X1","X2","X3","X4","X5","X6","X7","Z3","Z4"],"BYD":["Atto 3","Dolphin","Han","Seal","Seal U","Tang"],"Cadillac":["Escalade","CT6","XT5"],"Chevrolet":["Aveo","Camaro","Captiva","Cruze","Epica","Kalos","Lacetti","Matiz","Nubira","Orlando","Spark","Trax","Volt"],"Chrysler":["300C","Grand Voyager","PT Cruiser","Voyager"],"Citroën":["AX","Berlingo","BX","C1","C2","C3","C3 Aircross","C3 Picasso","C4","C4 Cactus","C4 Picasso","C4 X","C5","C5 Aircross","C5 X","C8","C-Crosser","C-Elysée","DS3","DS4","DS5","Jumper","Jumpy","Nemo","Saxo","Spacetourer","Xantia","Xsara","Xsara Picasso","ZX","ë-C4"],"Cupra":["Born","Formentor","Leon","Ateca","Tavascan","Terramar"],"Dacia":["1300","1310","Bigster","Dokker","Duster","Jogger","Lodgy","Logan","Logan MCV","Sandero","Sandero Stepway","Spring"],"Daewoo":["Espero","Kalos","Lanos","Leganza","Matiz","Nexia","Nubira","Tacuma"],"Daihatsu":["Charade","Cuore","Materia","Sirion","Terios"],"Dodge":["Caliber","Challenger","Charger","Durango","Journey","Nitro","RAM"],"DS":["DS 3","DS 4","DS 5","DS 7","DS 9"],"Ferrari":["296","458","488","812","California","F8","Portofino","Purosangue","Roma","SF90"],"Fiat":["126","500","500L","500X","500e","600","Barchetta","Brava","Bravo","Croma","Doblo","Ducato","Fiorino","Freemont","Grande Punto","Idea","Linea","Marea","Multipla","Palio","Panda","Punto","Punto Evo","Qubo","Scudo","Sedici","Seicento","Stilo","Tempra","Tipo","Ulysse","Uno"],"Fisker":["Ocean"],"Ford":["B-Max","Bronco","C-Max","EcoSport","Edge","Escort","Explorer","Fiesta","Focus","Fusion","Galaxy","Ka","Ka+","Kuga","Mondeo","Mustang","Mustang Mach-E","Puma","Ranger","S-Max","Sierra","Tourneo Connect","Tourneo Courier","Tourneo Custom","Transit","Transit Connect","Transit Custom"],"Genesis":["G70","G80","GV60","GV70","GV80"],"Honda":["Accord","City","Civic","CR-V","CR-Z","e","FR-V","HR-V","Insight","Jazz","Legend","Prelude","ZR-V"],"Hyundai":["Accent","Atos","Bayon","Coupe","Elantra","Galloper","Genesis","Getz","H-1","i10","i20","i30","i40","Ioniq","Ioniq 5","Ioniq 6","ix20","ix35","Kona","Matrix","Santa Fe","Sonata","Terracan","Trajet","Tucson"],"Infiniti":["FX","Q30","Q50","QX70"],"Isuzu":["D-Max"],"Iveco":["Daily"],"Jaguar":["E-Pace","F-Pace","F-Type","I-Pace","S-Type","XE","XF","XJ","X-Type"],"Jeep":["Avenger","Cherokee","Commander","Compass","Grand Cherokee","Renegade","Wrangler"],"Kia":["Carens","Carnival","Ceed","Cerato","EV3","EV6","EV9","Magentis","Niro","Opirus","Optima","Picanto","ProCeed","Rio","Sorento","Soul","Sportage","Stinger","Stonic","Venga","XCeed"],"Lada":["110","111","112","2101","2105","2107","Granta","Kalina","Largus","Niva","Priora","Samara","Vesta","XRAY"],"Lamborghini":["Huracán","Revuelto","Urus"],"Lancia":["Delta","Kappa","Lybra","Musa","Phedra","Thema","Thesis","Ypsilon"],"Land Rover":["Defender","Discovery","Discovery Sport","Freelander","Range Rover","Range Rover Evoque","Range Rover Sport","Range Rover Velar"],"Lexus":["CT","ES","IS","LBX","NX","RX","UX"],"Lynk & Co":["01","02"],"Maserati":["Ghibli","Grecale","Levante","Quattroporte"],"Mazda":["2","3","5","6","121","323","626","CX-3","CX-30","CX-5","CX-60","CX-7","CX-80","MX-30","MX-5","Premacy","RX-8"],"Mercedes-Benz":["A klasa","B klasa","C klasa","CL","CLA","CLK","CLS","E klasa","EQA","EQB","EQC","EQE","EQS","G klasa","GL","GLA","GLB","GLC","GLE","GLK","GLS","M klasa","R klasa","S klasa","SL","SLK","Sprinter","V klasa","Vaneo","Viano","Vito","X klasa","190","W124"],"MG":["3","4","5","HS","Marvel R","MG4","MG5","ZS","Cyberster"],"Mini":["Cabrio","Clubman","Cooper","Countryman","Coupe","One","Paceman","Aceman"],"Mitsubishi":["ASX","Carisma","Colt","Eclipse Cross","Galant","Grandis","L200","Lancer","Outlander","Pajero","Pajero Pinin","Space Star","Space Wagon"],"Moskvič":["2140","412","Aleko"],"Nissan":["Almera","Almera Tino","Ariya","Juke","Leaf","Micra","Murano","Navara","Note","NV200","Pathfinder","Patrol","Primera","Pulsar","Qashqai","Qashqai+2","Sunny","Terrano","Townstar","X-Trail"],"Opel":["Adam","Agila","Ampera","Antara","Ascona","Astra","Calibra","Cascada","Combo","Corsa","Crossland","Frontera","Grandland","Insignia","Kadett","Karl","Meriva","Mokka","Movano","Omega","Rocks-e","Signum","Tigra","Vectra","Vivaro","Zafira"],"Peugeot":["106","107","108","205","206","206+","207","208","301","306","307","308","309","405","406","407","408","508","605","607","807","1007","2008","3008","4007","5008","Bipper","Boxer","Expert","iOn","Partner","Rifter","RCZ","Traveller"],"Polestar":["2","3","4"],"Porsche":["911","718 Boxster","718 Cayman","Cayenne","Macan","Panamera","Taycan"],"Renault":["4","5","Arkana","Austral","Captur","Clio","Espace","Express","Fluence","Grand Scenic","Kadjar","Kangoo","Koleos","Laguna","Latitude","Master","Megane","Megane E-Tech","Modus","Rafale","R19","Safrane","Scenic","Symbol","Talisman","Thalia","Trafic","Twingo","Twizy","Vel Satis","Zoe"],"Rolls-Royce":["Cullinan","Ghost","Phantom"],"Rover":["25","45","75","200","400"],"Saab":["9-3","9-5","900"],"Seat":["Alhambra","Altea","Arona","Arosa","Ateca","Cordoba","Exeo","Ibiza","Leon","Marbella","Mii","Tarraco","Toledo"],"Škoda":["105","120","Citigo","Elroq","Enyaq","Fabia","Favorit","Felicia","Kamiq","Karoq","Kodiaq","Octavia","Rapid","Roomster","Scala","Superb","Yeti"],"Smart":["ForFour","ForTwo","Roadster","#1","#3"],"SsangYong":["Actyon","Korando","Kyron","Musso","Rexton","Rodius","Tivoli","Torres","XLV"],"Subaru":["BRZ","Forester","Impreza","Justy","Legacy","Levorg","Outback","Solterra","XV"],"Suzuki":["Alto","Baleno","Celerio","Grand Vitara","Ignis","Jimny","Liana","S-Cross","Splash","Swace","Swift","SX4","Across","Vitara","Wagon R+"],"Tesla":["Model 3","Model S","Model X","Model Y","Cybertruck"],"Toyota":["Auris","Avensis","Aygo","Aygo X","bZ4X","Camry","Carina","Celica","C-HR","Corolla","Corolla Cross","Corolla Verso","GR86","GR Yaris","Highlander","Hilux","iQ","Land Cruiser","Mirai","Prius","Proace","Proace City","RAV4","Starlet","Supra","Urban Cruiser","Verso","Yaris","Yaris Cross"],"Trabant":["601"],"Volkswagen":["Amarok","Arteon","Beetle","Bora","Buba","Caddy","California","Caravelle","Corrado","Crafter","Eos","Fox","Golf","Golf Plus","Golf Sportsvan","Golf Variant","ID.3","ID.4","ID.5","ID.7","ID. Buzz","Jetta","Lupo","Multivan","Passat","Passat Variant","Passat CC","Phaeton","Polo","Scirocco","Sharan","Taigo","T-Cross","Tiguan","Tiguan Allspace","Touareg","Touran","Transporter","T-Roc","Up!","Vento"],"Volvo":["240","440","740","850","940","C30","C40","EX30","EX90","S40","S60","S70","S80","S90","V40","V50","V60","V70","V90","XC40","XC60","XC70","XC90"],"Wartburg":["353"],"Zastava":["10","101","128","750 (Fića)","Florida","Koral","Skala","Yugo"]};
 const MODEL_BODY = {
   'SUV / džip': /bigster|formentor|tavascan|terramar|atto|tang|seal u|escalade|xt5|durango|journey|nitro|ds 7|purosangue|bronco|edge|ecosport|explorer|gv[678]0|zr-v|bayon|galloper|terracan|ioniq 5|qx70|d-max|[efi]-pace|avenger|cherokee|commander|compass|renegade|wrangler|ev[39]|xray|urus|defender|discovery|freelander|range rover|lbx|\bnx\b|\brx\b|\bux\b|levante|grecale|cx-[678]0|cx-7|mx-30|eq[abc]|g klasa|gl[bks]?\b|m klasa|\bhs\b|\bzs\b|marvel|countryman|aceman|eclipse cross|ariya|murano|pathfinder|patrol|terrano|antara|frontera|4007|rifter|austral|koleos|rafale|cullinan|tarraco|elroq|#[13]|actyon|korando|kyron|musso|rexton|tivoli|torres|xlv|forester|outback|solterra|\bxv\b|across|grand vitara|ex30|ex90|xc70|bz4x|corolla cross|highlander|urban cruiser|yaris cross|taigo|t-cross|id\.[45]|cybertruck|macan|cayenne|bentayga|dbx|ocean|u[56]\b|tiguan|touareg|t-roc|q[2-8]|x[1-7]\b|gl[abce]|stelvio|captiva|duster|kuga|puma|cr-v|hr-v|ix35|kona|santa|tucson|niro|sorento|sportage|stonic|xceed|niva|cx-|asx|outlander|pajero|juke|qashqai|x-trail|mokka|grandland|crossland|2008|3008|5008|captur|kadjar|arkana|arona|ateca|kamiq|karoq|kodiaq|yeti|enyaq|vitara|s-cross|jimny|model y|model x|rav4|c-hr|land cruiser|xc[469]0|e-tron|i3/i,
@@ -372,7 +389,7 @@ function settings() {
       <input type="file" id="imp" accept=".json,application/json" style="display:none" onchange="importData(this.files[0])">
     </div></div>
   <div class="card"><h2>Verzija</h2><div class="row"><span>Besplatna verzija · do ${MAX_FREE_CARS} vozila</span><span class="badge-pro">PRO uskoro</span></div>
-    <p class="muted">Car Service Book 1.3.1</p></div>`;
+    <p class="muted">Car Service Book 1.4</p></div>`;
 }
 function setOpt(k, v) { S[k] = v; save(); render(); }
 
@@ -429,6 +446,8 @@ function serviceRow(s) {
   return `<div class="item" onclick="serviceForm('${s.id}')" style="cursor:pointer">
     <div class="row"><b>${esc(s.type)}</b><b>${s.cost ? fmtMoney(s.cost) : ''}</b></div>
     <div class="muted">${fmtDate(s.date)} · ${fmtNum(s.km)} km${s.shop ? ' · ' + esc(s.shop) : ''}${s.receipt ? ' · 🧾 račun' : ''}</div>
+    ${(s.items || []).length ? `<div class="tags">${s.items.map(x => `<span>${esc(x)}</span>`).join('')}</div>` : ''}
+    ${s.partsCost || s.laborCost ? `<div class="muted" style="margin-top:3px"><span>Delovi</span> ${fmtMoney(s.partsCost)} · <span>Rad</span> ${fmtMoney(s.laborCost)}</div>` : ''}
     ${s.notes ? `<div style="font-size:14px;margin-top:4px">${esc(s.notes)}</div>` : ''}</div>`;
 }
 function services() {
@@ -489,7 +508,7 @@ function tires() {
   </div>
   <div class="card"><h2>Istorija guma</h2>
     ${list.length ? list.map(t => `<div class="item" onclick="tireForm('${t.id}')" style="cursor:pointer">
-      <div class="row"><b>${esc(t.action)}</b><b>${t.cost ? fmtMoney(t.cost) : ''}</b></div>
+      <div class="row"><b><span>${esc(t.action)}</span>${t.qty ? ' × ' + t.qty : ''}</b><b>${t.cost ? fmtMoney(t.cost) : ''}</b></div>
       <div class="muted">${fmtDate(t.date)}${t.km ? ' · ' + fmtNum(t.km) + ' km' : ''}${[t.season, t.brand, t.size].filter(Boolean).length ? ' · ' + esc([t.season, t.brand, t.size].filter(Boolean).join(', ')) : ''}${t.receipt ? ' · 🧾 račun' : ''}</div>
       ${t.notes ? `<div style="font-size:14px;margin-top:4px">${esc(t.notes)}</div>` : ''}</div>`).join('')
       : '<div class="empty">Nema unosa. Pritisni + da upišeš kupovinu ili zamenu guma.</div>'}</div>`;
@@ -578,6 +597,8 @@ function openForm(title, fields, onSave, onDelete) {
     else if (f.type === 'receipt') input = `${v ? `<img src="${v}" style="max-width:100%;max-height:220px;border-radius:8px;display:block;margin-bottom:6px">
         <label style="display:flex;gap:6px;align-items:center;margin:0 0 6px"><input type="checkbox" name="${f.name}__del" style="width:auto"> Ukloni ovaj račun</label>` : ''}
         <input name="${f.name}" type="file" accept="image/*">`;
+    else if (f.type === 'checks') input = `<div class="checks">${f.choices.map(o => `<label class="chk"><input type="checkbox" name="${f.name}" value="${esc(o)}" ${(v || []).includes(o) ? 'checked' : ''}><span>${esc(o)}</span></label>`).join('')}</div>`;
+    else if (f.type === 'choice') input = `<div class="seg segr">${f.choices.map(o => `<label><input type="radio" name="${f.name}" value="${o}" ${String(o) === String(v) ? 'checked' : ''}><span>${o}</span></label>`).join('')}</div>`;
     else if (f.type === 'textarea') input = `<textarea name="${f.name}">${esc(v)}</textarea>`;
     else input = `<input name="${f.name}" type="${f.type || 'text'}" value="${esc(v)}" ${f.required ? 'required' : ''} ${f.type === 'number' ? 'step="any" inputmode="decimal"' : ''} ${f.attrs || ''}>`;
     if (f.cartoon) input = input.replace('Ukloni ovaj račun', 'Ukloni sliku');
@@ -587,8 +608,10 @@ function openForm(title, fields, onSave, onDelete) {
   dlgForm.onsubmit = async e => {
     e.preventDefault();
     const sb = dlgForm.querySelector('button[type=submit]'); if (sb) { sb.disabled = true; sb.textContent = t('Obrađujem…'); }
-    const data = Object.fromEntries(new FormData(dlgForm));
+    const fd = new FormData(dlgForm), data = Object.fromEntries(fd);
     for (const f of fields) {
+      if (f.type === 'checks') data[f.name] = fd.getAll(f.name);
+      if (f.type === 'choice' && data[f.name] != null && data[f.name] !== '' && !isNaN(data[f.name])) data[f.name] = +data[f.name];
       if (f.type === 'number' && data[f.name] !== '') data[f.name] = +data[f.name];
       if (f.type === 'receipt') {
         const file = data[f.name], del = data[f.name + '__del']; delete data[f.name + '__del'];
@@ -640,10 +663,10 @@ function carForm(id) {
   }, id ? () => { S.cars = S.cars.filter(x => x.id !== id); S.currentCar = S.cars[0]?.id || null; tab = 'garaza'; } : null);
 }
 
-function crud(listName, id, title, fields, defaults = {}) {
+function crud(listName, id, title, fields, defaults = {}, prep) {
   const c = car(), list = c[listName], item = list.find(x => x.id === id);
   openForm((item ? 'Izmeni: ' : 'Novo: ') + title, fields(item || defaults),
-    d => { if (item) Object.assign(item, d); else list.push({ id: uid(), ...d }); },
+    d => { if (prep) prep(d); if (item) Object.assign(item, d); else list.push({ id: uid(), ...d }); },
     item ? () => { c[listName] = list.filter(x => x.id !== id); } : null);
 }
 function serviceForm(id) {
@@ -652,13 +675,19 @@ function serviceForm(id) {
     { name: 'type', label: 'Vrsta servisa', value: s.type, options: SERVICE_TYPES },
     { name: 'date', label: 'Datum', value: s.date || today(), type: 'date', required: true },
     { name: 'km', label: 'Kilometraža', value: s.km ?? (km || ''), type: 'number', required: true },
-    { name: 'cost', label: 'Cena', value: s.cost, type: 'number' },
+    { name: 'items', label: 'Šta je urađeno', value: s.items || [], type: 'checks', choices: SERVICE_ITEMS },
+    { name: 'notes', label: 'Napomena', value: s.notes, type: 'textarea', hint: 'npr. ulje 5W-30, filter ulja, vazduha, kabine' },
+    { name: 'partsCost', label: 'Cena delova', value: s.partsCost, type: 'number' },
+    { name: 'laborCost', label: 'Cena rada', value: s.laborCost, type: 'number' },
+    { name: 'cost', label: 'Ukupna cena', value: s.cost, type: 'number', hint: 'Upiši delove i rad posebno, ili samo ukupnu cenu.' },
     { name: 'shop', label: 'Servis / majstor', value: s.shop },
-    { name: 'notes', label: 'Šta je urađeno', value: s.notes, type: 'textarea', hint: 'npr. ulje 5W-30, filter ulja, vazduha, kabine' },
     { name: 'nextKm', label: 'Sledeći servis na km', value: s.nextKm, type: 'number', hint: 'npr. trenutna + 15.000 km' },
     { name: 'nextDate', label: 'Sledeći servis najkasnije', value: s.nextDate, type: 'date', hint: 'Aplikacija će te podsetiti kad se približi km ili datum' },
     { name: 'receipt', label: 'Račun (slika)', value: s.receipt, type: 'receipt', hint: 'Slikaj račun telefonom' },
-  ]);
+  ], {}, d => {
+    const p = +d.partsCost || 0, l = +d.laborCost || 0;
+    if ((d.cost === '' || d.cost == null) && (p || l)) d.cost = p + l;
+  });
 }
 function reminderForm(id) {
   crud('reminders', id, 'podsetnik', r => [
@@ -686,6 +715,7 @@ function tireForm(id) {
     { name: 'date', label: 'Datum', value: t.date || today(), type: 'date', required: true },
     { name: 'km', label: 'Kilometraža', value: t.km ?? (km || ''), type: 'number' },
     { name: 'season', label: 'Vrsta guma', value: t.season, options: TIRE_SEASONS },
+    { name: 'qty', label: 'Broj komada', value: t.qty ?? 4, type: 'choice', choices: [1, 2, 3, 4, 5, 6] },
     { name: 'brand', label: 'Marka i model gume', value: t.brand, attrs: 'placeholder="npr. Michelin Alpin 6"' },
     { name: 'size', label: 'Dimenzija', value: t.size, attrs: 'placeholder="npr. 205/55 R16"' },
     { name: 'dot', label: 'Godina proizvodnje (DOT)', value: t.dot, attrs: 'placeholder="npr. 3824 = 38. nedelja 2024."' },
@@ -893,10 +923,10 @@ function printReport(o) {
   if (ns) h += `<p><b>Sledeći servis:</b> ${ns.text}</p>`;
   if (o.services) { const l = c.services.filter(x => inY(x.date)).sort(byDate);
     h += `<div class="sec"><h2>Servisi</h2>${tbl([['Datum'], ['Km', 'n'], ['Vrsta'], ['Šta je urađeno'], ['Servis'], ['Cena', 'n']],
-      l.map(x => [fmtDate(x.date), fmtNum(x.km), esc(x.type), esc(x.notes), esc(x.shop), money(x.cost)]))}</div>`; }
+      l.map(x => [fmtDate(x.date), fmtNum(x.km), esc(x.type), esc([tList(x.items), x.notes, (x.partsCost || x.laborCost) ? t('Delovi') + ' ' + money(x.partsCost) + ', ' + t('Rad') + ' ' + money(x.laborCost) : ''].filter(Boolean).join(' · ')), esc(x.shop), money(x.cost)]))}</div>`; }
   if (o.tires) { const l = c.tires.filter(x => inY(x.date)).sort(byDate);
     h += `<div class="sec"><h2>Gume</h2>${tbl([['Datum'], ['Km', 'n'], ['Šta'], ['Gume'], ['Napomena'], ['Cena', 'n']],
-      l.map(x => [fmtDate(x.date), fmtNum(x.km), esc(x.action), esc([x.season, x.brand, x.size, x.dot && 'DOT ' + x.dot].filter(Boolean).join(', ')), esc(x.notes), money(x.cost)]))}</div>`; }
+      l.map(x => [fmtDate(x.date), fmtNum(x.km), esc(t(x.action) + (x.qty ? ' × ' + x.qty : '')), esc([x.season, x.brand, x.size, x.dot && 'DOT ' + x.dot].filter(Boolean).join(', ')), esc(x.notes), money(x.cost)]))}</div>`; }
   if (o.reminders) { const l = [...c.reminders].sort(byDate);
     h += `<div class="sec"><h2>Registracija, osiguranje i ostali rokovi</h2>${tbl([['Šta'], ['Važi do'], ['Status'], ['Napomena'], ['Plaćeno', 'n']],
       l.map(x => [esc(x.type), fmtDate(x.date), status(daysUntil(x.date))[1], esc(x.notes), money(x.cost)]))}</div>`; }

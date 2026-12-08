@@ -262,6 +262,33 @@ Elaborazione…
 Foto della tua auto
 Fotografa l'auto intera di lato o di tre quarti. L'app rimuove lo sfondo, rende la foto più nitida e centra l'auto.
 📷 Aggiungi una foto della tua auto
+Olio motore
+Filtro olio
+Filtro aria
+Filtro abitacolo
+Filtro carburante
+Candele
+Candelette
+Cinghia di distribuzione
+Pompa dell'acqua
+Cinghia servizi
+Pastiglie freno
+Dischi freno
+Liquido freni
+Liquido refrigerante
+Olio cambio
+Spazzole tergicristallo
+Lampadine
+Ricarica clima
+Ammortizzatori
+Diagnosi
+Quantità
+Costo ricambi
+Costo manodopera
+Prezzo totale
+Inserisci ricambi e manodopera separatamente, oppure solo il prezzo totale.
+Ricambi
+Manodopera
 tra $1 g
 scaduto da $1 g
 scade oggi
